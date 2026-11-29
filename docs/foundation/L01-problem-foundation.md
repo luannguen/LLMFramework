@@ -104,3 +104,6 @@ Mục đích, phạm vi, outcome và non-goals đề xuất được duy trì t�
 
 ## 15. S10 — Căn cứ đánh giá và giới hạn
 [Oracle](../research/L01-oracle.md) là tài liệu bổ sung cho evaluation, không đổi truth/logic hoặc định nghĩa mục đích. Đánh giá đúng mục tiêu và readiness phải xét evidence có thể biết ở thời điểm quyết định, không chỉ hidden answer; kết quả đúng do đoán không tự là nhận diện có căn cứ. S10 dry-run công cụ chấm, chưa benchmark LLM; không tăng độ phức tạp L01 trước khi tìm gap qua pilot.
+
+## S14 — Capability elicitation (H12, OPEN)
+L01 có thể tổ chức và kiểm soát cách sử dụng năng lực hiện có, không mặc định thay cơ chế suy luận. H12 là giả thuyết được yêu cầu tiếp tục nghiên cứu, không phải tiên đề. Phân biệt model capability, evidence availability, utilization, state continuity và enforcement; một failure không tự chỉ nguyên nhân. Dùng intervention nhỏ nhất có thể kiểm chứng theo [S14 review](../research/L01-s14-capability-elicitation.md). Prompt không thay hard authorization gate; không xây thêm công cụ trước khi gap được đo. Không thay mục đích README.

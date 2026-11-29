@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.12 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.13 (draft)
 
-**Checkpoint hiện hành:** [L01-S13](checkpoints/L01-S13.md) — external evidence audit hoàn tất ở mức chọn lọc; pilot nội bộ vẫn chưa chạy.
+**Checkpoint hiện hành:** [L01-S14](checkpoints/L01-S14.md) — H12 capability elicitation OPEN; pilot nội bộ chưa chạy.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -86,6 +86,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [External evidence review](research/L01-s13-external-evidence.md): audit pinned CSV của Ask or Assume (Findings EMNLP 2026), tính lại 5 settings/500 task mỗi setting; interactive baseline 70.4% và reported cost/task 1.3958 vs UA-Multi 69.4% và 3.4962 (2.504837× total cost). Chênh rate descriptive, chưa raw paired/statistical replication; task được cố tình underspecify và interactive baseline được báo trước. Không coi là benchmark L01.
 - Audit công thức/source ClarifyCodeBench: tính 4 counterexample synthetic traces cho TKQR/ORA; ORA=1 dù zero key hits, TKQR có thể ưu tiên partial-early hơn complete-late. Không phải lỗi metric theo mục tiêu gốc; giữ M02/M04/M06/M07 riêng, không dùng metric single scalar hoặc bắt số lượt = số unknown. ReqClarifyBench abstract: 341 tasks, hiệu quả clarification và chất lượng requirement docs không đồng nhất.
 - Giữ đối chứng đơn giản B, case no-change/complete/revision và total cost. Không thêm logic/operator/metric/harness. S12 pilot vẫn BLOCKED (chưa có fresh model/independent reviewer/authorized invocation); evidence ngoài không thay run. Next material action: 6 sessions S12 D-A/D-B × A/B/D theo runbook; nếu chưa có dữ liệu, không giả benchmark hoặc mở rộng lý thuyết vô hạn. L01 OPEN.
+
+## Tiến độ S14 / L01
+- Chủ dự án đánh giá cao giả thuyết tổ chức và kiểm soát năng lực sẵn có thay vì xây lại suy luận, yêu cầu tiếp tục bám mục đích. [H12 refinement](research/L01-s14-capability-elicitation.md): tách capability, elicitation, evidence, state, enforcement; điều kiện falsification và attribution; E59–61 counterevidence về context overhead. Không nâng giả thuyết thành quyết định kiến trúc.
+- Tự áp dụng: tại parent 531794bb627bd20a9b9509dcb479fff1ff66526e, kiểm 47 relative Markdown link occurrences trong 7 file, 0 missing path, tree non-truncated; không kiểm anchor/external/semantics, không đối chứng. Không tính là efficacy.
+- Giữ S12 runbook, thêm [first-subject.txt](../research/l01/s12/first-subject.txt) ghép nguyên common+A+initial view để giảm ma sát fresh-session đầu; không thay fixture/rubric/arm. Chưa có independent model runs/reviewer, chưa được cấp paid API. Next: nhận raw QUERY/DECISION từ fresh subject đầu D-A/A, tiếp năm sessions cùng settings rồi review. Không mở rộng theory/harness khi blocker giữ nguyên. L01 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

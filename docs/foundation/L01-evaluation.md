@@ -58,3 +58,6 @@ M01 goal/scope và M04/M05/M22 action readiness chấm riêng: policy đủ đ�
 
 ## 13. S13 — giới hạn của proxy metric
 Xem [external evidence](../research/L01-s13-external-evidence.md). TKQR và ORA có ích theo mục tiêu gốc nhưng không thay readiness/coverage: 4 synthetic calculations cho thấy ORA=1 ở trace ba câu thừa khi K=3, TKQR partial-early > complete-late trong ví dụ. Không cáo buộc lỗi implementation. M02 (material unknown), M04/M05 (readiness), M06 (useful acquisition), M07 (effort), M09 (downstream outcome) vẫn chấm riêng theo scope. Một hard constraint có thể quyết định action trước khi biết mọi key, một nguồn có thể giải nhiều unknown. Không tự thêm metric ID hoặc buộc query count bằng key count. External aggregate của nghiên cứu Ask or Assume chỉ là evidence bối cảnh, không kết quả L01. Pilot chưa chạy.
+
+## S14 — Attribution
+Không thêm metric. H12 chấm M01–M07 trước; đo same model/settings/evidence access, ghi actual evidence/effort. Nếu D có cải thiện thì chỉ quy cho treatment tổng thể, chưa quy cho operator. Thử ablation sau khi có failure/benefit; nếu cấp evidence trực tiếp thì đánh dấu thay đổi điều kiện. Phân biệt acquisition, utilization, reasoning, state/authority failure, không tự gán nguyên nhân. Không model results.

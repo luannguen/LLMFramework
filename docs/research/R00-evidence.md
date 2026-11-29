@@ -99,3 +99,9 @@ Tra cứu trang công khai; không audit implementation hay benchmark. Không sa
 - E56: Edwards & Schuster, Ask or Assume? Findings EMNLP 2026, https://aclanthology.org/2026.findings-emnlp.15/ ; https://arxiv.org/abs/2603.26233 . Source review CSV ở repo nedwards99/ask-or-assume SHA ee8603e8f4d96ace56abef2ad900c75f25bc59be, reproduction.md; tính lại aggregate, không raw paired/re-run. See L01-s13-external-evidence.md for exact paths and scope.
 - E57: ClarifyCodeBench, https://arxiv.org/abs/2607.00711 (preprint, bổ sung E16); repo fangz-cs/ClarifyCodeBench SHA 5e2d5b5ce6259daa034cebb69f65e5e4c6dec3e9, data/README.md và clarifycodebench/metrics.py. Tính synthetic counterexamples theo công thức, chưa run benchmark/LLM hoặc copy dataset. 
 - E58: ReqClarifyBench https://arxiv.org/abs/2610.13022 (preprint 2026-10-09, bổ sung E17). Chỉ abstract: 341 repo-level tasks, persona simulator, clarification effectiveness vs requirement quality; chưa audit/full paper. Không suy ra L01/HVE efficacy.
+
+## S14 — capability elicitation và context (2026-11-29)
+- E59: Gloaguen et al., Evaluating AGENTS.md, https://arxiv.org/abs/2602.11988 ; https://www.sri.inf.ethz.ch/publications/gloaguen2026agentsmd . Abstract/lab summary; context file performance and cost counterevidence, không đọc raw/full protocol, không reproduce.
+- E60: Do Context Files Help Coding Agents? https://aclanthology.org/2026.realm-1.5/ . Abstract, 17 tasks/3 repos/288 runs, implementation gap vs context; không suy ra L01 outcome.
+- E61: METR capability elicitation guidelines https://metr.github.io/autonomy-evals-guide/elicitation-protocol/ . Methodological guidance, không empirical validation H12.
+Details/limitations: docs/research/L01-s14-capability-elicitation.md.

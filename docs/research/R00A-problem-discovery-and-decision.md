@@ -68,3 +68,6 @@ Xem E13–E19 trong [R00-evidence](R00-evidence.md). Problem Frames, KAOS, Twin 
 
 ## 9. D05 — Nguồn chuẩn lớp nhận diện
 Nội dung nghiên cứu chi tiết tiếp tục trong [L01 Problem Foundation](../foundation/L01-problem-foundation.md), nguồn tham chiếu canonical draft duy nhất của lớp này. R00A giữ vai trò bối cảnh/lịch sử nghiên cứu, không tạo quy tắc song song. Chưa chuyển sang implementation.
+
+## 10. S14 — H12 (OPEN), refinement of H8/H9/H11 and H5
+Tổ chức/khai thác năng lực sẵn có của LLM có thể cải thiện nhận diện và readiness mà không cần thay model hoặc xây lại suy luận. Scope, operational meaning, competing explanations, falsification and experiment: [S14 review](L01-s14-capability-elicitation.md). Owner đánh giá cao giả thuyết, chưa chấp thuận nó là kết luận. Không thêm architecture/module.

@@ -27,3 +27,6 @@ S10 không đo được agent tự chọn nguồn, vì các snapshot đã stipul
 
 ## 9. S13 — external evidence và đối chứng mạnh
 [External evidence audit](L01-s13-external-evidence.md) cho thấy trong một nghiên cứu code repair có chủ đích underspecify, baseline interactive đơn giản đạt aggregate resolve rate gần UA-Multi với cost thấp hơn. Không đánh đồng với arm B, không suy ra kết quả L01. Giữ A/B/D như S12, so sánh chất lượng và cost theo task/stage, test yêu cầu đủ thông tin và không cần thay đổi để tránh always-ask bias. Không dùng số câu hỏi/round adherence làm proxy đủ tri thức. Giữ pilot S12 6 sessions đầu, chưa có model runs; không thêm harness hoặc arm chỉ để tăng độ phức tạp. Không thay independent pilot bằng external aggregate.
+
+## S14 — H12 attribution and first run
+Giữ A/B/D S12; nếu có chênh lệch, chỉ nói effect của treatment trong scope trước khi ablation. Cùng evidence đầy đủ là diagnostic intervention sau failure, không bằng chứng tri thức trong weights. Không mặc định tất cả gap là reasoning. [First-subject](../../research/l01/s12/first-subject.txt) ghép common+A và view ban đầu, không đổi protocol. Chưa chạy; runbook S12 tiếp tục. E59–61 củng cố cần kiểm context overhead và capability elicitation, không xác nhận H12.

@@ -13,3 +13,6 @@ For each of D-A and D-B, run A, B, D once (6 sessions); development scope only. 
      
 ## Exit of this batch
 A/B/D compared on D pair with raw evidence. If all pass, do not claim L01 better; expand to more discriminating cases only if material. If D worse, identify failure and simplify. If D better, repeat fresh sessions and evaluate L/E, then HVE where supported. No framework build before result. No independent model invocation performed by S12.
+
+## S14 — first session without Node
+[First subject prompt](first-subject.txt) is the exact assembled S12 common+A instructions and D-pair initial view (no hidden source text), for the first D-A/A run in the fixed order. Moderator chooses D-A; paste only text file content in a fresh non-project session. Return the raw QUERY or DECISION to the research moderator, who uses the S12 worlds/replay; subject must not read repository. Do not treat one run as a comparative result. Continue other five sessions under same settings. No changes to treatment, budget, oracle or source facts.
