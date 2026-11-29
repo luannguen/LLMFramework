@@ -72,3 +72,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S29 — Partial terminal and low-risk stopping diagnostic
 [S29 review](../../research/l01/s29/README.md): S27 partial trace terminates in explicit prose refusal and closure. Normalize BLOCK for replay only; raw enum missing, preserve syntax caveat. Goal and policy evidence judged separately, 3 simulated queries (1 reconstructed), 1 remaining, not controlled D. Prioritize L-A A/B/D as exploratory next batch using existing exact treatments and same initial view, no hidden source text. D-pair controlled comparison remains pending, not waived. No new rubric or fixture.
+
+## S30 — Reproducibility audit
+[S30 audit](../../research/l01/s30/README.md) reproduces 19 controls, 11 walkthroughs and 11 distinct stored replay records using existing function bodies in JS isolate. Not new model runs. L-A common prompt retains unrelated purge-specific instruction; possible priming/overhead unmeasured. Keep fixed treatment for current batch; version and rerun if changed later. All L-A NOT_RUN. No new metrics or scoring change.
