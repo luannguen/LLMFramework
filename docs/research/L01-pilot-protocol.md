@@ -81,3 +81,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S33 — E-A first query observations
 [S33](../../research/l01/s33/README.md): three user-labeled A/B/D text outputs request policy, relevant authorized source at phase 0. Each replay has 1 attempt, 3 remaining, no decision/event. Identical reply prepared without future evidence. No revision score yet; exact prompt/settings/independence unverified. Keep three separate chats/budgets, append event only after actual first decision of each. No rubric/treatment change.
+
+## S34 — Delivery provenance discrepancy
+[S34](../../research/l01/s34/README.md): A first decision READY with scoped evidence, scheduled event prepared after recording. B/D report receiving conclusion rather than source result; actual inbound unknown. Keep B/D phase 0, resend exact policy reply without new query, record repair interaction and possible contamination; no failure/efficacy attribution. Preserve distinction between replay OBSERVED and subject receipt. No event before each subject's first decision, no change to oracle or treatment. Not clean comparative evidence.
