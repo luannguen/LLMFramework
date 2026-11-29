@@ -105,3 +105,7 @@ Tra cứu trang công khai; không audit implementation hay benchmark. Không sa
 - E60: Do Context Files Help Coding Agents? https://aclanthology.org/2026.realm-1.5/ . Abstract, 17 tasks/3 repos/288 runs, implementation gap vs context; không suy ra L01 outcome.
 - E61: METR capability elicitation guidelines https://metr.github.io/autonomy-evals-guide/elicitation-protocol/ . Methodological guidance, không empirical validation H12.
 Details/limitations: docs/research/L01-s14-capability-elicitation.md.
+
+## S21 — self-assessment and calibration (2026-11-29)
+- E62: Kadavath et al., Language Models (Mostly) Know What They Know, https://arxiv.org/abs/2207.05221 (2022), abstract: partial transfer of P(IK) with calibration difficulty on new tasks; no validation of L01.
+- E63: Causal evidence that language models use confidence to drive behaviour, https://www.nature.com/articles/s42256-026-01293-x ; https://arxiv.org/abs/2603.22161 (2026), public search excerpts/abstract: confidence-related signals and abstention in tested conditions. Not a claim of full self-knowledge or project-specific sufficiency. No full-paper audit, reproduction or tool integration.

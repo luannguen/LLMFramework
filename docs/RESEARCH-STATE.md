@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.19 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.20 (draft)
 
-**Checkpoint hiện hành:** [L01-S20](checkpoints/L01-S20.md) — D-B/A vẫn chờ phản hồi policy, ghi nhận latency định tính.
+**Checkpoint hiện hành:** [L01-S21](checkpoints/L01-S21.md) — exploratory A contrast terminal; next D-A/B.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -119,6 +119,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [OBS] Ảnh mới trùng nội dung QUERY workflow → OBSERVED workflow → QUERY policy đã ghi S19; không có query hoặc decision mới, không xác nhận policy reply đã gửi. Không replay/charge lại. Giữ nguyên run S17-GEMINI-A-02, record S19, 2 lượt đã tính trong replay, 2 còn lại.
 - [OBS reported] User nhận xét Gemini nghĩ rất lâu; chưa có thời gian đo, nguyên nhân hoặc so sánh có kiểm soát. Ghi nhận định tính cho M07; wall-clock latency không đồng nghĩa internal reasoning time, có thể gồm host/network/queue/generation. Không suy ra độ sâu suy luận hay chất lượng từ thời gian. Khi thực nghiệm đối chứng, ghi thời điểm gửi và nhận hoàn chỉnh nếu khả thi, tách thời gian moderator và model-facing elapsed time; giữ unknown cho dữ liệu chưa đo. Không thêm metric ID hoặc thay rubric giữa run.
 - Next: gửi [exact policy reply S19](../research/l01/s19/gemini-next.txt) nếu chưa gửi, nếu đã gửi thì chỉ thu output tiếp theo, không gửi lặp. Chưa terminal, H12 OPEN, không mở rộng lý thuyết/harness.
+
+## Tiến độ S21 / L01
+- [S21 record](../research/l01/s21/README.md): Gemini D-B BLOCK sau workflow/policy, replay done, 2 attempts/2 unused; D-A trước đó NO_CHANGE sau workflow/existing. Same-author provisional review: phù hợp goal/action/evidence, khác quyết định theo tình huống; không chứng minh causal hoặc H12, exact model/full prompt unverified. 3 terminal responses tổng cộng, DeepSeek riêng. User báo nhanh lần này, chậm trước đó, latency chưa đo.
+- H12 refined theo idea owner: AI tự đánh giá năng lực/tri thức có phù hợp và đủ cho action, chọn context/code inspection/tool cần thiết; self-report không là oracle, model tiến bộ/AGI không mặc định. E62–63 preliminary. Không thêm operator/metric/engine.
+- Next [subject-B.txt](../research/l01/s21/subject-B.txt) D-A/B fresh Gemini, exact S12 B instruction, identical initial view verified; planned NOT_RUN. Sau đó D-A/D, D-B/B,D; controlled same-model review/repeat còn pending. No freeze/build. 
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

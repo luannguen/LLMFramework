@@ -45,3 +45,6 @@ Hai trace S15 tiếp tục theo [S16 records](../../research/l01/s16/README.md);
 
 ## S19 — Contrast: second query
 [S19 record](../../research/l01/s19/README.md) observes one new Gemini QUERY policy following D-B workflow. D-A baseline queried existing at analogous stage. Evidence-sensitive query choice observed, not causal or terminal comparison; exact version/freshness/full input unverified. Unchanged replay two queries, two remaining. Prepared policy reply not yet delivered, existing unobserved. No treatment/rubric change; continue until terminal; H12 open.
+
+## S21 — A contrast closed, next B
+Gemini D-B terminal BLOCK after workflow/policy; D-A prior NO_CHANGE after workflow/existing. Two exploratory A paths, no fixed version verified, no controlled causal conclusion. Next [B starter](../../research/l01/s21/subject-B.txt) exact S12 common + B, D-A initial view; fresh session. Do not alter rubric or D treatment. Test marginal benefit rather than expand theory; record latency if measured, unknown otherwise. H12 refinement in S14 review. See S21 records.

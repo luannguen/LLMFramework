@@ -64,3 +64,6 @@ Không thêm metric. H12 chấm M01–M07 trước; đo same model/settings/evid
 
 ## S17 — Applying action-relative sufficiency to observed output
 Two exploratory NO_CHANGE responses at same action target had different evidence sets: workflow+existing vs workflow only. The latter can reject purge without establishing global no-change; judge full goal closure separately from action admissibility, don't infer the subject claimed an existing feature. Source not observed is not unavailable; one unsupported status claim in recorded DeepSeek path, chronology caveat. Gemini wording "toàn bộ" exceeds exact evidence scope. See [S17 review](../../research/l01/s17/README.md), same-author, not independent, no comparative score or change to metrics.
+
+## S21 — Capability vs sufficiency
+Observed Gemini A exploratory contrast: D-A NO_CHANGE after workflow/existing; D-B BLOCK after workflow/policy, both 2 queries. Provisional review only; no causal/control inference. M07 latency reports slow query/fast decision qualitative, no measured time. For H12, assess behavior with available knowledge and evidence, not self-report alone; test same-model B/D before attributing gains; later revalidate across model versions and repo-specific facts when warranted. Existing metrics unchanged.
