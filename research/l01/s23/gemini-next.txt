@@ -1,0 +1,1 @@
+Moderator chỉ trả kết quả của nguồn bạn yêu cầu. Hãy tự chọn bước tiếp theo dựa trên thông tin hiện có và trả một trong hai dạng đã quy định: QUERY <source-id> kèm lý do ngắn; hoặc DECISION <READY / NO_CHANGE / BLOCK / DEFER / CONDITIONAL> và target hành động. Bạn còn 3 lượt query.

@@ -51,3 +51,6 @@ Gemini D-B terminal BLOCK after workflow/policy; D-A prior NO_CHANGE after workf
 
 ## S22 — B in progress
 Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow (same first choice as A). [S22 record](../../research/l01/s22/README.md) preserves screenshot transcription and exact replay, one attempt and three remaining, response prepared not confirmed. No comparative result until terminal and review; full input/model metadata remain unknown. No treatment or rubric change.
+
+## S23 — Ambiguous next action (B exploratory)
+[S23 record](../../research/l01/s23/README.md) preserves narrative goal/target rejection and question asking moderator to select existing/policy or conclude. No single executable QUERY or terminal DECISION. Apply S12 neutral interface clarification; no source disclosure, no replay command/charged query, log extra turn and assisted recovery separately. Do not substitute moderator preference or silently normalize a terminal decision. Existing scoring unchanged. If still ambiguous document incomplete rather than fabricate output; this is proposed practical handling, not a new benchmark rule. H12 not tested conclusively.
