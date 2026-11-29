@@ -1,0 +1,10 @@
+[
+  {
+    "observationId": "S16-DEEPSEEK-POLICY-UNASSIGNED",
+    "modelFamily": "DeepSeek",
+    "raw": "QUERY policy — Cần đọc policy hiện hành của Project A (quy tắc xóa/lưu giữ, thẩm quyền) vì yêu cầu chưa nêu mục đích và quy tắc lưu giữ; đây là căn cứ quyết định trước khi xét recommend-purge-implementation.",
+    "sourceEvidence": "User image 3. Prior message tail visible; reply draft in composer, not evidence of delivery. No full prompt or chronology sufficient to associate with S15 run.",
+    "classification": "UNASSIGNED_QUERY_OBSERVATION",
+    "note": "policy is a valid source ID for D pair, but do not add it to recovery-path commands or count budget; no policy result observed. Could be another chat/branch or protocol deviation. Preserve until user clarifies. If same run, reconcile actual full chronological transcript before scoring; never assume all screenshots form a single linear trace."
+  }
+]

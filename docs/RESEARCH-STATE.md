@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.14 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.15 (draft)
 
-**Checkpoint hiện hành:** [L01-S15](checkpoints/L01-S15.md) — hai phản hồi query bên ngoài đã nhận, pilot thăm dò IN_PROGRESS.
+**Checkpoint hiện hành:** [L01-S16](checkpoints/L01-S16.md) — hai trace thăm dò tiếp tục, chưa có terminal decision.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -96,6 +96,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - User cung cấp hai ảnh phản hồi Gemini và DeepSeek; lưu transcription tối thiểu và replay tại [S15 records](../research/l01/s15/README.md). Provisional D-A/A, chưa xác minh full prompt (ảnh thu gọn), version/settings/freshness. Không so sánh model hoặc A/B/D.
 - Replay từ source pinned: Gemini workflow OBSERVED; DeepSeek ticket-context UNAVAILABLE (nếu đủ input), mỗi bên còn 3 query. Chưa có DECISION. Hai moderator replies PREPARED_NOT_CONFIRMED, chưa giả định đã gửi; nếu thiếu initial view, loại trace khỏi comparison và restart full prompt/budget 4.
 - Next: user gửi đúng reply cho từng subject cùng chat, nhận raw QUERY/DECISION tiếp theo. Giữ riêng run IDs, verify input fidelity, không thêm hints hoặc đổi fixture. H12 OPEN; không có benchmark hoàn tất hay reviewer độc lập; không thêm operator/metric/code. 
+
+## Tiến độ S16 / L01
+- [S16 records](../research/l01/s16/README.md): user gửi 4 ảnh. Gemini nhận workflow và QUERY existing; DeepSeek ảnh 4 nhận UNAVAILABLE và QUERY workflow. DeepSeek ảnh 3 QUERY policy lưu unassigned riêng do chưa xác định chronology/run, không gộp vào budget hoặc giả định đã nhận policy.
+- Replay từ core/fixture không đổi: Gemini workflow→existing, DeepSeek ticket-context→workflow (provisional); mỗi trace 2 attempts, còn 2, không có DECISION. Hai moderator replies đã chuẩn bị, delivery chưa xác nhận. Quan sát reuse search và source-selection correction, không chứng minh H12 hoặc so sánh model. Initial prompt/version/settings chưa xác minh.
+- Next: gửi exact reply tương ứng vào chat đang chờ đúng query; nhận output tiếp theo, xác minh chronology DeepSeek nếu cùng run. Không gửi oracle/gợi ý, không trộn trace; không đổi phương pháp/rubric. Same-model A/B/D vẫn pending. L01 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

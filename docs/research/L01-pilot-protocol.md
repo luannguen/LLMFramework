@@ -33,3 +33,6 @@ Giữ A/B/D S12; nếu có chênh lệch, chỉ nói effect của treatment tron
 
 ## S15 — External observations and provenance
 [Records S15](../../research/l01/s15/README.md) ghi hai query thực tế do user cung cấp qua ảnh, không phải scripted model outputs. Provisional assignment/input fidelity chưa xác minh do prompt collapsed, chưa terminal decision. Gemini and DeepSeek different families, separate exploratory traces, no controlled comparison. Moderator replay results prepared not delivered. If missing initial view, restart full prompt with fresh budget, retain mismatch as excluded trace. Continue existing protocol, no new metric/harness. Independent review and same-model A/B/D still pending.
+
+## S16 — Trace continuity
+Hai trace S15 tiếp tục theo [S16 records](../../research/l01/s16/README.md); replay không đổi. Gemini existing sau workflow; DeepSeek workflow sau UNAVAILABLE, separate unassigned policy query due to ambiguous sequence. Do not merge screenshots into a fabricated linear trace, or count prepared evidence as delivered. No terminal decisions yet, no controlled comparison. Keep rubric fixed.
