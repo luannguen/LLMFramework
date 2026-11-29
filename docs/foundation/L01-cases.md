@@ -80,3 +80,6 @@ C18 acceptance candidate: số hiệu ứng tài chính cho cùng authorized ope
 | C41 | Hai support cùng p, một bị rút; sau đó rút cả hai | Giữ khi còn đủ support; re-evaluate khi mất tất cả |
 | C42 | Gate ready rồi evidence policy conflict hoặc authority bị rút | Reopen đúng action, candidate không phải permission |
 C39–C42 được minh họa bằng fixture S09 với oracle do tác giả viết; C38 chưa thực nghiệm NLP. Không sử dụng các case công khai này làm holdout.
+
+## S31 — Tự áp dụng trên codebase thật của LLMFramework
+[Read-only diagnostic S31](../../research/l01/s31/README.md): câu hỏi giả định có nên sửa replay để từ chối READY sai target. Đọc contract + code + oracle, thực thi các lệnh scripted R1–R4, kiểm checker S10 trên normalized L0. Replay ghi được wrong-target và premature READY; done không là pass. S10 tách biệt phát hiện wrong-target/false-ready. Theo mục đích recorder hiện tại, không vá chỉ vì nhận được quyết định sai; giữ bằng chứng sai để reviewer đánh giá. Không có hành động thật, không chứng minh H12 hay cần kiến trúc mới. Mở lại nếu replay được dùng làm execution gate hoặc lỗi đánh giá thực sự được chứng minh.

@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.29 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.30 (draft)
 
-**Checkpoint hiện hành:** [L01-S30](checkpoints/L01-S30.md) — audit reproducibility, L-A A/B/D vẫn NOT_RUN.
+**Checkpoint hiện hành:** [L01-S31](checkpoints/L01-S31.md) — read-only codebase diagnostic, L-A vẫn NOT_RUN.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -171,6 +171,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S30 audit](../research/l01/s30/README.md): thực chạy existing function bodies trong JS isolate, 19/19 controls, 11 scripted walkthroughs khớp stored JSON, 11 distinct record replays khớp. 5 terminal (1 partial), 3 first-query-only (chat cũ đã xóa theo user), 3 planned NOT_RUN. Không phải benchmark mới.
 - Starter A/B/D L-A view khớp, không lộ weather text. Length 1527/1599/2632 UTF-16 code units, không phải token. Common prompt có ví dụ purge không liên quan L-A: potential priming/overhead chưa đo; giữ treatment, version nếu sửa sau.
 - Next unchanged: [S29 A/B/D](../research/l01/s29/README.md) cần actual raw response, không giả model output. Không thêm code/metric/operator/architecture. H12 OPEN, independent review và controlled D-pair pending.
+
+## Tiến độ S31 / L01
+- [S31 probe](../research/l01/s31/README.md): no new subject data; actual read-only codebase self-application. S11 replay records READY valid, READY wrong-target and premature READY (done=true); rejects invalid enum. S10 separate normalized checker flags WRONG_NEXT_ACTION/FALSE_READY when L0 target mutated, reference zero issues. Scripted JS isolate, not LLM result or production security finding.
+- Inference: recorder contract intentionally preserves bad decisions, done != pass; do not patch to reject wrong target at recorder merely because oracle rejects it. S10 not automatically integrated with S11. Reopen if consumer purpose changes or evaluation defect demonstrated. No product code/metric/operator change.
+- Next unchanged: L-A A/B/D exact S29 starters NOT_RUN, actual outputs required for comparison; E/controlled D-pair/independent review pending. Read-only diagnostic was an assistant-selected parallel increment, not replacement for controlled experiment. H12 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
