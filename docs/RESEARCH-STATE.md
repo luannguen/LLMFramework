@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.4 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.5 (draft)
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -12,6 +12,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.4 (draft)
 - D05: Chủ dự án yêu cầu ưu tiên hoàn thiện lớp đầu tiên: nhận diện đúng yêu cầu/vấn đề, nhận biết thiếu thông tin, xác định khi nào đủ để tiến hành; có thước đo và căn cứ kiểm chứng. Sau khi hoàn tất, lớp này là nền tảng tham chiếu cho nghiên cứu tiếp. Không mặc định phải xây framework/codegen. Sự dịch chuyển vai trò dev về đặt vấn đề là nhận định định hướng, chưa phải kết luận thực nghiệm về toàn ngành.
 
 - D06: Chủ dự án xác nhận hướng ưu tiên Materiality Test và readiness theo hành động; L01 cần nghiên cứu tính phổ quát, có phương pháp luận, chọn đúng miền tri thức và kiểm chứng bằng thực tiễn. LLMFramework là dự án tự áp dụng L01 trước. Tính phổ quát và hiệu quả là mục tiêu cần kiểm chứng, không phải kết quả đã đạt.
+
+- D07: Chủ dự án yêu cầu tổ chức L01 thành hệ tri thức có cấu trúc (tiên đề, định lý, định luật, mệnh đề, khái niệm, phương pháp, ký hiệu, công thức, v.v.), phân biệt điều cần thảo luận, chứng minh, thu dữ kiện và điều thay đổi theo thời gian. Tích lũy nội dung có giá trị sau mỗi lần thảo luận; áp dụng L01 cho chính L01. Đây là quyết định về cách tổ chức nghiên cứu, không phê duyệt mặc nhiên từng tiên đề hoặc công thức.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả thực nghiệm.
@@ -33,6 +35,11 @@ Nx đã có hướng dùng agent để trích xuất local generator từ cấu 
 
 ## Tiến độ S05 / L01
 Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí, phụ thuộc giữa unknowns), domain/method routing, phân biệt tri thức nền với evidence cục bộ và kiểm chứng thực tiễn. Review chọn lọc nội dung HVE Core tại SHA b4c08a58c480417709d73c47fcbb16a03a6d5e76 xác nhận overlap rất đáng kể ở RPI Research, Challenger, DT Coach, PRD evidence probe. Xem [review](research/L01-hve-core-review.md). Chưa cài/chạy, chưa đo. Chưa có căn cứ làm lại các cơ chế HVE đã có; cũng chưa đủ căn cứ chọn HVE làm dependency. Bước đề xuất: pilot cùng model trên case có oracle và budget, đối chứng prompt ngắn, HVE phù hợp, L01, HVE + bổ sung L01 nếu có gap. Kiểm tra ngưỡng theo action/risk, không đánh đồng test kỹ thuật với thực tiễn. L01 OPEN, chưa freeze.
+
+## Tiến độ S06 / L01
+- Mở [hệ thống tri thức L01](foundation/L01-knowledge-system.md), canonical draft về phân loại, ký hiệu, ứng viên tiên đề, các mệnh đề có lập luận, giả thuyết, quy tắc cập nhật và dependencies. L01-problem-foundation vẫn là entrypoint cho phương pháp vận hành, ủy quyền taxonomy/formal catalog cho tài liệu này. Không tạo một bản L01 cạnh tranh.
+- Phân biệt tiên đề formal, giả định mô hình, nguyên tắc chuẩn tắc, quy luật thực nghiệm. Các AX-01–04 là ứng viên chưa chấp thuận; PR-01–03 và THM-01 có lập luận điều kiện, chưa review độc lập; chưa có định luật thực nghiệm của L01. Materiality/Decision Sensitivity/Methodology Selection là khái niệm/phương pháp ứng viên, hiệu quả là giả thuyết. Không tự gán điểm tin cậy.
+- Bước tiếp theo đề xuất: review phạm vi/độc lập/tính nhất quán và phản ví dụ của các tiên đề; chốt từng cái hoặc loại, hoàn chỉnh oracle và protocol pilot trước freeze. Duy trì research R00A/L01 OPEN; chưa benchmark HVE hoặc viết sản phẩm.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

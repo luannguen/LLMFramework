@@ -1,5 +1,5 @@
 # L01 — Problem Foundation
-Canonical research draft v0.2 | 2026-11-29 | OPEN, chưa nghiệm thu.
+Canonical research draft v0.3 | 2026-11-29 | OPEN, chưa nghiệm thu.
 D05 yêu cầu ưu tiên lớp này. Tên L01 và các điều kiện bên dưới do assistant đề xuất. Đây là nguồn tham chiếu duy nhất hiện hành cho nội dung L01, không phải chân lý tuyệt đối, không phải kiến trúc runtime hoặc spec triển khai. Sau review/validation mới freeze revision làm baseline cho lớp sau; cập nhật bằng decision record, giữ Git history.
 
 ## 1. Problem statement
@@ -89,3 +89,6 @@ Ví dụ payment: giả thuyết một số user retry khi không có feedback c
 
 ## 10. Tự áp dụng và kế thừa
 L01 cần tự áp dụng đối với chính dự án: hỏi liệu biết thêm về HVE Core có đổi quyết định build/reuse không (có thể đổi đáng kể); đã đủ cho source review, chưa đủ kết luận efficacy hoặc freeze. Review tại [L01 HVE Core](../research/L01-hve-core-review.md) xác nhận có nhiều phương pháp giống hướng nghiên cứu. Không coi các tên Materiality Test, adaptive reasoning, readiness là phát minh mới. Cần đánh giá phương pháp tồn tại trước viết module mới. Mọi phần trên vẫn là canonical draft, chưa nghiệm thu.
+
+## 11. D07 — Hệ tri thức tích lũy
+[ L01 Knowledge System ](L01-knowledge-system.md) là phần canonical được ủy quyền về phân loại tri thức, ứng viên tiên đề, định nghĩa/ký hiệu, mệnh đề hình thức, phương pháp và quy trình review. File hiện tại tiếp tục là entrypoint về problem frame, materiality, evidence, methodology và readiness. Không có hai nguồn chuẩn cho cùng một định nghĩa: formal catalog dẫn tới phần vận hành tại đây; nếu phát hiện mâu thuẫn phải ghi conflict và review cả dependency, không ngầm chọn một bản. M01–M14 và cases vẫn ở file riêng đã liên kết. D07 chỉ xác nhận phương pháp tổ chức; các mục AX/THM/PR mới chưa được nghiệm thu. Không xem model mạnh, best practice, consensus hay source có uy tín là axiom hoặc proof về môi trường thực.

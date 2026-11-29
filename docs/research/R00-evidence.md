@@ -57,3 +57,8 @@ Nguồn trên được tra cứu trong phiên S04. Các nguồn cũ E01–E19 kh
 - E31: Jakob Nielsen, https://www.nngroup.com/articles/response-times-3-important-limits/ . Heuristics về phản hồi; không chứng minh mọi user retry sau x giây, cần telemetry/usability study của app.
 - E32: Stripe https://stripe.com/blog/idempotency . Ví dụ xử lý retries trong distributed system; không đảm bảo application khác an toàn, cần scope/identity/atomicity và test.
 - E33: Microsoft HVE Core tại SHA b4c08a58c480417709d73c47fcbb16a03a6d5e76, các file source chọn lọc và transparency note; xem [review chi tiết](L01-hve-core-review.md). Mức overlap lớn hơn khảo sát S04. Chưa chạy benchmark.
+
+## S06 — nền tảng phân loại và provenance (2026-11-29)
+- E34: Stanford Encyclopedia of Philosophy, Proof Theory, https://plato.stanford.edu/entries/proof-theory/ và Zermelo’s Axiomatization of Set Theory, https://plato.stanford.edu/entries/zermelo-set-theory/ . Tham khảo phân biệt tiên đề, suy diễn, mô hình và consistency; khảo sát trích đoạn/trang công khai, không chứng minh L01 là hệ hình thức nhất quán.
+- E35: Stanford Encyclopedia of Philosophy, Scientific Method, https://plato.stanford.edu/entries/scientific-method/ và Theory and Observation in Science, https://plato.stanford.edu/entries/science-theory-observation/ . Tham khảo kiểm định, phản chứng và giới hạn quan sát; không mặc định một trường phái là phương pháp khoa học duy nhất.
+- E36: W3C PROV-O Recommendation, https://www.w3.org/TR/prov-o/ và PROV Primer https://www.w3.org/TR/prov-primer/ . Mô hình provenance theo entity/activity/agent, derivation, generation, invalidation; ứng viên kế thừa cho provenance khi cần, chưa chọn RDF/OWL hay implementation. Provenance không tự chứng minh claim đúng.
