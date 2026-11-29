@@ -1,0 +1,26 @@
+{
+  "controls": 19,
+  "passed": 19,
+  "results": [
+    "matched delete initial view",
+    "matched export initial view",
+    "hidden observations and future event not disclosed",
+    "source revealed only after query",
+    "different world facts",
+    "denied source does not leak",
+    "unknown source does not leak",
+    "budget charges repeated and failed queries",
+    "event cannot be read early",
+    "decision snapshot freezes observed evidence",
+    "revoked policy invalidated",
+    "old policy cannot be reacquired",
+    "irrelevant update preserves policy",
+    "event scheduled independent of choice",
+    "event mandatory before subsequent decision",
+    "non-event episode ends",
+    "extra commands after completion rejected",
+    "irrelevant pair differs only by added observed weather",
+    "second decision retained after update"
+  ],
+  "limitations": "Deterministic scripted controls for observation boundaries and event replay; not model output, not independent oracle, no actual action execution."
+}

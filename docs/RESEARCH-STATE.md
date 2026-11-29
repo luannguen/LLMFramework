@@ -1,6 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.9 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.10 (draft)
+
+**Checkpoint hiện hành:** [L01-S11](checkpoints/L01-S11.md) — tiếp tục tại chuẩn bị pilot tương tác, chưa có model runs.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -20,6 +22,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.9 (draft)
 - D09: Chủ dự án yêu cầu tiếp tục theo mục đích đã có; nghiên cứu toán tử, hàm, bảng chân trị, điều kiện còn thiếu để tạo công cụ sử dụng được, và đo khả năng phát hiện/hiệu chỉnh/phục hồi. Ví dụ một người mất bộ phận cơ thể vẫn là người cho thấy cần phân biệt bản chất/phân loại, thuộc tính, nhận dạng và điều kiện suy luận. Working purpose S07 được dùng để tiếp tục; không coi lời đồng ý chung là duyệt từng logic, function hay implementation.
 
 - D10: Chủ dự án xác nhận tiếp tục theo mục tiêu cải thiện nhận diện đúng vấn đề, sử dụng đúng tri thức và biết đủ cho quyết định; không lấy độ phức tạp logic làm mục tiêu. Đây không phải phê duyệt engine, API, ngưỡng hay sản phẩm.
+
+- D11: Chủ dự án yêu cầu bám mục tiêu dự án/L01 và lưu một checkpoint vào Git sau mỗi phiên, ghi mã checkpoint ở cuối câu trả lời để khôi phục khi đổi chat. Không tự cấp quyền thực nghiệm trả phí hoặc freeze L01.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả benchmark LLM; đã có kiểm tra hữu hạn và dry-run công cụ chấm (S08–S10).
@@ -67,6 +71,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - Tiếp tục theo D04–D10, không thêm tiên đề, toán tử hay metric mới. [Oracle](research/L01-oracle.md) phân biệt oracle goal/scope, evidence, action/time và outcome; dùng gold set/partial oracle/metamorphic relations, kiểm định chính oracle và không thưởng đoán đúng khi thiếu căn cứ.
 - [Public development kit](../research/l01/s10/README.md): 10 checkpoints, input và oracle tách file, trace chuẩn hóa, checker, 2 positive + 13 negative controls; 15/15 controls PASS trong JS isolate, không gọi model. Có negative controls cho stale authorization, wrong goal/scope, false-ready, false-defer, evidence sai/thiếu, no-change, retraction và missing stage. Không tính là kết quả benchmark, không độc lập, không holdout.
 - [Pilot protocol](research/L01-pilot-protocol.md) bổ sung phân biệt dry-run và comparative pilot, scoring theo action và evidence thực sự được truy xuất, normalize qua reviewer; giữ 12-pair plan dự kiến, ưu tiên pilot nhỏ khi có host/budget/owner review. Next: review oracle và thử với model độc lập/fresh context; HVE arm cần host hỗ trợ. Chưa có quyền/budget/provider/model run được xác lập; không chọn stack, không freeze. L01 OPEN.
+
+## Tiến độ S11 / L01
+- Gap của S10: snapshot có sẵn evidence và lời mô tả gần đáp án; không đo chọn nguồn, acquisition cost hoặc thích ứng khi agent tự yêu cầu thông tin. [Kit tương tác S11](../research/l01/s11/README.md) bổ sung 6 episode giả lập/3 cặp; nguồn chỉ lộ khi query, log do môi trường tạo, budget 4 query/episode (đề xuất pilot nhỏ), event thu hồi quyền/irrelevant sau decision đầu. A/B/D dùng cùng môi trường và common output, D là phương pháp L01 tối giản, không bắt dùng toàn bộ catalog. Không thay benchmark 24 episode S09; public development only.
+- 19/19 scripted controls PASS trong JS isolate; kiểm tra 2 matched views, source isolation, denied/unknown, budget, event/retraction, completion. Chưa chạy LLM, chưa đo M01–M22, không có oracle độc lập; CLI chưa chạy Node riêng, cùng core đã chạy. Không lựa chọn runtime sản phẩm.
+- Tiếp theo: review rubric/oracle, chạy A/B/D trong fresh sessions bằng transcript thật, record queries/cost, không để model đọc world/oracle. Chỉ thêm HVE C khi host phù hợp. Nếu thiếu model session/budget/quyền, tiếp tục bằng manual pilot do owner/agent độc lập thực hiện, không tự báo benchmark. Chưa đủ để freeze hoặc build. Xem checkpoint để resume.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

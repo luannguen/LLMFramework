@@ -16,6 +16,10 @@ Thành công L01: so với đối chứng mạnh, giảm lỗi nhận diện m�
 
 Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phương pháp có thể áp dụng, bộ đánh giá và kết quả có thể kiểm tra (kể cả âm), kết luận về reuse/adapt/build/no-build. Không mặc định phải có runtime, DSL, agent riêng, marketplace, proof assistant hay codegen.
 
+## Tiếp tục từ checkpoint
+
+Đọc [RESEARCH-STATE](docs/RESEARCH-STATE.md) để lấy checkpoint hiện hành và việc tiếp theo. Hồ sơ checkpoint ở `docs/checkpoints/`; dùng mã trong commit message để tra đúng revision. Xem AGENTS.md về quy tắc khôi phục; không cần nhớ toàn bộ chat, không tự rollback main.
+
 ## Hồ sơ nghiên cứu
 
 - [L01 — Problem Foundation (canonical draft)](docs/foundation/L01-problem-foundation.md)
