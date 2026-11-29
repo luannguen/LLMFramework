@@ -70,3 +70,11 @@ Nguồn trên được tra cứu trong phiên S04. Các nguồn cũ E01–E19 kh
 - E40: Doyle (1979), A Truth Maintenance System, https://dspace.mit.edu/entities/publication/5377b306-4ecc-4687-b1f5-78cbb4a0543a . Lưu lý do/justification và dependency-directed revision/backtracking; đọc abstract/metadata, chưa khảo sát implementation hay benchmark.
 - E41: https://plato.stanford.edu/entries/logic-nonmonotonic/ . Defeasible inference có thể bị rút khi thông tin mới xuất hiện; chưa chọn một logic cụ thể.
 Các nguồn đã tra cứu công khai trong S07, không copy implementation, không claim novelty; cần đánh giá phù hợp với L01 và HVE trước build.
+
+## S08 — logic, điều kiện, nhận dạng và decision table (2026-11-29)
+- E42: SEP Many-Valued Logic https://plato.stanford.edu/entries/logic-manyvalued/ và Truth Values https://plato.stanford.edu/entries/truth-values/ : Belnap–Dunn/FDE, bốn giá trị, conjunction/disjunction/negation; diễn giải support cho L01 là proposal riêng, không mặc định full FDE calculus.
+- E43: SEP Paraconsistent Logic https://plato.stanford.edu/entries/logic-paraconsistent/ : non-explosion và các logic khác nhau; không tự chọn consequence relation cho toàn bộ L01.
+- E44: SEP Necessary and Sufficient Conditions https://plato.stanford.edu/entries/necessary-sufficient/ ; Identity Over Time https://plato.stanford.edu/entries/identity-time/ ; Personal Identity https://plato.stanford.edu/entries/identity-personal/ : điều kiện cần/đủ, persistence và evidence question; không coi tranh luận bản thể học đã được giải quyết.
+- E45: W3C OWL 2 Primer https://www.w3.org/TR/owl2-primer/ : open-world assumption; thiếu fact không đồng nghĩa phủ định. OWL không mặc định là paraconsistent, không chọn OWL làm engine.
+- E46: OMG DMN https://www.omg.org/dmn/index.htm : decision tables/business decisions; ứng viên notation cho quyết định, không tuyên bố L01 tuân thủ DMN hoặc dùng standard này.
+Nguồn web đã tra trong S08, mức review chọn lọc; chưa audit engine, chưa so sánh hiệu năng logic.

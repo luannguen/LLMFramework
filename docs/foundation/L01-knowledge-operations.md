@@ -1,5 +1,5 @@
 # L01 — Phép biến đổi và hiệu chỉnh tri thức
-Canonical companion draft v0.1 | S07 | OPEN. Nguồn định nghĩa: L01-problem-foundation.md, formal notation: L01-knowledge-system.md. Không phải API contract, code, kiến trúc hay lựa chọn thuật toán. Mục tiêu: phục vụ problem recognition/readiness, không xây một hệ tri thức mọi lĩnh vực.
+Canonical companion draft v0.2 | S07 | OPEN. Nguồn định nghĩa: L01-problem-foundation.md, formal notation: L01-knowledge-system.md. Không phải API contract, code, kiến trúc hay lựa chọn thuật toán. Mục tiêu: phục vụ problem recognition/readiness, không xây một hệ tri thức mọi lĩnh vực.
 
 ## 1. Prior art
 AGM belief revision (E38) định nghĩa expansion/contraction/revision trong một hệ hình thức; Katsuno–Mendelzon (E39) phân biệt revision của belief với update khi world thay đổi; TMS của Doyle (E40) ghi lý do và phụ thuộc để hiệu chỉnh; nonmonotonic logic (E41) nghiên cứu kết luận có thể rút lại. L01 có thể kế thừa nguyên lý, không mặc định dùng toàn bộ formalism, logical closure, graph store, proof assistant hoặc code. Chưa audit các implementation.
@@ -34,3 +34,6 @@ Phép kiểm tra trước commit tri thức: claim đang thay đổi thuộc typ
 
 ## 5. Áp dụng cho chính L01
 D08 yêu cầu mục đích rõ. Thông tin này material vì quyết định scope, metrics, prior art, có cần code và khi nào kết thúc đều phụ thuộc. README chứa mục đích draft và tiêu chí thành công; chưa coi là owner acceptance. OP06/OP11 đã được dùng ở mức thảo luận để review AX-01–04 (Knowledge System §10): giữ formal reasoning có điều kiện, không phong axiom. OP05 khảo sát E37–E41. OP14: đủ tạo tài liệu review, chưa đủ xây implementation, freeze, hay tuyên bố hiệu quả. M15–18 và C22–29 là draft để kiểm chứng, chưa có benchmark. Không tiếp tục tạo operator vô hạn: chỉ mở rộng khi case/evidence cho thấy gap ảnh hưởng mục tiêu.
+
+## 6. S08 — Operator và function
+Trong toán học, operator thường là một hàm đặc biệt hoặc ánh xạ giữa cấu trúc; không đặt ranh giới tuyệt đối. Trong L01, dùng quy ước OP mô tả phép biến đổi nguyên thủy/khái niệm, FN mô tả công cụ thực hiện một tác vụ với input/output, scope, guard, evidence, postconditions, failure và trace; FN có thể phối hợp nhiều OP. Logical connectives là operator với truth tables; Challenge/Observe/Revise là phép biến đổi trạng thái, không nhất thiết có bảng chân trị nhị phân hoặc deterministic/pure. Xem [Logic and Decision §6](L01-logic-and-decision.md) cho contract mẫu, không tạo API hay implementation bắt buộc. FN không được tuyên bố thành công chỉ vì hoàn thành một chuỗi OP; kiểm chứng outcome/readiness.

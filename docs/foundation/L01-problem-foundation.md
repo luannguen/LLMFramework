@@ -1,5 +1,5 @@
 # L01 — Problem Foundation
-Canonical research draft v0.4 | 2026-11-29 | OPEN, chưa nghiệm thu.
+Canonical research draft v0.5 | 2026-11-29 | OPEN, chưa nghiệm thu.
 D05 yêu cầu ưu tiên lớp này. Tên L01 và các điều kiện bên dưới do assistant đề xuất. Đây là nguồn tham chiếu duy nhất hiện hành cho nội dung L01, không phải chân lý tuyệt đối, không phải kiến trúc runtime hoặc spec triển khai. Sau review/validation mới freeze revision làm baseline cho lớp sau; cập nhật bằng decision record, giữ Git history.
 
 ## 1. Problem statement
@@ -95,3 +95,6 @@ L01 cần tự áp dụng đối với chính dự án: hỏi liệu biết thê
 
 ## 12. D08 — Mục đích và tính có thể hiệu chỉnh
 Mục đích, phạm vi, outcome và non-goals đề xuất được duy trì tại [README](../../README.md), không tạo bản sao cạnh tranh. L01 là tầng nhận diện vấn đề có căn cứ và readiness theo action, không phải lời hứa biết tuyệt đối hoặc chọn giải pháp tối ưu toàn cục. Các phép biến đổi tri thức tại [Knowledge Operations](L01-knowledge-operations.md); formal catalog/việc review tiên đề tại [Knowledge System](L01-knowledge-system.md). Khi model thiếu trạng thái thật hoặc evidence sai, không thu hẹp một cách mù quáng; mở lại mô hình/khung tham chiếu và kiểm tra dependency. Mục tiêu hiện tại là review, không chọn runtime. Các nội dung S07 vẫn draft, chưa nghiệm thu.
+
+## 13. D09 — Logic và điều kiện vận hành
+[Logic and Decision](L01-logic-and-decision.md) là nguồn canonical draft cho trạng thái hỗ trợ evidence, phép logic, bảng readiness và contract hàm. Phân biệt claim đúng trong thực tại, trạng thái evidence, phê duyệt và quyền hành động. Bảng chân trị là công cụ cho connective đã xác định, không thay thế ontology, quantifier, domain reasoning, evidence quality, TMS, materiality hoặc empirical validation. L01 cần giữ open-world default khi chưa có chứng minh completeness, scope/temporal identity và provenance. Mục đích tại README là working baseline, chưa freeze.

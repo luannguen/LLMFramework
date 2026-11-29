@@ -1,6 +1,6 @@
 # L01 — Hệ thống tri thức và nền tảng hình thức
 
-Canonical companion draft v0.2 | 2026-11-29 | OPEN.
+Canonical companion draft v0.3 | 2026-11-29 | OPEN.
 D07 xác nhận nhu cầu tổ chức tri thức. Cấu trúc, tiên đề, ký hiệu, mệnh đề và phương pháp dưới đây là đề xuất chưa nghiệm thu. Entry point: [L01 Problem Foundation](L01-problem-foundation.md). File này sở hữu taxonomy và formal catalog; không thay thế định nghĩa vận hành, evaluation hoặc evidence hiện có.
 
 ## 1. Phương pháp luận xây hệ tri thức
@@ -165,3 +165,6 @@ Giả sử W và F cố định, evidence E là tập predicate exact về cùng
 Nếu trạng thái thực không thuộc W tại snapshot, mọi W' ⊆ W cũng không chứa trạng thái thực. Chứng minh: nếu w thực thuộc W' thì thuộc W, mâu thuẫn. Vì vậy filtering/elimination trong model cố định không thể chữa model thiếu trạng thái; có thể cần model expansion/repair hoặc sửa representation và F. Không suy ra mọi conflict do model thiếu; cần kiểm tra observation, authority, definition, state change và measurement. Không chứng minh AI có thể tự phát hiện mọi missing model.
 
 Phép biến đổi/hiệu chỉnh: [L01 Knowledge Operations](L01-knowledge-operations.md). E38–E41 là prior art, không coi tên hàm là phát minh hoặc kiến trúc. D08 có hiệu lực về hướng quản trị, không tự phê duyệt ASM/DEF/PR mới.
+
+## 11. S08 — Logic catalog
+L01-DEF-08: trạng thái hỗ trợ bằng chứng 4 giá trị; L01-NOT-02: cặp bit support/refutation; L01-IR-01: connective semantics ứng viên; L01-PR-06: phản mô hình cho explosion trong fragment FDE; L01-MTH-05: đánh giá readiness qua decision table; định nghĩa, truth tables, giới hạn và kiểm tra hữu hạn ở [Logic and Decision](L01-logic-and-decision.md). Không đồng nhất epistemic status với lifecycle hoặc chân lý thực tại. T/F/N/B không thêm tiên đề mới, không là probability. E42–E46 là prior art. Mục tiêu và lựa chọn logic còn draft; chưa có theorem/LAW được nghiệm thu.

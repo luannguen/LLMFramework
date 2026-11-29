@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.6 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.7 (draft)
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -16,6 +16,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.6 (draft)
 - D07: Chủ dự án yêu cầu tổ chức L01 thành hệ tri thức có cấu trúc (tiên đề, định lý, định luật, mệnh đề, khái niệm, phương pháp, ký hiệu, công thức, v.v.), phân biệt điều cần thảo luận, chứng minh, thu dữ kiện và điều thay đổi theo thời gian. Tích lũy nội dung có giá trị sau mỗi lần thảo luận; áp dụng L01 cho chính L01. Đây là quyết định về cách tổ chức nghiên cứu, không phê duyệt mặc nhiên từng tiên đề hoặc công thức.
 
 - D08: Chủ dự án yêu cầu tiên đề tối thiểu, không tuyệt đối hóa tri thức do hạn chế quan sát; L01 phải mở cho cập nhật, phản biện và suy luận. Cần làm rõ mục đích dự án/L01 trước mở rộng; nghiên cứu các phép phổ quát hóa, thu hẹp, cập nhật, phản biện, suy luận, loại trừ, chứng minh như gợi ý, không tự xem là API/kiến trúc. D08 xác nhận định hướng, không phê duyệt cụ thể mục đích draft, operator hay tiên đề.
+
+- D09: Chủ dự án yêu cầu tiếp tục theo mục đích đã có; nghiên cứu toán tử, hàm, bảng chân trị, điều kiện còn thiếu để tạo công cụ sử dụng được, và đo khả năng phát hiện/hiệu chỉnh/phục hồi. Ví dụ một người mất bộ phận cơ thể vẫn là người cho thấy cần phân biệt bản chất/phân loại, thuộc tính, nhận dạng và điều kiện suy luận. Working purpose S07 được dùng để tiếp tục; không coi lời đồng ý chung là duyệt từng logic, function hay implementation.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả thực nghiệm.
@@ -48,6 +50,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - Review AX-01–04: đề xuất chuyển AX-01 thành ASM-01 (model coverage), AX-02 thành ASM-02 (observational decision rule), AX-03 thành DEF-07 (validity), AX-04 thành PR-04 (suy ra từ định nghĩa evidence exact/static); không có tiên đề riêng nào được chấp nhận. Giữ ID cũ như lịch sử, cập nhật dependency đang dùng, không phủ nhận chứng minh conditional. Chưa review độc lập. Xem Knowledge System §5/10.
 - [Knowledge operations](foundation/L01-knowledge-operations.md) tổng hợp phép nhận thức và hiệu chỉnh dựa AGM, Katsuno/Mendelzon, TMS, nonmonotonic logic. Không đồng nhất mở rộng tri thức với thu hẹp thế giới; chứng minh không xác thực premise; loại trừ có điều kiện; có model repair/reopen, provenance, alternative support. Operator là mô tả input/output, chưa chọn implementation.
 - Bổ sung test vectors và metrics revision (draft). Next: xác nhận mục đích/phạm vi, đối chiếu prior art về revision và HVE, review axioms/definitions, chốt protocol trước pilot; chưa benchmark, chưa code. R00A/L01 OPEN.
+
+## Tiến độ S08 / L01
+- [Logic and Decision](foundation/L01-logic-and-decision.md): phân biệt truth vs evidence support vs decision; đối chiếu Belnap–Dunn, open-world, necessary/sufficient conditions, identity, DMN; draft 4 trạng thái T/F/N/B, NOT/AND/OR và evidence merge; readiness decision table scoped high-risk; typed function contracts và tối thiểu điều kiện sử dụng. Không chọn logic engine.
+- Kiểm tra hữu hạn bằng JS tại phiên S08: 336 assertion pass (52 closure, 4 involution, 48 commutativity, 192 associativity, 32 De Morgan, 8 classical restriction); phản mô hình non-explosion và implication không mặc định. Đây là sanity check toán tử, không phải proof review độc lập, benchmark model, code sản phẩm hoặc validation thực tế.
+- Bổ sung C30–C37, M19–M22 đề xuất về epistemic states, identity/invariance, conflict containment và decision routing; cần oracle/held-out/đối chứng. Bước tiếp: review semantics, rule contracts, kiểm định chuỗi update/retract, thiết kế một pilot end-to-end từ request đến readiness; không mở rộng catalog chỉ để đủ số. L01 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
