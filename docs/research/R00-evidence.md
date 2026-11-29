@@ -35,3 +35,18 @@ E01 trực tiếp chạm ý tưởng đầu: không thể tuyên bố AI tự t�
 | E19 | Bashar Nuseibeh, Weaving Together Requirements and Architectures, 2001, https://doi.org/10.1109/2.910904 | Yêu cầu và kiến trúc cùng tiến hóa, tránh waterfall | Không cung cấp sẵn policy quyết định cho agent |
 
 Khảo sát trên abstract/trang dự án; chưa đọc toàn văn đầy đủ hoặc audit/run. Nhận diện intent không mới; cần đối chứng cả requirements engineering và agent có clarification. Khoảng trống cụ thể cần kiểm tra: quyết định xuyên tầng, cân nhắc no-change, evidence môi trường, thẩm quyền và chi phí/rủi ro vòng đời, không chỉ làm rõ input để sinh code. Không tuyên bố tính mới trước systematic review.
+
+## Bổ sung L01 — nguồn đã tra cứu 2026-11-29
+| ID | Nguồn | Liên quan và giới hạn |
+|---|---|---|
+| E20 | Pamela Zave, Foundations of Requirements Engineering: https://pamelazave.com/fre.html ; Zave & Jackson 1997, https://doi.org/10.1145/237432.237434 | Phân biệt domain knowledge, requirement, specification; trang tác giả và bibliographic record, chưa review toàn văn |
+| E21 | ISO/IEC/IEEE 29148:2018, https://www.iso.org/standard/72089.html ; https://standards.ieee.org/ieee/29148/6937/ | Quy trình và đặc tính yêu cầu, áp dụng lặp; mới đọc mô tả công khai, không tuyên bố tuân thủ đầy đủ tiêu chuẩn trả phí |
+| E22 | NASA SE Handbook, https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/ ; https://www.nasa.gov/reference/4-0-system-design-processes/ ; https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/ | Stakeholder, MOE, MOP, phân biệt verification/validation; đọc trang web, không áp quy trình aerospace đầy đủ vào mọi task |
+| E23 | Victor Basili 1992, Goal/Question/Metric, https://drum.lib.umd.edu/items/8119803a-362b-42ec-b6ce-2311713e7236 ; https://swehb.nasa.gov/spaces/SWEHBVC/pages/50889003/7.14%2B-%2BImplementing%2BMeasurement%2BRequirements%2Band%2BAnalysis%2Bfor%2BProjects | Gắn metric với câu hỏi và mục tiêu; chưa đọc toàn văn báo cáo 1992 |
+| E24 | Lehrer & Wang 2024, https://doi.org/10.1007/s00199-023-01543-8 | Stopping problem dưới trạng thái bất định; đọc abstract, không chuyển trực tiếp mô hình kinh tế thành policy agent |
+| E25 | Farquhar et al. 2024, https://doi.org/10.1038/s41586-024-07421-0 | Semantic entropy phát hiện một phần hallucination; không đo được mọi unknown hoặc intent thiếu trong môi trường |
+| E26 | Microsoft HVE Core, https://github.com/microsoft/hve-core ; https://github.com/microsoft/hve-core/blob/main/docs/agents/project-planning/brd-prd-builders.md | Tài liệu mô tả BRD/PRD agents với discover/define/validate, measurable requirements, session state, quality gates; đã đọc docs, chưa pin SHA/audit/run; ứng viên reuse và đối chứng trực tiếp |
+| E27 | The Clarification Challenge, https://serval-uni-lu.github.io/clarification-competition/ ; ClarifyGPT https://doi.org/10.1145/3660810 | Đã có đánh giá hành vi làm rõ yêu cầu coding; chưa tái lập, không đại diện mọi workflow |
+| E28 | Knowing but Not Showing, https://arxiv.org/abs/2605.25284 | Preprint: phân biệt nhận biết ambiguity với hành động hỏi; chỉ đọc abstract, chưa tái lập |
+
+Nguồn trên được tra cứu trong phiên S04. Các nguồn cũ E01–E19 không được xác minh lại toàn bộ ở phiên này; tình trạng prior art vẫn sơ bộ. Không có tuyên bố tính mới hoặc số liệu hiệu năng L01.

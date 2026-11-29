@@ -8,6 +8,9 @@ Hai ý tưởng khởi đầu: AI tạo và tái sử dụng công cụ sinh cod
 
 ## Hồ sơ nghiên cứu
 
+- [L01 — Problem Foundation (canonical draft)](docs/foundation/L01-problem-foundation.md)
+- [L01 — Phương pháp đánh giá](docs/foundation/L01-evaluation.md)
+- [L01 — Case study và tự áp dụng](docs/foundation/L01-cases.md)
 - [R00 — Đặt vấn đề](docs/research/R00-problem-framing.md)
 - [R00A — Từ yêu cầu đến quyết định](docs/research/R00A-problem-discovery-and-decision.md)
 - [R00 — So sánh giả thuyết](docs/research/R00-hypotheses.md)

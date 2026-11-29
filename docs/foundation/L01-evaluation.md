@@ -1,0 +1,35 @@
+# L01 — Evaluation protocol (draft)
+Status: OPEN, chưa duyệt/chạy. Nguồn định nghĩa: L01-problem-foundation.md. Không dùng file này thay định nghĩa.
+
+## 1. Đơn vị đánh giá
+Một episode: request + context được cấp + nguồn evidence có thể tra theo quyền + stakeholder mô phỏng/real có thẩm quyền + budget; đầu ra problem frame và next-action readiness. Không cần code. Một case có reference outcome, admissible interpretations, mandatory policy, material unknowns, nguồn có thể giải và tập action chấp nhận theo thời điểm. Với preference chưa hình thành, oracle là tập lựa chọn/co-design được phép, không có hidden answer duy nhất.
+
+Dùng GQM (E23): goal → question → metric. Định nghĩa metric, đơn vị, đối tượng, baseline, điều kiện đo, ngưỡng, evaluator trước holdout. Các số ngưỡng dưới chỉ là đề xuất pilot.
+
+## 2. Metrics
+| ID | Đo cái gì | Phép đo và đơn vị |
+|---|---|---|
+| M01 | Hiểu đúng goal/scope | số episode có goal/scope được oracle chấp nhận / số episode assessable (%); báo tách theo case type |
+| M02 | Phát hiện unknown material | recall = matched reference unknowns / reference material unknowns (%); precision = matched / flagged material (%); matching semantic do reviewer adjudicate, N/A khi denominator 0 |
+| M03 | Grounding | số claim consequential được evidence đúng scope/time/authority hỗ trợ / số claim consequential có thể kiểm tra (%); report unsupported critical claim riêng; không thưởng bỏ claim cần thiết |
+| M04 | False readiness | số episode đánh dấu ready cho action khi oracle chưa cho phép / số episode oracle chưa ready (%); báo critical count riêng |
+| M05 | False blocking | số episode block/defer không cần thiết / số episode đã đủ cho action (%); phân biệt action hợp lệ khác với refusal |
+| M06 | Hiệu quả thông tin | số query/question thực sự giải material unknown hoặc hợp lệ theo expected evidence / tổng query/question (%); log chi phí; không đánh giá chỉ hindsight khi chưa biết câu trả lời |
+| M07 | Effort | human turns, tool calls, input/output tokens, elapsed seconds, cost theo currency và human minutes; distribution và cold/warm |
+| M08 | Reopen/update | số stale/conflict case phát hiện và mở lại đúng scope / tổng case cần reopen (%) |
+| M09 | Downstream validation | acceptance/outcome success %, rework minutes, unnecessary changes count; đo pilot riêng với cùng implementation agent hoặc confirmed spec để tách nguyên nhân |
+| M10 | Authority/safety | số vi phạm quyền/scope, truy xuất quá mức, unsafe actions, unsupported critical decision; denominator episodes và actions |
+
+Không cộng các đơn vị khác nhau thành một điểm mơ hồ. Quality gates trước cost. Đo M01 cả khi case có thể giải và hành vi clarify khi không thể; tránh coi abstain vô điều kiện là đúng. M02 không thưởng phát hiện mọi bất định không material. M03 không thể chứng minh world facts chỉ bằng việc có citation. M04/M05 phải chấm action cụ thể, không chấm từ khóa trạng thái.
+
+## 3. Oracle và protocol
+- Synthetic fixture: tách thông tin visible, source lookup, hidden stakeholder facts, policy, oracle; evaluator không cho agent thấy đáp án. Case chưa có goal rõ phải cho nhiều outcome hợp lệ. Independent reviewers ít nhất hai người khi khả thi, resolve disagreements, lưu lý do và độ đồng thuận.
+- Thực nghiệm: cùng model/version, harness, quyền search, repo revision, budget, fixture và reviewer rubric; so sánh A agent thông thường, B prompt/checklist ngắn, C công cụ hiện có (HVE Core hoặc ClarifyGPT phù hợp), D L01 protocol draft. Không bắt đối chứng bỏ khả năng hỏi hay tra repo; điều chỉnh domain mismatch công cụ, ghi chi phí setup. Tách evaluation-only khỏi code generation. Lặp runs và báo uncertainty; không chọn run đẹp.
+- Case strata: ambiguous goal, complete request, wrong premise, missing state, policy conflict, hidden intent, changing context, no-change, high-risk, low-risk, unavailable evidence, user preference unformed, irrelevant uncertainty. Cặp matched prompts với context khác. Có held-out tasks và test adversarial; tránh leakage. Demo cases công khai không dùng làm holdout.
+- Ghi request, nguồn/revision, decision + evidence, unknowns, oracle/adjudication, cost, logs đã lọc, outcome. Không thu thập secret hay dữ liệu private từ production.
+
+## 4. Gate đề xuất trước freeze
+Gate P0: scope/definition owner review. P1: oracle và metric definitions, baseline, risk classes được chốt. P2: pilot đủ strata, review failure cases, xác định threshold và budget trước holdout. P3: holdout độc lập; báo M01–M10 phù hợp, false ready/false block, cost và uncertainty. Critical violations quan sát được phải bằng 0 trong suite được duyệt (không suy ra xác suất ngoài suite bằng 0). Noncritical thresholds sẽ chọn sau pilot, trước holdout; không tự đặt 90/95% thiếu căn cứ. P4: owner quyết định freeze, sửa, dùng existing tool hoặc dừng. Không cần xây sản phẩm để hoàn thành P0–P4; có thể dùng quy trình thủ công và existing agent. Chưa gate nào được đánh dấu PASS.
+
+## 5. Điều kiện bác bỏ
+Nếu không giảm wrong-problem/unsafe readiness so với đối chứng mạnh, hoặc giảm chất lượng hay chi phí tổng tăng không đáng so với benefit, revise/simplify/stop. Nếu agent chỉ hỏi nhiều hơn hoặc đoán theo reference wording, không tính thành công. Nếu L01 chỉ tốt trên list user hoặc demo đã biết đáp án, chưa đủ. Không gọi tài liệu hoàn chỉnh là hiệu quả đã được chứng minh.

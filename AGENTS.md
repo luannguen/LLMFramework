@@ -8,3 +8,5 @@
 6. Nguồn công khai cần link, ngày truy cập, giới hạn bằng chứng; phân biệt đọc tài liệu, audit source, chạy thử, benchmark. Không sao chép code bên ngoài khi chưa xem giấy phép.
 7. Repo công khai: không commit secrets, dữ liệu thật, log nhạy cảm hoặc mã nguồn riêng tư chưa có phép. Thí nghiệm cô lập; không đụng production.
 8. Đề xuất và phân tích bằng tiếng Việt; thuật ngữ kỹ thuật giữ tiếng Anh khi cần. Khi báo cáo commit, xác minh ref và ghi rõ điều chưa kiểm chứng.
+
+9. D05: ưu tiên xây dựng và kiểm chứng lớp nhận diện vấn đề L01 trước các lớp sau. Đọc docs/foundation/L01-problem-foundation.md làm nguồn tham chiếu bản nháp duy nhất cho L01; không sao chép thành spec cạnh tranh. Áp dụng tỷ lệ thuận với rủi ro, ghi rõ điều đã biết/chưa biết, quyết định được phép tiếp theo và điều kiện mở lại. L01 chưa được nghiệm thu; không biến ví dụ, ngưỡng đề xuất hay giả thuyết thành chính sách bắt buộc của sản phẩm.

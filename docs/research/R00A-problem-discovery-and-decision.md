@@ -65,3 +65,6 @@ H11 — Tách đánh giá quyết định khỏi đánh giá implementation giú
 
 ## 8. Prior art và giới hạn
 Xem E13–E19 trong [R00-evidence](R00-evidence.md). Problem Frames, KAOS, Twin Peaks, clarification research và decision theory là các đối chứng/nền tảng; không tuyên bố phát minh mới. Benchmark bổ sung ở [R00-evaluation](R00-evaluation.md#7-bổ-sung-decision-level-benchmark-theo-d04-draft). Chưa chạy thử, không có số liệu cải thiện hay kiến trúc được duyệt.
+
+## 9. D05 — Nguồn chuẩn lớp nhận diện
+Nội dung nghiên cứu chi tiết tiếp tục trong [L01 Problem Foundation](../foundation/L01-problem-foundation.md), nguồn tham chiếu canonical draft duy nhất của lớp này. R00A giữ vai trò bối cảnh/lịch sử nghiên cứu, không tạo quy tắc song song. Chưa chuyển sang implementation.

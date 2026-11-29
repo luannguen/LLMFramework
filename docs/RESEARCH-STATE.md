@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.2 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.3 (draft)
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -8,6 +8,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.2 (draft)
 - D03: Phải nghiên cứu hiệu quả thực của việc AI tạo generator và khả năng thiết kế framework phù hợp cho AI.
 
 - D04: Chủ dự án xác nhận trọng tâm là nghiên cứu khả năng AI lựa chọn cách giải quyết bài toán phần mềm tối ưu; nhận diện vấn đề, môi trường, ngữ cảnh, mục đích và phản biện yêu cầu là ưu tiên trước lựa chọn cách code. Codegen là phương án cấp thực thi, không phải mục tiêu trung tâm.
+
+- D05: Chủ dự án yêu cầu ưu tiên hoàn thiện lớp đầu tiên: nhận diện đúng yêu cầu/vấn đề, nhận biết thiếu thông tin, xác định khi nào đủ để tiến hành; có thước đo và căn cứ kiểm chứng. Sau khi hoàn tất, lớp này là nền tảng tham chiếu cho nghiên cứu tiếp. Không mặc định phải xây framework/codegen. Sự dịch chuyển vai trò dev về đặt vấn đề là nhận định định hướng, chưa phải kết luận thực nghiệm về toàn ngành.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả thực nghiệm.
@@ -20,6 +22,12 @@ Nx đã có hướng dùng agent để trích xuất local generator từ cấu 
 
 ## Tiến độ R00A
 Đã mở [phân tích từ yêu cầu đến quyết định](research/R00A-problem-discovery-and-decision.md): phân biệt yêu cầu, ý định, vấn đề, mục tiêu, chính sách, trạng thái môi trường, phương án, đặc tả, thực thi. H8–H11 là giả thuyết mới, không phải kiến trúc. Case list user và benchmark decision-level là minh họa chưa chạy. Bước tiếp: phân loại bất định, quyền quyết định, nguồn evidence, cơ chế xác định khi nào đủ thông tin và khi nào cần dừng/hỏi. R00A vẫn OPEN.
+
+## L01 — Problem Foundation (R00A)
+- [Nguồn chuẩn bản nháp duy nhất](foundation/L01-problem-foundation.md): khung tham chiếu, miền, thước đo, evidence, uncertainty, điều kiện dừng theo hành động, invalidation.
+- [Evaluation](foundation/L01-evaluation.md): oracle, metrics, đối chứng, acceptance gate đề xuất.
+- [Cases](foundation/L01-cases.md): test vectors thủ công và áp dụng cho chính LLMFramework.
+- Trạng thái: OPEN / DRAFT; chưa phê duyệt chi tiết, chưa benchmark. L01 là tên làm việc, không phải module code đã chọn. R00A tiếp tục; chưa chuyển sang xây lớp lựa chọn giải pháp. Cần review chuẩn, kiểm tra prior art (đặc biệt Microsoft HVE Core, ClarifyGPT), chốt protocol/fixtures rồi pilot trước khi freeze baseline. Nếu công cụ sẵn có đáp ứng, ưu tiên đánh giá tận dụng thay vì xây lại.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
