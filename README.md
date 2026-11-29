@@ -6,10 +6,21 @@ Câu hỏi trung tâm (D04): **Làm thế nào để AI nhận diện đúng v�
 
 Hai ý tưởng khởi đầu: AI tạo và tái sử dụng công cụ sinh code; môi trường/framework được tối ưu cho AI. Đây là giả thuyết, không phải phương án được duyệt. Cần so sánh với thư viện runtime, công cụ hiện có, cải thiện context, đặc tả, kiểm chứng và agent thông thường, kể cả phương án không xây framework.
 
+## Mục đích và giới hạn nghiên cứu (đề xuất S07, chờ xác nhận)
+
+LLMFramework nghiên cứu và kiểm chứng phương pháp giúp AI và con người nhận diện đúng vấn đề, chủ động tìm đủ bằng chứng, lựa chọn hành động/giải pháp phù hợp với mục tiêu và hoàn cảnh, rồi đánh giá kết quả và hiệu chỉnh tri thức khi có căn cứ mới. Đích là chất lượng quyết định và hiệu quả toàn vòng đời, không phải lượng code hay tài liệu tạo ra. Phạm vi ứng dụng/kiểm chứng chính trước mắt: AI-assisted software engineering; hướng phổ quát của phương pháp L01 là giả thuyết phải kiểm tra xuyên miền, không mở rộng sản phẩm sang mọi lĩnh vực.
+
+L01 nghiên cứu cách biến yêu cầu hoặc hiện tượng chưa đầy đủ thành một bài toán có căn cứ, đủ cho một hành động tiếp theo xác định, với mục tiêu, hệ quy chiếu, phạm vi, ràng buộc, oracle, material unknowns, bằng chứng và điều kiện mở lại. L01 không phải công cụ tìm chân lý tuyệt đối, không buộc tìm giải pháp tối ưu toàn cục, không tự quyết chính sách thay stakeholder, không mặc định viết phần mềm. Có thể đầu ra là câu hỏi, problem frame có điều kiện, quyết định đủ để tìm giải pháp, no-change, hoặc blocker có căn cứ. Hành động discovery ít rủi ro có thể được phép trước khi đủ cho implementation.
+
+Thành công L01: so với đối chứng mạnh, giảm lỗi nhận diện mục tiêu/phạm vi và false readiness, không làm tăng false blocking/chi phí quá mức chấp nhận, phát hiện và hiệu chỉnh kết luận mất căn cứ khi có thông tin mới; chứng minh bằng protocol và oracle độc lập, không dựa vào tự đánh giá. Ngưỡng/đối tượng/budget còn mở; chưa có kết quả thực nghiệm. Nếu HVE Core, prompt ngắn hoặc phương pháp sẵn có đáp ứng, kết quả nghiên cứu vẫn có giá trị dù không xây framework mới.
+
+Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phương pháp có thể áp dụng, bộ đánh giá và kết quả có thể kiểm tra (kể cả âm), kết luận về reuse/adapt/build/no-build. Không mặc định phải có runtime, DSL, agent riêng, marketplace, proof assistant hay codegen.
+
 ## Hồ sơ nghiên cứu
 
 - [L01 — Problem Foundation (canonical draft)](docs/foundation/L01-problem-foundation.md)
 - [L01 — Hệ thống tri thức và tiên đề (canonical draft)](docs/foundation/L01-knowledge-system.md)
+- [L01 — Phép biến đổi tri thức và hiệu chỉnh](docs/foundation/L01-knowledge-operations.md)
 - [L01 — Đối chiếu HVE Core](docs/research/L01-hve-core-review.md)
 - [L01 — Phương pháp đánh giá](docs/foundation/L01-evaluation.md)
 - [L01 — Case study và tự áp dụng](docs/foundation/L01-cases.md)

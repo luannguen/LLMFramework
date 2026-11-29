@@ -46,3 +46,15 @@ Readiness: đủ cho review/đặt problem frame, thiết kế protocol và kh�
 | C21 | Chọn xây framework | HVE source có chức năng tương tự nhưng chưa có efficacy evidence | Đủ review/pilot, chưa đủ build/adopt; không viết lại theo tên |
 
 C18 acceptance candidate: số hiệu ứng tài chính cho cùng authorized operation theo policy không vượt một; request retried/cross-client/concurrent và timeout sau commit không gây duplicate; giao dịch khác được xác nhận riêng không bị nuốt; UI có feedback pending/outcome và xử lý unknown status. Đo duplicate effects (count per operation), task completion, retry rate theo latency bins (%, giây), reconciliation mismatches (count), thời gian feedback; baseline/threshold UX chưa biết. Không thử bằng tiền thật, không mặc định debounce là giải pháp đúng.
+
+## 5. S07 — test vectors về hiệu chỉnh (giả lập, chưa chạy)
+| Case | Evidence mới | Mong đợi |
+|---|---|---|
+| C22 | W ban đầu chỉ Admin/User; phát hiện service account tồn tại | Không ép vào W cũ; mở model, review scope và các claim phụ thuộc |
+| C23 | Policy mới hiệu lực t2, t1 policy cũ đúng | Update world/time, không tuyên bố t1 sai |
+| C24 | Phát hiện log t1 bị đọc nhầm timestamp | Revise claim về t1, giữ bản ghi cũ và lý do |
+| C25 | Claim có hai căn cứ độc lập; một mất hiệu lực | Reassess căn cứ còn lại, không xóa claim mặc định |
+| C26 | Không tìm thấy API trong một thư mục | Không suy ra repo không có API nếu search không đủ coverage |
+| C27 | Một lần chiên thành công trong bếp cụ thể | Không nâng thành luật mọi loại trứng/bếp; đề xuất generalization có scope và kiểm tra |
+| C28 | HVE có cơ chế giống L01, chưa benchmark | Revise giả thuyết novelty, không suy ra efficacy; chưa quyết định build |
+| C29 | Proof hợp lệ với W static nhưng production state đổi | Giữ theorem conditional; invalidate applicability/decision, không phủ nhận proof |

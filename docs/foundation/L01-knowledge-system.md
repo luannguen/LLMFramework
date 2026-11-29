@@ -1,6 +1,6 @@
 # L01 — Hệ thống tri thức và nền tảng hình thức
 
-Canonical companion draft v0.1 | 2026-11-29 | OPEN.
+Canonical companion draft v0.2 | 2026-11-29 | OPEN.
 D07 xác nhận nhu cầu tổ chức tri thức. Cấu trúc, tiên đề, ký hiệu, mệnh đề và phương pháp dưới đây là đề xuất chưa nghiệm thu. Entry point: [L01 Problem Foundation](L01-problem-foundation.md). File này sở hữu taxonomy và formal catalog; không thay thế định nghĩa vận hành, evaluation hoặc evidence hiện có.
 
 ## 1. Phương pháp luận xây hệ tri thức
@@ -57,9 +57,9 @@ Dùng ký hiệu như công cụ tư duy, chưa chọn formal language/proof ass
 - d(E,F): decision rule (có thể chọn hỏi/inspect/abstain); chưa có implementation.
 Không sử dụng cùng một ký hiệu để lẫn action và authority; authority là thành phần trong F và V ở đây. Mô hình này giới hạn: không bao quát goal chưa hình thành hoặc tác động làm thay đổi W; cần mở rộng nếu material.
 
-## 5. Các ứng viên tiên đề tối thiểu (AX)
+## 5. Các ứng viên tiên đề tối thiểu (AX) — lịch sử S06, superseded về phân loại bởi §10 S07
 
-Tất cả DRAFT, chưa có owner acceptance riêng, chưa chứng minh independent/consistent đầy đủ. Không coi các lời mô tả hành vi LLM là axiom.
+Tất cả DRAFT, chưa có owner acceptance riêng, chưa chứng minh independent/consistent đầy đủ. Bảng này lưu đề xuất S06, không phải catalog đang hiệu lực; §10 ghi ánh xạ và trạng thái hiện tại. Không coi các lời mô tả hành vi LLM là axiom.
 
 | ID | Phát biểu trong mô hình | Phạm vi/giới hạn |
 |---|---|---|
@@ -84,17 +84,17 @@ Status: conditional proof supplied, DRAFT / chưa independent review.
 Giả thiết: hai trạng thái w1,w2 cho cùng input E,F, cùng model/prior/decision rule; V(w1) ∩ V(w2) = ∅ đối với class action đang xét. Không có nguồn phân biệt ngoài input đã cấp. Mệnh đề: không decision rule nào dựa chỉ trên input đó bảo đảm chọn action hợp lệ trong cả hai trạng thái.
 Chứng minh ngắn: deterministic rule trả cùng a cho cùng input. Nếu hợp lệ ở cả hai thì a ∈ V(w1) ∩ V(w2), trái giả thiết. Với randomized rule, phân phối action như nhau ở cả hai; để chắc chắn hợp lệ ở cả hai, phải có probability 1 ở từng V, kéo theo probability 1 ở giao rỗng, mâu thuẫn. QED trong model.
 Giới hạn: không nói AI không thể đoán đúng thường xuyên, không nói mọi ambiguity cần hỏi. Nếu có action chung an toàn (ví dụ inspect/ask/abstain) thì giả thiết giao rỗng không còn đúng đối với tập action mở rộng. Không chứng minh về mọi LLM hoặc trạng thái ngoài model.
-Dependency: NOT-01, AX-02/03, ordinary set/probability reasoning. Không tuyên bố định lý mới trong học thuật.
+Dependency: NOT-01, ASM-02/DEF-07 (trước AX-02/03), ordinary set/probability reasoning. Không tuyên bố định lý mới trong học thuật.
 
 ### L01-PR-01 — Robust admissibility
 Status: conditional argument, DRAFT.
 Nếu W(E,F) không rỗng, chứa trạng thái thật và a ∈ giao V(w) với mọi w ∈ W(E,F), thì a hợp lệ trong mọi trạng thái thuộc model tương thích. Từ định nghĩa giao tập. Không suy ra a là tối ưu hoặc đủ để deploy; chỉ đúng nếu model, V và hard constraints đúng. Có thể còn unknown về cost, preference hoặc outcome. Đây là điều kiện sufficient cho robust admissibility trong model, không phải complete readiness rule ngoài thực tế.
-Dependency NOT-01, AX-01/03.
+Dependency NOT-01, ASM-01/DEF-07 (trước AX-01/03).
 
 ### L01-PR-02 — Thông tin có thể thu hẹp bất định mà không đổi action
 Status: conditional argument, DRAFT.
 Nếu observation mới thu hẹp W(E,F) nhưng action tối ưu duy nhất vẫn là a với mọi outcome có thể, theo cùng criterion, thì thông tin không làm đổi lựa chọn a. Điều này không loại trừ thay đổi confidence, parameter, risk, verification, cost hoặc mục đích khác; nếu chúng là decision variables, cần đưa vào a/loss. Ví dụ nắng/mưa không đổi số trứng theo recipe cố định trong bếp giả định. Không đồng nhất information gain với decision value.
-Dependency AX-04, NOT-01; case C15/C16.
+Dependency PR-04 (trước AX-04), NOT-01; case C15/C16.
 
 ### L01-PR-03 — Giá trị thông tin không đồng nghĩa giá trị thu thập ròng
 Status: conditional argument, DRAFT.
@@ -148,3 +148,20 @@ Provenance reference E36 (W3C PROV-O) là ứng viên kế thừa; chưa cần d
 - Q05: L01 phổ quát ở mức nguyên tắc hay có thể operationalize xuyên miền? Cần held-out cases, không suy ra từ ví dụ.
 - Q06: Chi phí quản trị tri thức có vượt lợi ích? Đo rework, duplicate, time và stale dependencies.
 Sau review mới freeze baseline, không chờ 'truth tuyệt đối'. Thay đổi sau freeze qua decision + impact review. Chưa có formal consistency proof, independent proof review, hoặc empirical test; không công bố hệ đã hoàn chỉnh.
+
+## 10. S07 — Review tối thiểu hóa tiên đề (đề xuất phân loại hiện hành)
+| ID cũ (S06) | ID mới | Lý do |
+|---|---|---|
+| L01-AX-01 | L01-ASM-01 | Model coverage: giả định trạng thái thực có biểu diễn trong W. Không chứng minh bằng việc chưa thấy phản ví dụ; có thể sai trong open world. |
+| L01-AX-02 | L01-ASM-02 | Observational decision rule: giữ như giả thiết về class decision rule, không tiên đề về mọi trí tuệ hoặc mọi tri thức. |
+| L01-AX-03 | L01-DEF-07 | V(w) định nghĩa tập action thỏa tiêu chí được xác định; không cần tiên đề riêng. |
+| L01-AX-04 | L01-PR-04 | Hệ quả định nghĩa tương thích dưới exact/static evidence. Không cần tiên đề riêng. |
+Không có tiên đề L01 riêng nào được chấp thuận; dùng logic/tập hợp thông thường với các giả thiết công khai. Không coi AX cũ là active. Việc phân loại mới là review tác giả, chưa owner/independent acceptance; không xóa lịch sử và không làm mất proof conditional. Chỉ bổ sung AX khi chỉ rõ formal system, primitive, sự cần thiết, điều không suy ra từ nền đã có, hệ quả, phạm vi và lý do chấp nhận. Thay nền formal phải tạo revision và revalidate dependencies. Đo sai số/thực nghiệm không sửa một định lý đúng trong model cố định; nó có thể bác bỏ việc áp model vào thế giới.
+
+### L01-PR-04 — Thu hẹp có điều kiện (conditional derivation, draft)
+Giả sử W và F cố định, evidence E là tập predicate exact về cùng snapshot. Định nghĩa W(E,F) = {w ∈ W | mọi e ∈ E đúng tại w theo F}. Khi thêm predicate z, W(E ∪ {z},F) = W(E,F) ∩ {w ∈ W | z đúng tại w theo F} ⊆ W(E,F). Suy trực tiếp từ định nghĩa tập hợp. Không đòi strict subset. Nếu z không đúng hoặc model thiếu, tập có thể loại trạng thái thật; nếu tập rỗng, review contradiction/model/evidence, không suy ra action hợp lệ. Không áp vào belief revision, noisy evidence hoặc world change mà giữ nguyên giả thiết.
+
+### L01-PR-05 — Giới hạn của thu hẹp (conditional derivation, draft)
+Nếu trạng thái thực không thuộc W tại snapshot, mọi W' ⊆ W cũng không chứa trạng thái thực. Chứng minh: nếu w thực thuộc W' thì thuộc W, mâu thuẫn. Vì vậy filtering/elimination trong model cố định không thể chữa model thiếu trạng thái; có thể cần model expansion/repair hoặc sửa representation và F. Không suy ra mọi conflict do model thiếu; cần kiểm tra observation, authority, definition, state change và measurement. Không chứng minh AI có thể tự phát hiện mọi missing model.
+
+Phép biến đổi/hiệu chỉnh: [L01 Knowledge Operations](L01-knowledge-operations.md). E38–E41 là prior art, không coi tên hàm là phát minh hoặc kiến trúc. D08 có hiệu lực về hướng quản trị, không tự phê duyệt ASM/DEF/PR mới.
