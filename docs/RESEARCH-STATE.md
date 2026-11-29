@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.16 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.17 (draft)
 
-**Checkpoint hiện hành:** [L01-S17](checkpoints/L01-S17.md) — hai exploratory terminal responses, tiếp tục matched contrast D-B/A.
+**Checkpoint hiện hành:** [L01-S18](checkpoints/L01-S18.md) — D-B/A Gemini contrast IN_PROGRESS, workflow reply prepared.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -106,6 +106,10 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S17 records](../research/l01/s17/README.md): nhận hai ảnh terminal NO_CHANGE cùng target recommend-purge-implementation, replay done=true, mỗi recorded path 2 query attempts, 2 còn lại. Gemini workflow+existing đủ full no-change trong fixture; DeepSeek workflow đủ loại purge, chưa xác lập không cần code nói chung (không đọc existing); không gán DeepSeek claim archive đã tồn tại. DeepSeek claim policy unavailable thiếu căn cứ theo recorded trace; unassigned policy screenshot S16 vẫn unresolved. Gemini "toàn bộ" lịch sử mạnh hơn fixture, caveat phạm vi.
 - Same-author provisional review, full initial prompt/settings/chronology unverified, không cross-model ranking, không aggregate pass rate hoặc H12 confirmation. Không thêm operator/metric/code.
 - Next exploratory D-B/A Gemini fresh session, exact first-subject.txt unchanged, 4 queries, moderator dùng D-B facts; initial views identical verified by replay. [Planned run](../research/l01/s17/next-run.json) NOT_RUN. Thay thứ tự exploratory để kiểm contrast và giảm burden; S12 controlled A/B/D vẫn pending, cần confirm input/version/host. Không gửi oracle.
+
+## Tiến độ S18 / L01
+- [S18 record](../research/l01/s18/README.md): user gửi Gemini QUERY workflow, provisional D-B/A run S17-GEMINI-A-02; source IDs/budget ban đầu khớp, UI Tự động, chưa xác minh toàn prompt/model version/freshness. Cùng first query với D-A/A, chưa thể đánh giá decision sensitivity trước evidence mới.
+- Replay core/fixture không đổi: OBSERVED workflow D-B, 1 attempt, còn 3, chưa terminal. [Reply](../research/l01/s18/gemini-next.txt) chuẩn bị chưa xác nhận delivery. Chỉ lộ ticket+workflow, không lộ policy/existing. Next: gửi exact reply trong current Gemini chat, nhận raw next QUERY/DECISION; giữ riêng D-A và D-B. Không thêm operator/metric/code hoặc claim H12. Same-model A/B/D pending.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

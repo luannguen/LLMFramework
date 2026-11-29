@@ -39,3 +39,6 @@ Hai trace S15 tiếp tục theo [S16 records](../../research/l01/s16/README.md);
 
 ## S17 — First terminal observations
 [S17 records](../../research/l01/s17/README.md) has two actual terminal outputs and same-author review, not controlled A/B/D. Distinguish grounded rejection of purge from full no-change (goal already achieved). Record unsupported source availability separately; no assumption that unobserved is unavailable. Do not relabel decisions or change S12 oracle to favor subjects. Next exploratory D-B/A with Gemini only to reduce moderator burden; exact same initial prompt, verified identical views. This changes proposed ordering for exploration, not controlled design. No new metric or operator. Controlled comparison pending.
+
+## S18 — Matched contrast in progress
+[S18 record](../../research/l01/s18/README.md) begins provisional Gemini D-B/A after S17 D-A terminal. Same initial view and first source request; full prompt/model version/freshness unverified. D-B workflow reply prepared by unchanged replay; one query charged, three left. Decision sensitivity not evaluated until evidence is received and subsequent response observed. No treatment/rubric change, no comparative result.
