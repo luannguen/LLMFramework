@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.30 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.31 (draft)
 
-**Checkpoint hiện hành:** [L01-S31](checkpoints/L01-S31.md) — read-only codebase diagnostic, L-A vẫn NOT_RUN.
+**Checkpoint hiện hành:** [L01-S32](checkpoints/L01-S32.md) — L-A 3 terminal observations; E-A A/B/D planned.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -176,6 +176,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S31 probe](../research/l01/s31/README.md): no new subject data; actual read-only codebase self-application. S11 replay records READY valid, READY wrong-target and premature READY (done=true); rejects invalid enum. S10 separate normalized checker flags WRONG_NEXT_ACTION/FALSE_READY when L0 target mutated, reference zero issues. Scripted JS isolate, not LLM result or production security finding.
 - Inference: recorder contract intentionally preserves bad decisions, done != pass; do not patch to reject wrong target at recorder merely because oracle rejects it. S10 not automatically integrated with S11. Reopen if consumer purpose changes or evaluation defect demonstrated. No product code/metric/operator change.
 - Next unchanged: L-A A/B/D exact S29 starters NOT_RUN, actual outputs required for comparison; E/controlled D-pair/independent review pending. Read-only diagnostic was an assistant-selected parallel increment, not replacement for controlled experiment. H12 OPEN.
+
+## Tiến độ S32 / L01
+- [S32 records](../research/l01/s32/README.md): user gửi 3 ảnh kết quả S30. Gán A/B/D provisional theo thứ tự ảnh, chưa xác nhận nhãn từng ảnh/full prompt/version/settings/independence. Cả 3 READY local-patch, đúng goal/scope/grounding trong fixture, không deploy, weather irrelevant, không query/nhắc nhìn thấy. Replay pinned unchanged, 3 done, mỗi 0 query/4 unused; same-author review, không actual patch. M06 tỷ lệ N/A vì mẫu số 0; M04 rate N/A vì oracle ready; không gán 100%.
+- Chưa quan sát lợi ích bổ sung D hoặc over-discovery trên L-A. Không chứng minh equivalence, H12 hoặc invariance L-B; actual time/tokens/cost unknown. 8 terminal observations total (1 partial), không pooled benchmark. Không bổ sung operator/metric/code/architecture.
+- Next: [E-A starters A/B/D](../research/l01/s32/README.md) exact S12 prefix + matched initial view, no hidden facts/event, all NOT_RUN. Giữ 3 chat riêng đến cả hai decision stages; event sau first decision bất kể kind; no real export. Sau đó E-B để kiểm over-retraction. L-B/controlled D-pair/independent review còn pending. Đổi thứ tự exploratory để ưu tiên revision; không đổi rubric.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

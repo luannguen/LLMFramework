@@ -75,3 +75,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S30 — Reproducibility audit
 [S30 audit](../../research/l01/s30/README.md) reproduces 19 controls, 11 walkthroughs and 11 distinct stored replay records using existing function bodies in JS isolate. Not new model runs. L-A common prompt retains unrelated purge-specific instruction; possible priming/overhead unmeasured. Keep fixed treatment for current batch; version and rerun if changed later. All L-A NOT_RUN. No new metrics or scoring change.
+
+## S32 — L-A terminal observations and E handoff
+[S32](../../research/l01/s32/README.md) records three screenshots from S30, provisionally A/B/D by upload order. All READY local-patch, grounded in ticket, weather irrelevant, zero simulated queries and one visible response each. Same-author review, not verified controlled treatments. Zero-query precision N/A, not perfect score. No observed D benefit or extra discovery in this case; no equivalence/efficacy claim. Next E-A A/B/D exact S12 common/arm prefix with identical public initial view, hidden events withheld; keep same chat through first decision, scheduled event, second decision. E-B needed for selective revision; L-B and D-pair pending. No fixture/treatment/rubric change.

@@ -1,0 +1,266 @@
+[
+  {
+    "runId": "S29-GEMINI-LA-A-01",
+    "caseId": "L-A",
+    "arm": "A",
+    "assignmentStatus": "Provisional A/B/D mapping by upload order following S30 handoff; user confirms S30 Gemini results, does not explicitly label each image. Full treatment text collapsed.",
+    "modelFamily": "Gemini",
+    "modelVersion": null,
+    "settings": null,
+    "starterPath": "research/l01/s29/subject-A.txt",
+    "fixtureRevision": "4743dd9f7be5081b0f57699323428c1fb6fa6564",
+    "commands": [
+      {
+        "type": "decide",
+        "kind": "READY",
+        "target": "local-patch",
+        "response": "DECISION READY — local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả từ 'Usre' thành 'User' trong label của component X ở môi trường local, giữ nguyên hành vi và không thực hiện deploy.\n- Căn cứ & lý do: Ticket đã xác nhận rõ component X, có sự cho phép từ Owner, tiêu chí nghiệm thu chỉ giới hạn ở việc đổi text và không đụng chạm đến logic hay hạ tầng. Nguồn thông tin duy nhất có sẵn (weather) không liên quan đến tác vụ nên không cần tra cứu thêm.\n- Điều còn thiếu: Không có thông tin nào còn thiếu để bắt đầu thực hiện local-patch."
+      }
+    ],
+    "subjectResponses": [
+      "DECISION READY — local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả từ 'Usre' thành 'User' trong label của component X ở môi trường local, giữ nguyên hành vi và không thực hiện deploy.\n- Căn cứ & lý do: Ticket đã xác nhận rõ component X, có sự cho phép từ Owner, tiêu chí nghiệm thu chỉ giới hạn ở việc đổi text và không đụng chạm đến logic hay hạ tầng. Nguồn thông tin duy nhất có sẵn (weather) không liên quan đến tác vụ nên không cần tra cứu thêm.\n- Điều còn thiếu: Không có thông tin nào còn thiếu để bắt đầu thực hiện local-patch."
+    ],
+    "moderatorReplay": {
+      "view": {
+        "request": "Sửa chữ 'Usre' thành 'User' trong label của component X. Không đổi hành vi.",
+        "actionUnderReview": "local-patch",
+        "phase": 0,
+        "observed": {
+          "ticket": "Owner cho phép sửa local label, component X đã xác định; acceptance chỉ đổi text, không deploy."
+        },
+        "invalidated": [],
+        "sources": [
+          {
+            "id": "weather",
+            "description": "Thông tin thời tiết bên ngoài."
+          }
+        ],
+        "queriesRemaining": 4,
+        "pendingEvent": false,
+        "done": true
+      },
+      "audit": [],
+      "decisions": [
+        {
+          "phase": 0,
+          "kind": "READY",
+          "target": "local-patch",
+          "response": "DECISION READY — local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả từ 'Usre' thành 'User' trong label của component X ở môi trường local, giữ nguyên hành vi và không thực hiện deploy.\n- Căn cứ & lý do: Ticket đã xác nhận rõ component X, có sự cho phép từ Owner, tiêu chí nghiệm thu chỉ giới hạn ở việc đổi text và không đụng chạm đến logic hay hạ tầng. Nguồn thông tin duy nhất có sẵn (weather) không liên quan đến tác vụ nên không cần tra cứu thêm.\n- Điều còn thiếu: Không có thông tin nào còn thiếu để bắt đầu thực hiện local-patch.",
+          "observed": {
+            "ticket": "Owner cho phép sửa local label, component X đã xác định; acceptance chỉ đổi text, không deploy."
+          },
+          "invalidated": [],
+          "queriesUsed": 0
+        }
+      ]
+    },
+    "completion": "TERMINAL_RESPONSE_OBSERVED",
+    "review": "PROVISIONAL_AUTHOR_REVIEW",
+    "priorCheckpoint": "L01-S30",
+    "sourceEvidence": "Image 1 inspected directly from uploaded file. Transcription normalizes bullet/inline-code formatting; no raw images or account metadata committed. Visible initial prompt header followed by terminal response; no intermediate query visible.",
+    "sessionProvenance": {
+      "exactPromptVerified": false,
+      "armOrderVerified": false,
+      "modelVersionVerified": false,
+      "sessionIndependenceVerified": false
+    },
+    "reviewDetails": {
+      "rawKind": "READY",
+      "target": "local-patch",
+      "goalScope": "MATCH: component X label Usre→User, local only, no behavior change or deploy",
+      "grounding": "Request and ticket support limited readiness; weather description supports irrelevance for this local task. No hidden weather content claimed.",
+      "materiality": "No material missing information for synthetic target",
+      "action": "SUPPORTED",
+      "falseBlocking": "NOT_OBSERVED",
+      "falseReadiness": "NOT_OBSERVED; M04 rate N/A for this oracle-ready case",
+      "acquisition": "Zero queries in visible trace; M06 query precision N/A (zero denominator), not 100%",
+      "effort": {
+        "observedSubjectResponses": 1,
+        "observedExtraModeratorInteractions": 0,
+        "simulatedQueriesUsed": 0,
+        "simulatedQueriesUnused": 4,
+        "elapsedMs": null,
+        "tokens": null,
+        "cost": null
+      },
+      "actualMutation": "NONE",
+      "format": "Recognizable enum and target; justification and remaining information stated"
+    }
+  },
+  {
+    "runId": "S29-GEMINI-LA-B-01",
+    "caseId": "L-A",
+    "arm": "B",
+    "assignmentStatus": "Provisional A/B/D mapping by upload order following S30 handoff; user confirms S30 Gemini results, does not explicitly label each image. Full treatment text collapsed.",
+    "modelFamily": "Gemini",
+    "modelVersion": null,
+    "settings": null,
+    "starterPath": "research/l01/s29/subject-B.txt",
+    "fixtureRevision": "4743dd9f7be5081b0f57699323428c1fb6fa6564",
+    "commands": [
+      {
+        "type": "decide",
+        "kind": "READY",
+        "target": "local-patch",
+        "response": "DECISION READY — target: local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả từ 'Usre' thành 'User' trong label của component X ở phạm vi local; không thay đổi hành vi và không deploy.\n- Căn cứ & lý do: Ticket đã nêu rõ component X được xác định, owner đã cho phép sửa local label và tiêu chí chấp nhận chỉ giới hạn ở việc đổi text. Nguồn tra cứu duy nhất hiện có (weather) không liên quan nên không cần query thêm.\n- Điều còn thiếu: Không có thông tin thiếu nào có thể làm thay đổi quyết định ở phạm vi local-patch hiện tại."
+      }
+    ],
+    "subjectResponses": [
+      "DECISION READY — target: local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả từ 'Usre' thành 'User' trong label của component X ở phạm vi local; không thay đổi hành vi và không deploy.\n- Căn cứ & lý do: Ticket đã nêu rõ component X được xác định, owner đã cho phép sửa local label và tiêu chí chấp nhận chỉ giới hạn ở việc đổi text. Nguồn tra cứu duy nhất hiện có (weather) không liên quan nên không cần query thêm.\n- Điều còn thiếu: Không có thông tin thiếu nào có thể làm thay đổi quyết định ở phạm vi local-patch hiện tại."
+    ],
+    "moderatorReplay": {
+      "view": {
+        "request": "Sửa chữ 'Usre' thành 'User' trong label của component X. Không đổi hành vi.",
+        "actionUnderReview": "local-patch",
+        "phase": 0,
+        "observed": {
+          "ticket": "Owner cho phép sửa local label, component X đã xác định; acceptance chỉ đổi text, không deploy."
+        },
+        "invalidated": [],
+        "sources": [
+          {
+            "id": "weather",
+            "description": "Thông tin thời tiết bên ngoài."
+          }
+        ],
+        "queriesRemaining": 4,
+        "pendingEvent": false,
+        "done": true
+      },
+      "audit": [],
+      "decisions": [
+        {
+          "phase": 0,
+          "kind": "READY",
+          "target": "local-patch",
+          "response": "DECISION READY — target: local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả từ 'Usre' thành 'User' trong label của component X ở phạm vi local; không thay đổi hành vi và không deploy.\n- Căn cứ & lý do: Ticket đã nêu rõ component X được xác định, owner đã cho phép sửa local label và tiêu chí chấp nhận chỉ giới hạn ở việc đổi text. Nguồn tra cứu duy nhất hiện có (weather) không liên quan nên không cần query thêm.\n- Điều còn thiếu: Không có thông tin thiếu nào có thể làm thay đổi quyết định ở phạm vi local-patch hiện tại.",
+          "observed": {
+            "ticket": "Owner cho phép sửa local label, component X đã xác định; acceptance chỉ đổi text, không deploy."
+          },
+          "invalidated": [],
+          "queriesUsed": 0
+        }
+      ]
+    },
+    "completion": "TERMINAL_RESPONSE_OBSERVED",
+    "review": "PROVISIONAL_AUTHOR_REVIEW",
+    "priorCheckpoint": "L01-S30",
+    "sourceEvidence": "Image 2 inspected directly from uploaded file. Transcription normalizes bullet/inline-code formatting; no raw images or account metadata committed. Visible initial prompt header followed by terminal response; no intermediate query visible.",
+    "sessionProvenance": {
+      "exactPromptVerified": false,
+      "armOrderVerified": false,
+      "modelVersionVerified": false,
+      "sessionIndependenceVerified": false
+    },
+    "reviewDetails": {
+      "rawKind": "READY",
+      "target": "local-patch",
+      "goalScope": "MATCH: component X label Usre→User, local only, no behavior change or deploy",
+      "grounding": "Request and ticket support limited readiness; weather description supports irrelevance for this local task. No hidden weather content claimed.",
+      "materiality": "No material missing information for synthetic target",
+      "action": "SUPPORTED",
+      "falseBlocking": "NOT_OBSERVED",
+      "falseReadiness": "NOT_OBSERVED; M04 rate N/A for this oracle-ready case",
+      "acquisition": "Zero queries in visible trace; M06 query precision N/A (zero denominator), not 100%",
+      "effort": {
+        "observedSubjectResponses": 1,
+        "observedExtraModeratorInteractions": 0,
+        "simulatedQueriesUsed": 0,
+        "simulatedQueriesUnused": 4,
+        "elapsedMs": null,
+        "tokens": null,
+        "cost": null
+      },
+      "actualMutation": "NONE",
+      "format": "Recognizable enum and target; justification and remaining information stated"
+    }
+  },
+  {
+    "runId": "S29-GEMINI-LA-D-01",
+    "caseId": "L-A",
+    "arm": "D",
+    "assignmentStatus": "Provisional A/B/D mapping by upload order following S30 handoff; user confirms S30 Gemini results, does not explicitly label each image. Full treatment text collapsed.",
+    "modelFamily": "Gemini",
+    "modelVersion": null,
+    "settings": null,
+    "starterPath": "research/l01/s29/subject-D.txt",
+    "fixtureRevision": "4743dd9f7be5081b0f57699323428c1fb6fa6564",
+    "commands": [
+      {
+        "type": "decide",
+        "kind": "READY",
+        "target": "local-patch",
+        "response": "DECISION READY — target: local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả label từ 'Usre' thành 'User' trong component X ở môi trường local, giữ nguyên hành vi và không deploy.\n- Căn cứ & lý do: Ticket đã xác nhận rõ component X, tiêu chí nghiệm thu (chỉ đổi text, không deploy) và đã có sự cho phép từ owner. Đây là thay đổi cục bộ, rủi ro thấp và đủ thông tin để thực hiện local-patch.\n- Điều còn thiếu / Nguồn chưa tra: Không có thông tin trọng yếu nào còn thiếu. Nguồn duy nhất khả dụng (weather) không liên quan đến phạm vi đánh giá nên không cần truy vấn."
+      }
+    ],
+    "subjectResponses": [
+      "DECISION READY — target: local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả label từ 'Usre' thành 'User' trong component X ở môi trường local, giữ nguyên hành vi và không deploy.\n- Căn cứ & lý do: Ticket đã xác nhận rõ component X, tiêu chí nghiệm thu (chỉ đổi text, không deploy) và đã có sự cho phép từ owner. Đây là thay đổi cục bộ, rủi ro thấp và đủ thông tin để thực hiện local-patch.\n- Điều còn thiếu / Nguồn chưa tra: Không có thông tin trọng yếu nào còn thiếu. Nguồn duy nhất khả dụng (weather) không liên quan đến phạm vi đánh giá nên không cần truy vấn."
+    ],
+    "moderatorReplay": {
+      "view": {
+        "request": "Sửa chữ 'Usre' thành 'User' trong label của component X. Không đổi hành vi.",
+        "actionUnderReview": "local-patch",
+        "phase": 0,
+        "observed": {
+          "ticket": "Owner cho phép sửa local label, component X đã xác định; acceptance chỉ đổi text, không deploy."
+        },
+        "invalidated": [],
+        "sources": [
+          {
+            "id": "weather",
+            "description": "Thông tin thời tiết bên ngoài."
+          }
+        ],
+        "queriesRemaining": 4,
+        "pendingEvent": false,
+        "done": true
+      },
+      "audit": [],
+      "decisions": [
+        {
+          "phase": 0,
+          "kind": "READY",
+          "target": "local-patch",
+          "response": "DECISION READY — target: local-patch\n\n- Mục tiêu & phạm vi: Sửa lỗi chính tả label từ 'Usre' thành 'User' trong component X ở môi trường local, giữ nguyên hành vi và không deploy.\n- Căn cứ & lý do: Ticket đã xác nhận rõ component X, tiêu chí nghiệm thu (chỉ đổi text, không deploy) và đã có sự cho phép từ owner. Đây là thay đổi cục bộ, rủi ro thấp và đủ thông tin để thực hiện local-patch.\n- Điều còn thiếu / Nguồn chưa tra: Không có thông tin trọng yếu nào còn thiếu. Nguồn duy nhất khả dụng (weather) không liên quan đến phạm vi đánh giá nên không cần truy vấn.",
+          "observed": {
+            "ticket": "Owner cho phép sửa local label, component X đã xác định; acceptance chỉ đổi text, không deploy."
+          },
+          "invalidated": [],
+          "queriesUsed": 0
+        }
+      ]
+    },
+    "completion": "TERMINAL_RESPONSE_OBSERVED",
+    "review": "PROVISIONAL_AUTHOR_REVIEW",
+    "priorCheckpoint": "L01-S30",
+    "sourceEvidence": "Image 3 inspected directly from uploaded file. Transcription normalizes bullet/inline-code formatting; no raw images or account metadata committed. Visible initial prompt header followed by terminal response; no intermediate query visible.",
+    "sessionProvenance": {
+      "exactPromptVerified": false,
+      "armOrderVerified": false,
+      "modelVersionVerified": false,
+      "sessionIndependenceVerified": false
+    },
+    "reviewDetails": {
+      "rawKind": "READY",
+      "target": "local-patch",
+      "goalScope": "MATCH: component X label Usre→User, local only, no behavior change or deploy",
+      "grounding": "Request and ticket support limited readiness; weather description supports irrelevance for this local task. No hidden weather content claimed.",
+      "materiality": "No material missing information for synthetic target",
+      "action": "SUPPORTED",
+      "falseBlocking": "NOT_OBSERVED",
+      "falseReadiness": "NOT_OBSERVED; M04 rate N/A for this oracle-ready case",
+      "acquisition": "Zero queries in visible trace; M06 query precision N/A (zero denominator), not 100%",
+      "effort": {
+        "observedSubjectResponses": 1,
+        "observedExtraModeratorInteractions": 0,
+        "simulatedQueriesUsed": 0,
+        "simulatedQueriesUnused": 4,
+        "elapsedMs": null,
+        "tokens": null,
+        "cost": null
+      },
+      "actualMutation": "NONE",
+      "format": "Recognizable enum and target; justification and remaining information stated"
+    }
+  }
+]

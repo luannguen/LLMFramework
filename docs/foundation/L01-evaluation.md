@@ -73,3 +73,6 @@ Quan sát B D-A: subject hiểu goal và loại purge có căn cứ nhưng khôn
 
 ## S29 — Optional evidence and stopping
 [S29 observation](../../research/l01/s29/README.md) shows policy added a separate grounded permission reason after existing goal satisfaction supported; rejection direction did not change in observed text. Not enough to label query waste/necessary; M06/M07 and action-relative scope apply. Raw terminal prose normalized BLOCK only for replay, no parser pass. Partial provenance excludes controlled comparison. L-A existing clear task is next exploratory stopping test; no new metrics or threshold.
+
+## S32 — Zero-discovery readiness
+Three Gemini L-A terminal screenshots, provisional A/B/D order, all READY local-patch with grounded goal/scope and no query visible. M06 proportion N/A at zero denominator, M02 reference recall N/A without material unknowns, M04 rate N/A for oracle-ready task. M05 false block not observed. No time/token measure. No observed gain or extra discovery by D on this simple case; not equivalence or fixed-model evidence. L-B invariance untested. See [S32](../../research/l01/s32/README.md). Next E-A/E-B revision via existing M08/M15/M16; no new metric.
