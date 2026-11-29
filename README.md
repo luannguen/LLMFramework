@@ -2,13 +2,14 @@
 
 **Trạng thái:** R00 — nghiên cứu vấn đề, chưa phê duyệt kiến trúc hoặc thực thi sản phẩm (2026-11-29).
 
-Câu hỏi trung tâm: Làm thế nào để AI thực hiện công việc kỹ thuật phần mềm đúng, an toàn và hiệu quả trong toàn bộ vòng đời, thay vì chỉ tối ưu việc viết code?
+Câu hỏi trung tâm (D04): **Làm thế nào để AI nhận diện đúng vấn đề trong ngữ cảnh thực tế và lựa chọn cách giải quyết bài toán phần mềm tối ưu?** Tối ưu có điều kiện theo mục tiêu, ràng buộc, bằng chứng, chi phí và rủi ro vòng đời; không đồng nhất với sinh code. Có thể không cần thay đổi phần mềm.
 
 Hai ý tưởng khởi đầu: AI tạo và tái sử dụng công cụ sinh code; môi trường/framework được tối ưu cho AI. Đây là giả thuyết, không phải phương án được duyệt. Cần so sánh với thư viện runtime, công cụ hiện có, cải thiện context, đặc tả, kiểm chứng và agent thông thường, kể cả phương án không xây framework.
 
 ## Hồ sơ nghiên cứu
 
 - [R00 — Đặt vấn đề](docs/research/R00-problem-framing.md)
+- [R00A — Từ yêu cầu đến quyết định](docs/research/R00A-problem-discovery-and-decision.md)
 - [R00 — So sánh giả thuyết](docs/research/R00-hypotheses.md)
 - [R00 — Bằng chứng và công trình liên quan](docs/research/R00-evidence.md)
 - [R00 — Thiết kế thực nghiệm sơ bộ](docs/research/R00-evaluation.md)

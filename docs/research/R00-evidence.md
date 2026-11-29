@@ -22,3 +22,16 @@ E01 trực tiếp chạm ý tưởng đầu: không thể tuyên bố AI tự t�
 
 ## Khảo sát tiếp (chưa thực hiện)
 Đối chiếu code, license và release của Nx, TypeSpec, OpenRewrite, LATM, LILO, skills; kiểm tra FixedCode, DSP CodeGen, DreamCoder và các AI-first language trong nhật ký S01; tìm thêm source generator, partial evaluation, program synthesis, model-driven/software product lines, language server, semantic code retrieval, tool routing, formal verification, incremental builds, agent benchmarks, secure generation. Ghi query, ngày, SHA/version, phạm vi, tiêu chí inclusion và negative findings. Không đưa library vào dependency chỉ dựa trên bài giới thiệu.
+
+## Bổ sung R00A — upstream decision và requirements engineering (2026-11-29)
+| ID | Nguồn | Liên quan | Giới hạn |
+|---|---|---|---|
+| E13 | Michael Jackson, Problem frames and software engineering, https://doi.org/10.1111/j.1468-0394.2008.00456.x | Tách vấn đề trong thế giới thực khỏi máy và đặc tả | Không phải phương pháp riêng cho LLM |
+| E14 | Axel van Lamsweerde, KAOS, https://webperso.info.ucl.ac.be/~avl/gore.php ; https://research.dial.uclouvain.be/entities/publication/de49727c-3abf-4113-8b8d-8b24334e4f7e | Phân rã goal, obstacle, responsibility | Không tự suy ra policy/nguyện vọng thiếu dữ liệu |
+| E15 | ClarifyGPT (FSE 2024), https://doi.org/10.1145/3660810 ; https://github.com/ClarifyGPT/ClarifyGPT | Phát hiện mơ hồ bằng khác biệt hành vi giữa code ứng viên, hỏi câu có mục tiêu | Chủ yếu code-generation tasks, có thể cùng đoán sai; chưa kiểm tra repo |
+| E16 | ClarifyCodeBench, preprint 2026, https://arxiv.org/abs/2607.00711 ; https://github.com/fangz-cs/ClarifyCodeBench | Tác giả báo cáo năng lực sinh code và làm rõ yêu cầu không đồng nhất | Chưa tái lập; kết quả phụ thuộc benchmark/model; không kết luận chung cho GPT 6.2 hay model khác |
+| E17 | ReqClarifyBench, preprint 2026, https://arxiv.org/abs/2610.13022 | Làm rõ yêu cầu ở repo-level, mô phỏng persona stakeholder | Simulator và benchmark không tương đương doanh nghiệp thực; chưa tái lập |
+| E18 | Value of Information: A Framework for Human-Agent Communication, preprint 2026, https://arxiv.org/abs/2601.06407 | Cân nhắc lợi ích thông tin so với chi phí tương tác | Chưa có mô hình utility hoặc xác suất đã hiệu chỉnh cho LLMFramework |
+| E19 | Bashar Nuseibeh, Weaving Together Requirements and Architectures, 2001, https://doi.org/10.1109/2.910904 | Yêu cầu và kiến trúc cùng tiến hóa, tránh waterfall | Không cung cấp sẵn policy quyết định cho agent |
+
+Khảo sát trên abstract/trang dự án; chưa đọc toàn văn đầy đủ hoặc audit/run. Nhận diện intent không mới; cần đối chứng cả requirements engineering và agent có clarification. Khoảng trống cụ thể cần kiểm tra: quyết định xuyên tầng, cân nhắc no-change, evidence môi trường, thẩm quyền và chi phí/rủi ro vòng đời, không chỉ làm rõ input để sinh code. Không tuyên bố tính mới trước systematic review.

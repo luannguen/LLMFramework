@@ -48,3 +48,6 @@ Hai câu 'lấy danh sách user' có thể khác mục đích, người gọi, p
 
 ## 7. Ràng buộc và khoảng trống
 Chưa biết tỷ lệ bottleneck ở mỗi giai đoạn, tần suất pattern thật, mức abstraction phù hợp, khi nào model tự tổng quát hóa đáng tin, liệu cải tiến tool interface đủ tốt không. Không mặc định Python, TypeScript, graph, vector DB, MCP, multi-agent hay ngôn ngữ mới. Các giải pháp có thể kết hợp hoặc bị loại; kể cả chỉ dùng công cụ sẵn có. Scope R00 là hiểu và đo, không xây một framework lớn chỉ vì tên dự án.
+
+## 8. Điều chỉnh trọng tâm theo D04
+P01–P16 giữ nguyên mã nhưng được nhìn lại theo thứ tự mục tiêu/nhận diện vấn đề → giải pháp nghiệp vụ/hệ thống → phương pháp thực hiện → kiểm chứng. Đây là thứ tự phụ thuộc về logic, không phải quy trình waterfall cứng. Có thêm bài toán quyết định dưới bất định và giới hạn thẩm quyền. Chi tiết, H8–H11 và case study tại [R00A](R00A-problem-discovery-and-decision.md). Không mặc định yêu cầu của PO là một đặc tả, hoặc intent luôn tồn tại duy nhất và đã hình thành đầy đủ.
