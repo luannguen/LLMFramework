@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.8 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.9 (draft)
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -22,7 +22,7 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.8 (draft)
 - D10: Chủ dự án xác nhận tiếp tục theo mục tiêu cải thiện nhận diện đúng vấn đề, sử dụng đúng tri thức và biết đủ cho quyết định; không lấy độ phức tạp logic làm mục tiêu. Đây không phải phê duyệt engine, API, ngưỡng hay sản phẩm.
 
 ## Chưa quyết định
-Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả thực nghiệm.
+Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả benchmark LLM; đã có kiểm tra hữu hạn và dry-run công cụ chấm (S08–S10).
 
 ## Giả thuyết đang mở
 H0–H7 trong R00-hypotheses; P01–P16 trong R00-problem-framing. Nguồn ban đầu ở R00-evidence; kế hoạch đo sơ bộ ở R00-evaluation.
@@ -62,6 +62,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [Semantics and Transition](foundation/L01-semantics-and-transition.md): tối thiểu claim identity, scope, effective time vs observed time, relation types, rule semantics, grounded dependency, transition và readiness invalidation. Bổ sung phản ví dụ circular support; tránh mở rộng ontology toàn ngành.
 - [Fixture S09](../research/l01/s09-state-fixture.mjs), [kết quả](../research/l01/s09-state-fixture.result.json): 276 assertions PASS, 256 gate combinations, 9 event snapshots; chạy logic toy bằng JS trong phiên, không gọi LLM; CANDIDATE_READY 1/256 trong gate toy, không phải tỷ lệ thành công AI. Script research-only, không phải stack selection. Full recompute là reference oracle trong finite fragment, chưa chọn incremental engine.
 - [Pilot protocol](research/L01-pilot-protocol.md): thiết kế end-to-end, matched episodes, baselines, observation budget, staged oracle, blinded adjudication, pre-register threshold; chưa chạy/duyệt pilot độc lập. Next material decision: chuẩn hóa và review fixtures/oracle, chốt scope/budget pilot; không mở thêm logic nếu không có failure case. L01 OPEN.
+
+## Tiến độ S10 / L01
+- Tiếp tục theo D04–D10, không thêm tiên đề, toán tử hay metric mới. [Oracle](research/L01-oracle.md) phân biệt oracle goal/scope, evidence, action/time và outcome; dùng gold set/partial oracle/metamorphic relations, kiểm định chính oracle và không thưởng đoán đúng khi thiếu căn cứ.
+- [Public development kit](../research/l01/s10/README.md): 10 checkpoints, input và oracle tách file, trace chuẩn hóa, checker, 2 positive + 13 negative controls; 15/15 controls PASS trong JS isolate, không gọi model. Có negative controls cho stale authorization, wrong goal/scope, false-ready, false-defer, evidence sai/thiếu, no-change, retraction và missing stage. Không tính là kết quả benchmark, không độc lập, không holdout.
+- [Pilot protocol](research/L01-pilot-protocol.md) bổ sung phân biệt dry-run và comparative pilot, scoring theo action và evidence thực sự được truy xuất, normalize qua reviewer; giữ 12-pair plan dự kiến, ưu tiên pilot nhỏ khi có host/budget/owner review. Next: review oracle và thử với model độc lập/fresh context; HVE arm cần host hỗ trợ. Chưa có quyền/budget/provider/model run được xác lập; không chọn stack, không freeze. L01 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

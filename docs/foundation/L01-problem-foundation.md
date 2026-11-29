@@ -101,3 +101,6 @@ Mục đích, phạm vi, outcome và non-goals đề xuất được duy trì t�
 
 ## 14. D10 — Ngữ nghĩa và chuyển trạng thái tối thiểu
 [Semantics and Transition](L01-semantics-and-transition.md) quy định bản nháp về claim identity/scope/time, relation semantics, grounded derivations và invalidation. Mục tiêu là ngăn sai nhận diện và quyết định quá sớm; không tăng số operator/logic nếu không có case material. [Pilot protocol](../research/L01-pilot-protocol.md) là draft kiểm chứng đầu-cuối, chưa thực hiện. Fixture S09 là kiểm tra hữu hạn, không phải implementation hoặc chứng nhận L01.
+
+## 15. S10 — Căn cứ đánh giá và giới hạn
+[Oracle](../research/L01-oracle.md) là tài liệu bổ sung cho evaluation, không đổi truth/logic hoặc định nghĩa mục đích. Đánh giá đúng mục tiêu và readiness phải xét evidence có thể biết ở thời điểm quyết định, không chỉ hidden answer; kết quả đúng do đoán không tự là nhận diện có căn cứ. S10 dry-run công cụ chấm, chưa benchmark LLM; không tăng độ phức tạp L01 trước khi tìm gap qua pilot.

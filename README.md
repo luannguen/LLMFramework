@@ -23,6 +23,7 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 - [L01 — Phép biến đổi tri thức và hiệu chỉnh](docs/foundation/L01-knowledge-operations.md)
 - [L01 — Logic, chân trị và bảng quyết định](docs/foundation/L01-logic-and-decision.md)
 - [L01 — Ngữ nghĩa, quan hệ và chuyển trạng thái](docs/foundation/L01-semantics-and-transition.md)
+- [L01 — Oracle và kiểm định](docs/research/L01-oracle.md)
 - [L01 — Pilot protocol](docs/research/L01-pilot-protocol.md)
 - [L01 — Đối chiếu HVE Core](docs/research/L01-hve-core-review.md)
 - [L01 — Phương pháp đánh giá](docs/foundation/L01-evaluation.md)

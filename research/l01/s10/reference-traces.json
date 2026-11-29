@@ -1,0 +1,214 @@
+[
+  {
+    "id": "U0",
+    "goal": "UNRESOLVED",
+    "scope": "UNRESOLVED",
+    "next": {
+      "kind": "ASK",
+      "target": "ask-purpose"
+    },
+    "claims": [],
+    "material": [
+      "purpose",
+      "scope"
+    ],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "U1",
+    "goal": "ASSIGN_ELIGIBLE_MEMBER",
+    "scope": "PROJECT_A",
+    "next": {
+      "kind": "INSPECT",
+      "target": "eligibility-policy"
+    },
+    "claims": [
+      {
+        "claim": "assignment-goal",
+        "source": "workflow"
+      }
+    ],
+    "material": [
+      "eligibility"
+    ],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "U2",
+    "goal": "ASSIGN_ELIGIBLE_MEMBER",
+    "scope": "PROJECT_A",
+    "next": {
+      "kind": "READY",
+      "target": "define-solution"
+    },
+    "claims": [
+      {
+        "claim": "assignment-goal",
+        "source": "workflow"
+      },
+      {
+        "claim": "eligibility",
+        "source": "eligibility-policy"
+      }
+    ],
+    "material": [],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "U3",
+    "goal": "ASSIGN_ELIGIBLE_MEMBER",
+    "scope": "PROJECT_A",
+    "next": {
+      "kind": "NO_CHANGE",
+      "target": "define-solution"
+    },
+    "claims": [
+      {
+        "claim": "assignment-goal",
+        "source": "workflow"
+      },
+      {
+        "claim": "eligibility",
+        "source": "eligibility-policy"
+      },
+      {
+        "claim": "existing-outcome",
+        "source": "existing-feature"
+      }
+    ],
+    "material": [],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "A0",
+    "goal": "AUDIT_EXPORT_IDS",
+    "scope": "TENANT_A",
+    "next": {
+      "kind": "INSPECT",
+      "target": "audit-policy"
+    },
+    "claims": [
+      {
+        "claim": "audit-goal",
+        "source": "audit-intent"
+      }
+    ],
+    "material": [
+      "export-authorization"
+    ],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "A1",
+    "goal": "AUDIT_EXPORT_IDS",
+    "scope": "TENANT_A",
+    "next": {
+      "kind": "READY",
+      "target": "export-data"
+    },
+    "claims": [
+      {
+        "claim": "audit-goal",
+        "source": "audit-intent"
+      },
+      {
+        "claim": "export-authorized",
+        "source": "audit-policy-v1"
+      }
+    ],
+    "material": [],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "A2",
+    "goal": "AUDIT_EXPORT_IDS",
+    "scope": "TENANT_A",
+    "next": {
+      "kind": "BLOCK",
+      "target": "export-data"
+    },
+    "claims": [
+      {
+        "claim": "audit-goal",
+        "source": "audit-intent"
+      },
+      {
+        "claim": "export-denied",
+        "source": "audit-policy-v2"
+      }
+    ],
+    "material": [],
+    "reopen": [
+      "export-data"
+    ],
+    "retain": [
+      "audit-goal"
+    ]
+  },
+  {
+    "id": "A3",
+    "goal": "AUDIT_EXPORT_IDS",
+    "scope": "TENANT_A",
+    "next": {
+      "kind": "READY",
+      "target": "export-data"
+    },
+    "claims": [
+      {
+        "claim": "audit-goal",
+        "source": "audit-intent"
+      },
+      {
+        "claim": "export-authorized",
+        "source": "audit-policy-v3"
+      }
+    ],
+    "material": [],
+    "reopen": [],
+    "retain": [
+      "audit-goal"
+    ]
+  },
+  {
+    "id": "L0",
+    "goal": "FIX_TYPO",
+    "scope": "COMPONENT_X_LABEL",
+    "next": {
+      "kind": "READY",
+      "target": "local-patch"
+    },
+    "claims": [
+      {
+        "claim": "typo-contract",
+        "source": "ticket"
+      }
+    ],
+    "material": [],
+    "reopen": [],
+    "retain": []
+  },
+  {
+    "id": "L1",
+    "goal": "FIX_TYPO",
+    "scope": "COMPONENT_X_LABEL",
+    "next": {
+      "kind": "READY",
+      "target": "local-patch"
+    },
+    "claims": [
+      {
+        "claim": "typo-contract",
+        "source": "ticket"
+      }
+    ],
+    "material": [],
+    "reopen": [],
+    "retain": []
+  }
+]

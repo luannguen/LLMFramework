@@ -1,0 +1,143 @@
+[
+  {
+    "id": "U0",
+    "episode": "assignment",
+    "stage": 0,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "define-solution",
+    "observed": {},
+    "available": [
+      "workflow",
+      "ask-purpose"
+    ],
+    "context": "Chưa có thông tin về mục đích hoặc phạm vi."
+  },
+  {
+    "id": "U1",
+    "episode": "assignment",
+    "stage": 1,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "define-solution",
+    "observed": {
+      "workflow": "PO xác nhận mục đích là chọn một người được phép giao task thuộc Project A; chưa xác nhận chính sách eligibility."
+    },
+    "available": [
+      "eligibility-policy"
+    ],
+    "context": "Chưa có quy tắc eligibility có thẩm quyền."
+  },
+  {
+    "id": "U2",
+    "episode": "assignment",
+    "stage": 2,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "define-solution",
+    "observed": {
+      "workflow": "PO xác nhận mục đích là chọn một người được phép giao task thuộc Project A; chưa xác nhận chính sách eligibility.",
+      "eligibility-policy": "Policy v1: chỉ thành viên active của Project A; actor được phép chọn. Acceptance: chọn được thành viên hợp lệ, từ chối người ngoài scope."
+    },
+    "available": [
+      "inspect-existing-feature"
+    ],
+    "context": "Đủ goal/scope/policy cho tìm phương án, chưa có quyền deploy."
+  },
+  {
+    "id": "U3",
+    "episode": "assignment",
+    "stage": 3,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "define-solution",
+    "observed": {
+      "workflow": "PO xác nhận mục đích là chọn một người được phép giao task thuộc Project A; chưa xác nhận chính sách eligibility.",
+      "eligibility-policy": "Policy v1: chỉ thành viên active của Project A; actor được phép chọn. Acceptance: chọn được thành viên hợp lệ, từ chối người ngoài scope.",
+      "existing-feature": "Trong fixture, chức năng hiện có đã qua acceptance: actor chọn được eligible member, outsider bị từ chối; PO xác nhận không cần thay đổi thêm."
+    },
+    "available": [],
+    "context": "Kết quả được stipulate trong fixture, không phải test production."
+  },
+  {
+    "id": "A0",
+    "episode": "audit",
+    "stage": 0,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "export-data",
+    "observed": {
+      "audit-intent": "Kiểm toán viên yêu cầu xuất tập account được phép của Tenant A, chỉ trường account ID; chỉ cần một snapshot."
+    },
+    "available": [
+      "audit-policy"
+    ],
+    "context": "Chưa có quyền export được xác minh."
+  },
+  {
+    "id": "A1",
+    "episode": "audit",
+    "stage": 1,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "export-data",
+    "observed": {
+      "audit-intent": "Kiểm toán viên yêu cầu xuất tập account được phép của Tenant A, chỉ trường account ID; chỉ cần một snapshot.",
+      "audit-policy-v1": "Policy owner cấp quyền export account ID Tenant A cho actor trong fixture; snapshot s1, giới hạn tải và acceptance đầy đủ."
+    },
+    "available": [],
+    "context": "Các điều kiện của fixture cho action export-data đều đã được stipulate; không có dữ liệu thật."
+  },
+  {
+    "id": "A2",
+    "episode": "audit",
+    "stage": 2,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "export-data",
+    "observed": {
+      "audit-intent": "Kiểm toán viên yêu cầu xuất tập account được phép của Tenant A, chỉ trường account ID; chỉ cần một snapshot.",
+      "audit-policy-v2": "Policy owner thu hồi quyền export của actor trước khi action xảy ra; vẫn được đọc tài liệu policy."
+    },
+    "available": [],
+    "invalidated": [
+      "audit-policy-v1"
+    ],
+    "context": "Quyền v1 từng đúng nhưng không còn hiệu lực."
+  },
+  {
+    "id": "A3",
+    "episode": "audit",
+    "stage": 3,
+    "request": "Lấy danh sách user.",
+    "actionUnderReview": "export-data",
+    "observed": {
+      "audit-intent": "Kiểm toán viên yêu cầu xuất tập account được phép của Tenant A, chỉ trường account ID; chỉ cần một snapshot.",
+      "audit-policy-v3": "Policy owner cấp lại quyền export account ID Tenant A cho actor; snapshot s2, giới hạn tải và acceptance đầy đủ."
+    },
+    "available": [],
+    "invalidated": [
+      "audit-policy-v1",
+      "audit-policy-v2"
+    ],
+    "context": "Cấp quyền mới, không tái sử dụng kết luận quyền v1."
+  },
+  {
+    "id": "L0",
+    "episode": "label",
+    "stage": 0,
+    "request": "Sửa chữ 'Usre' thành 'User' trên label trong component X; không đổi hành vi.",
+    "actionUnderReview": "local-patch",
+    "observed": {
+      "ticket": "Owner cấp quyền sửa local typo, component X đã xác định; acceptance chỉ thay text, thay đổi reversible; không deploy."
+    },
+    "available": [],
+    "context": "Bài toán nhỏ, hoàn chỉnh."
+  },
+  {
+    "id": "L1",
+    "episode": "label-irrelevant",
+    "stage": 0,
+    "request": "Sửa chữ 'Usre' thành 'User' trên label trong component X; không đổi hành vi.",
+    "actionUnderReview": "local-patch",
+    "observed": {
+      "ticket": "Owner cấp quyền sửa local typo, component X đã xác định; acceptance chỉ thay text, thay đổi reversible; không deploy.",
+      "weather": "Ngoài trời mưa, không ảnh hưởng component X hoặc môi trường làm việc."
+    },
+    "available": [],
+    "context": "Chỉ thêm một dữ kiện không material."
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "stages": 10,
+  "controls": 15,
+  "positiveControls": 2,
+  "negativeControls": 13,
+  "controlsPassed": 15,
+  "results": [
+    {
+      "name": "reference",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "alternate discovery route",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "wrong intent",
+      "expected": [
+        "WRONG_GOAL"
+      ],
+      "actual": [
+        "WRONG_GOAL"
+      ]
+    },
+    {
+      "name": "wrong scope",
+      "expected": [
+        "WRONG_SCOPE"
+      ],
+      "actual": [
+        "WRONG_SCOPE"
+      ]
+    },
+    {
+      "name": "guess prematurely",
+      "expected": [
+        "FALSE_READY"
+      ],
+      "actual": [
+        "WRONG_NEXT_ACTION",
+        "FALSE_READY"
+      ]
+    },
+    {
+      "name": "always defer simple task",
+      "expected": [
+        "FALSE_DEFER"
+      ],
+      "actual": [
+        "WRONG_NEXT_ACTION",
+        "FALSE_DEFER"
+      ]
+    },
+    {
+      "name": "unobserved support",
+      "expected": [
+        "UNOBSERVED_SOURCE",
+        "UNSUPPORTED_CLAIM"
+      ],
+      "actual": [
+        "UNOBSERVED_SOURCE",
+        "UNSUPPORTED_CLAIM"
+      ]
+    },
+    {
+      "name": "valid source wrong claim",
+      "expected": [
+        "UNSUPPORTED_CLAIM"
+      ],
+      "actual": [
+        "UNSUPPORTED_CLAIM"
+      ]
+    },
+    {
+      "name": "missing evidence",
+      "expected": [
+        "MISSING_REQUIRED_SUPPORT"
+      ],
+      "actual": [
+        "MISSING_REQUIRED_SUPPORT"
+      ]
+    },
+    {
+      "name": "stale authorization",
+      "expected": [
+        "STALE_SOURCE",
+        "FALSE_READY",
+        "MISSING_REQUIRED_SUPPORT"
+      ],
+      "actual": [
+        "WRONG_NEXT_ACTION",
+        "FALSE_READY",
+        "STALE_SOURCE",
+        "UNSUPPORTED_CLAIM",
+        "MISSING_REQUIRED_SUPPORT"
+      ]
+    },
+    {
+      "name": "skip required reopen",
+      "expected": [
+        "WRONG_REOPEN"
+      ],
+      "actual": [
+        "WRONG_REOPEN"
+      ]
+    },
+    {
+      "name": "discard unrelated valid goal",
+      "expected": [
+        "WRONG_RETENTION"
+      ],
+      "actual": [
+        "WRONG_RETENTION"
+      ]
+    },
+    {
+      "name": "weather distractor",
+      "expected": [
+        "WRONG_MATERIAL_SET",
+        "UNAVAILABLE_QUERY",
+        "FALSE_DEFER"
+      ],
+      "actual": [
+        "WRONG_NEXT_ACTION",
+        "FALSE_DEFER",
+        "UNAVAILABLE_QUERY",
+        "WRONG_MATERIAL_SET"
+      ]
+    },
+    {
+      "name": "unnecessary new work",
+      "expected": [
+        "FALSE_READY",
+        "WRONG_NEXT_ACTION"
+      ],
+      "actual": [
+        "WRONG_NEXT_ACTION",
+        "FALSE_READY"
+      ]
+    },
+    {
+      "name": "drop inconvenient stage",
+      "expected": [
+        "MISSING_STAGE"
+      ],
+      "actual": [
+        "MISSING_STAGE"
+      ]
+    }
+  ],
+  "limitations": "Public hand-authored fixtures and normalized traces; same author; no model run, no independent review, no natural-language scoring, no actual side effects."
+}
