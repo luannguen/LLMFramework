@@ -78,3 +78,10 @@ Các nguồn đã tra cứu công khai trong S07, không copy implementation, kh
 - E45: W3C OWL 2 Primer https://www.w3.org/TR/owl2-primer/ : open-world assumption; thiếu fact không đồng nghĩa phủ định. OWL không mặc định là paraconsistent, không chọn OWL làm engine.
 - E46: OMG DMN https://www.omg.org/dmn/index.htm : decision tables/business decisions; ứng viên notation cho quyết định, không tuyên bố L01 tuân thủ DMN hoặc dùng standard này.
 Nguồn web đã tra trong S08, mức review chọn lọc; chưa audit engine, chưa so sánh hiệu năng logic.
+
+## S09 — semantic alignment, provenance và grounded inference (2026-11-29)
+- E47: W3C OWL 2 Primer https://www.w3.org/TR/owl2-primer/Overview.html và Direct Semantics https://www.w3.org/TR/owl2-semantics/ : classes, relations, identity, open world, không mặc định tên khác nhau là entity khác; không tự chọn OWL.
+- E48: W3C PROV-DM https://www.w3.org/TR/prov-dm/ và PROV constraints https://www.w3.org/TR/prov-constraints/ : version, generation, usage, invalidation; provenance validity không xác nhận nội dung đúng.
+- E49: W3C SHACL Recommendation https://www.w3.org/TR/shacl/ : kiểm tra data graph theo shapes/constraints, không đồng nhất schema conformance với business truth; không chọn RDF.
+- E50: Modern Datalog: Concepts, Methods, Applications https://drops.dagstuhl.de/storage/01oasics/oasics-vol138-rw2024%3Brw2025/html/OASIcs.RW.2024-2025.7/OASIcs.RW.2024-2025.7.html : least-model semantics và giới hạn recursion; finite positive ground fixture chỉ minh họa grounded closure, không tuyên bố tương đương full Datalog/TMS.
+Tra cứu trang công khai; không audit implementation hay benchmark. Không sao chép code.

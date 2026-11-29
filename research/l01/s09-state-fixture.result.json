@@ -1,0 +1,112 @@
+{
+  "assertions": 276,
+  "trace": [
+    {
+      "event": "initial: no seed",
+      "actual": [
+        "N",
+        "N",
+        "N",
+        "T",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "event": "first support",
+      "actual": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "event": "second support",
+      "actual": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "event": "other scope and time",
+      "actual": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "event": "same-snapshot conflict",
+      "actual": [
+        "B",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "event": "one support withdrawn",
+      "actual": [
+        "B",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "event": "all positive roots withdrawn; cycle disappears",
+      "actual": [
+        "F",
+        "N",
+        "N",
+        "T",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "event": "no evidence remains",
+      "actual": [
+        "N",
+        "N",
+        "N",
+        "T",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "event": "new support; recover",
+      "actual": [
+        "T",
+        "T",
+        "T",
+        "T",
+        "F",
+        "F"
+      ]
+    }
+  ],
+  "gateCases": 256,
+  "distribution": {
+    "CANDIDATE_READY": 1,
+    "NEED_EVIDENCE": 35,
+    "RESOLVE_CONFLICT": 108,
+    "BLOCKED": 112
+  },
+  "limitations": "Hand-authored exact keys, trusted root records, fixed positive signed ground rules and toy policy; no NLP, source validation, full TMS, model benchmark, or production authorization."
+}

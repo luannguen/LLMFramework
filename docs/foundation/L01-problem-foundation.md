@@ -1,5 +1,5 @@
 # L01 — Problem Foundation
-Canonical research draft v0.5 | 2026-11-29 | OPEN, chưa nghiệm thu.
+Canonical research draft v0.6 | 2026-11-29 | OPEN, chưa nghiệm thu.
 D05 yêu cầu ưu tiên lớp này. Tên L01 và các điều kiện bên dưới do assistant đề xuất. Đây là nguồn tham chiếu duy nhất hiện hành cho nội dung L01, không phải chân lý tuyệt đối, không phải kiến trúc runtime hoặc spec triển khai. Sau review/validation mới freeze revision làm baseline cho lớp sau; cập nhật bằng decision record, giữ Git history.
 
 ## 1. Problem statement
@@ -98,3 +98,6 @@ Mục đích, phạm vi, outcome và non-goals đề xuất được duy trì t�
 
 ## 13. D09 — Logic và điều kiện vận hành
 [Logic and Decision](L01-logic-and-decision.md) là nguồn canonical draft cho trạng thái hỗ trợ evidence, phép logic, bảng readiness và contract hàm. Phân biệt claim đúng trong thực tại, trạng thái evidence, phê duyệt và quyền hành động. Bảng chân trị là công cụ cho connective đã xác định, không thay thế ontology, quantifier, domain reasoning, evidence quality, TMS, materiality hoặc empirical validation. L01 cần giữ open-world default khi chưa có chứng minh completeness, scope/temporal identity và provenance. Mục đích tại README là working baseline, chưa freeze.
+
+## 14. D10 — Ngữ nghĩa và chuyển trạng thái tối thiểu
+[Semantics and Transition](L01-semantics-and-transition.md) quy định bản nháp về claim identity/scope/time, relation semantics, grounded derivations và invalidation. Mục tiêu là ngăn sai nhận diện và quyết định quá sớm; không tăng số operator/logic nếu không có case material. [Pilot protocol](../research/L01-pilot-protocol.md) là draft kiểm chứng đầu-cuối, chưa thực hiện. Fixture S09 là kiểm tra hữu hạn, không phải implementation hoặc chứng nhận L01.

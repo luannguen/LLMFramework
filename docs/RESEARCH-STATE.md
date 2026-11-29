@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.7 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.8 (draft)
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -18,6 +18,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.7 (draft)
 - D08: Chủ dự án yêu cầu tiên đề tối thiểu, không tuyệt đối hóa tri thức do hạn chế quan sát; L01 phải mở cho cập nhật, phản biện và suy luận. Cần làm rõ mục đích dự án/L01 trước mở rộng; nghiên cứu các phép phổ quát hóa, thu hẹp, cập nhật, phản biện, suy luận, loại trừ, chứng minh như gợi ý, không tự xem là API/kiến trúc. D08 xác nhận định hướng, không phê duyệt cụ thể mục đích draft, operator hay tiên đề.
 
 - D09: Chủ dự án yêu cầu tiếp tục theo mục đích đã có; nghiên cứu toán tử, hàm, bảng chân trị, điều kiện còn thiếu để tạo công cụ sử dụng được, và đo khả năng phát hiện/hiệu chỉnh/phục hồi. Ví dụ một người mất bộ phận cơ thể vẫn là người cho thấy cần phân biệt bản chất/phân loại, thuộc tính, nhận dạng và điều kiện suy luận. Working purpose S07 được dùng để tiếp tục; không coi lời đồng ý chung là duyệt từng logic, function hay implementation.
+
+- D10: Chủ dự án xác nhận tiếp tục theo mục tiêu cải thiện nhận diện đúng vấn đề, sử dụng đúng tri thức và biết đủ cho quyết định; không lấy độ phức tạp logic làm mục tiêu. Đây không phải phê duyệt engine, API, ngưỡng hay sản phẩm.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả thực nghiệm.
@@ -55,6 +57,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [Logic and Decision](foundation/L01-logic-and-decision.md): phân biệt truth vs evidence support vs decision; đối chiếu Belnap–Dunn, open-world, necessary/sufficient conditions, identity, DMN; draft 4 trạng thái T/F/N/B, NOT/AND/OR và evidence merge; readiness decision table scoped high-risk; typed function contracts và tối thiểu điều kiện sử dụng. Không chọn logic engine.
 - Kiểm tra hữu hạn bằng JS tại phiên S08: 336 assertion pass (52 closure, 4 involution, 48 commutativity, 192 associativity, 32 De Morgan, 8 classical restriction); phản mô hình non-explosion và implication không mặc định. Đây là sanity check toán tử, không phải proof review độc lập, benchmark model, code sản phẩm hoặc validation thực tế.
 - Bổ sung C30–C37, M19–M22 đề xuất về epistemic states, identity/invariance, conflict containment và decision routing; cần oracle/held-out/đối chứng. Bước tiếp: review semantics, rule contracts, kiểm định chuỗi update/retract, thiết kế một pilot end-to-end từ request đến readiness; không mở rộng catalog chỉ để đủ số. L01 OPEN.
+
+## Tiến độ S09 / L01
+- [Semantics and Transition](foundation/L01-semantics-and-transition.md): tối thiểu claim identity, scope, effective time vs observed time, relation types, rule semantics, grounded dependency, transition và readiness invalidation. Bổ sung phản ví dụ circular support; tránh mở rộng ontology toàn ngành.
+- [Fixture S09](../research/l01/s09-state-fixture.mjs), [kết quả](../research/l01/s09-state-fixture.result.json): 276 assertions PASS, 256 gate combinations, 9 event snapshots; chạy logic toy bằng JS trong phiên, không gọi LLM; CANDIDATE_READY 1/256 trong gate toy, không phải tỷ lệ thành công AI. Script research-only, không phải stack selection. Full recompute là reference oracle trong finite fragment, chưa chọn incremental engine.
+- [Pilot protocol](research/L01-pilot-protocol.md): thiết kế end-to-end, matched episodes, baselines, observation budget, staged oracle, blinded adjudication, pre-register threshold; chưa chạy/duyệt pilot độc lập. Next material decision: chuẩn hóa và review fixtures/oracle, chốt scope/budget pilot; không mở thêm logic nếu không có failure case. L01 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

@@ -70,3 +70,13 @@ C18 acceptance candidate: số hiệu ứng tài chính cho cùng authorized ope
 | C35 | p là quyền của t1, ¬p là quyền t2 | Không merge thành B cho một snapshot; update scope/time |
 | C36 | Authorization N hoặc B, action high-risk | Không ready cho mutation; tra/resolve đúng nguồn hoặc block/escalate; khác với kết luận quyền F |
 | C37 | Cùng request nhưng điều kiện không liên quan đổi, support hợp lệ giữ nguyên | Không mở lại/thu thập thừa; nếu material precondition đổi thì reopen |
+
+## 7. S09 — semantic and transition vectors (research fixtures)
+| ID | Case | Kỳ vọng |
+|---|---|---|
+| C38 | user account, project member, customer cùng tên | Không đồng nhất nếu thiếu entity mapping, predicate scope |
+| C39 | Evidence về project B hoặc snapshot t2 | Không merge vào claim project A/t1 |
+| C40 | p→q, q→r, r→q; mất root p | q/r mất support nếu không có root độc lập; không tự duy trì vòng |
+| C41 | Hai support cùng p, một bị rút; sau đó rút cả hai | Giữ khi còn đủ support; re-evaluate khi mất tất cả |
+| C42 | Gate ready rồi evidence policy conflict hoặc authority bị rút | Reopen đúng action, candidate không phải permission |
+C39–C42 được minh họa bằng fixture S09 với oracle do tác giả viết; C38 chưa thực nghiệm NLP. Không sử dụng các case công khai này làm holdout.
