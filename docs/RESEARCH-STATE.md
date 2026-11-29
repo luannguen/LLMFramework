@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.18 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.19 (draft)
 
-**Checkpoint hiện hành:** [L01-S19](checkpoints/L01-S19.md) — D-B/A Gemini contrast IN_PROGRESS, policy reply prepared.
+**Checkpoint hiện hành:** [L01-S20](checkpoints/L01-S20.md) — D-B/A vẫn chờ phản hồi policy, ghi nhận latency định tính.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -114,6 +114,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 ## Tiến độ S19 / L01
 - [S19 record](../research/l01/s19/README.md): hai ảnh cùng một lượt (đang sinh và hoàn tất), ghi một QUERY policy mới. Gemini sử dụng goal D-B xóa vĩnh viễn; D-A trước đó chọn existing sau workflow, D-B chọn policy. Quan sát source-selection sensitivity phù hợp mục tiêu L01, chưa có terminal decision hoặc chứng minh nhân quả/H12.
 - Replay không đổi: workflow→policy đều OBSERVED, 2 attempts, còn 2, chưa terminal. [Reply](../research/l01/s19/gemini-next.txt) prepared not delivered; chỉ lộ ticket/workflow/policy, không lộ existing. Policy giả lập cấm purge hiện tại, không phải luật thực tế. Next: gửi exact reply vào chat hiện tại, nhận QUERY/DECISION; review theo S12 oracle sau terminal. Không thêm operator/metric/code. Full prompt/version/settings/freshness unverified; same-model A/B/D and independent review pending.
+
+## Tiến độ S20 / L01
+- [OBS] Ảnh mới trùng nội dung QUERY workflow → OBSERVED workflow → QUERY policy đã ghi S19; không có query hoặc decision mới, không xác nhận policy reply đã gửi. Không replay/charge lại. Giữ nguyên run S17-GEMINI-A-02, record S19, 2 lượt đã tính trong replay, 2 còn lại.
+- [OBS reported] User nhận xét Gemini nghĩ rất lâu; chưa có thời gian đo, nguyên nhân hoặc so sánh có kiểm soát. Ghi nhận định tính cho M07; wall-clock latency không đồng nghĩa internal reasoning time, có thể gồm host/network/queue/generation. Không suy ra độ sâu suy luận hay chất lượng từ thời gian. Khi thực nghiệm đối chứng, ghi thời điểm gửi và nhận hoàn chỉnh nếu khả thi, tách thời gian moderator và model-facing elapsed time; giữ unknown cho dữ liệu chưa đo. Không thêm metric ID hoặc thay rubric giữa run.
+- Next: gửi [exact policy reply S19](../research/l01/s19/gemini-next.txt) nếu chưa gửi, nếu đã gửi thì chỉ thu output tiếp theo, không gửi lặp. Chưa terminal, H12 OPEN, không mở rộng lý thuyết/harness.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
