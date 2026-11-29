@@ -50,3 +50,10 @@ Khảo sát trên abstract/trang dự án; chưa đọc toàn văn đầy đủ 
 | E28 | Knowing but Not Showing, https://arxiv.org/abs/2605.25284 | Preprint: phân biệt nhận biết ambiguity với hành động hỏi; chỉ đọc abstract, chưa tái lập |
 
 Nguồn trên được tra cứu trong phiên S04. Các nguồn cũ E01–E19 không được xác minh lại toàn bộ ở phiên này; tình trạng prior art vẫn sơ bộ. Không có tuyên bố tính mới hoặc số liệu hiệu năng L01.
+
+## S05 — nguồn xác minh bổ sung (2026-11-29)
+- E29: Decision analysis / VoI, https://doi.org/10.1016/j.ejor.2025.05.023 và https://pmc.ncbi.nlm.nih.gov/articles/PMC7612603/ . Review/overview, không tự định lượng xác suất hoặc utility của L01.
+- E30: NASA validation https://www.nasa.gov/reference/5-4-product-validation/ và planning https://www.nasa.gov/reference/6-1-technical-planning/ . Điều kiện sử dụng và phương pháp validation; không áp toàn bộ quy trình aerospace.
+- E31: Jakob Nielsen, https://www.nngroup.com/articles/response-times-3-important-limits/ . Heuristics về phản hồi; không chứng minh mọi user retry sau x giây, cần telemetry/usability study của app.
+- E32: Stripe https://stripe.com/blog/idempotency . Ví dụ xử lý retries trong distributed system; không đảm bảo application khác an toàn, cần scope/identity/atomicity và test.
+- E33: Microsoft HVE Core tại SHA b4c08a58c480417709d73c47fcbb16a03a6d5e76, các file source chọn lọc và transparency note; xem [review chi tiết](L01-hve-core-review.md). Mức overlap lớn hơn khảo sát S04. Chưa chạy benchmark.

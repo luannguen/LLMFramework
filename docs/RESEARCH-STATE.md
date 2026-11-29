@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.3 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.4 (draft)
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -10,6 +10,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.3 (draft)
 - D04: Chủ dự án xác nhận trọng tâm là nghiên cứu khả năng AI lựa chọn cách giải quyết bài toán phần mềm tối ưu; nhận diện vấn đề, môi trường, ngữ cảnh, mục đích và phản biện yêu cầu là ưu tiên trước lựa chọn cách code. Codegen là phương án cấp thực thi, không phải mục tiêu trung tâm.
 
 - D05: Chủ dự án yêu cầu ưu tiên hoàn thiện lớp đầu tiên: nhận diện đúng yêu cầu/vấn đề, nhận biết thiếu thông tin, xác định khi nào đủ để tiến hành; có thước đo và căn cứ kiểm chứng. Sau khi hoàn tất, lớp này là nền tảng tham chiếu cho nghiên cứu tiếp. Không mặc định phải xây framework/codegen. Sự dịch chuyển vai trò dev về đặt vấn đề là nhận định định hướng, chưa phải kết luận thực nghiệm về toàn ngành.
+
+- D06: Chủ dự án xác nhận hướng ưu tiên Materiality Test và readiness theo hành động; L01 cần nghiên cứu tính phổ quát, có phương pháp luận, chọn đúng miền tri thức và kiểm chứng bằng thực tiễn. LLMFramework là dự án tự áp dụng L01 trước. Tính phổ quát và hiệu quả là mục tiêu cần kiểm chứng, không phải kết quả đã đạt.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả thực nghiệm.
@@ -28,6 +30,9 @@ Nx đã có hướng dùng agent để trích xuất local generator từ cấu 
 - [Evaluation](foundation/L01-evaluation.md): oracle, metrics, đối chứng, acceptance gate đề xuất.
 - [Cases](foundation/L01-cases.md): test vectors thủ công và áp dụng cho chính LLMFramework.
 - Trạng thái: OPEN / DRAFT; chưa phê duyệt chi tiết, chưa benchmark. L01 là tên làm việc, không phải module code đã chọn. R00A tiếp tục; chưa chuyển sang xây lớp lựa chọn giải pháp. Cần review chuẩn, kiểm tra prior art (đặc biệt Microsoft HVE Core, ClarifyGPT), chốt protocol/fixtures rồi pilot trước khi freeze baseline. Nếu công cụ sẵn có đáp ứng, ưu tiên đánh giá tận dụng thay vì xây lại.
+
+## Tiến độ S05 / L01
+Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí, phụ thuộc giữa unknowns), domain/method routing, phân biệt tri thức nền với evidence cục bộ và kiểm chứng thực tiễn. Review chọn lọc nội dung HVE Core tại SHA b4c08a58c480417709d73c47fcbb16a03a6d5e76 xác nhận overlap rất đáng kể ở RPI Research, Challenger, DT Coach, PRD evidence probe. Xem [review](research/L01-hve-core-review.md). Chưa cài/chạy, chưa đo. Chưa có căn cứ làm lại các cơ chế HVE đã có; cũng chưa đủ căn cứ chọn HVE làm dependency. Bước đề xuất: pilot cùng model trên case có oracle và budget, đối chứng prompt ngắn, HVE phù hợp, L01, HVE + bổ sung L01 nếu có gap. Kiểm tra ngưỡng theo action/risk, không đánh đồng test kỹ thuật với thực tiễn. L01 OPEN, chưa freeze.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

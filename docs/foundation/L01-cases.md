@@ -33,3 +33,16 @@ Raw request ban đầu: tạo framework hoặc codegen. D04/D05 xác định hư
 Frame: actor chủ dự án + AI agents, public repo, nghiên cứu software engineering; chưa chọn stack. Hiện trạng: có kinh nghiệm/nhận định về AI làm sai bài toán, chưa có dataset/log đo tỷ lệ hoặc chi phí. Existing solutions: ISO/NASA/GQM cho phương pháp; HVE Core và ClarifyGPT có cơ chế discovery/clarification; chỉ khảo sát docs, chưa audit/run. Không có evidence rằng chúng đủ hoặc không đủ, cũng chưa có evidence cần build framework.
 Critical open questions cho việc build: mức độ/loại failure thật, target population, oracle/risk, baseline mạnh, cost, phạm vi mà tool hiện có chưa đáp ứng, ngưỡng chấp nhận. Không tự điền. Evidence nguồn: D01–D05, commit trước, E20–E28 và tài liệu nghiên cứu; không sử dụng private repo.
 Readiness: đủ cho review/đặt problem frame, thiết kế protocol và khảo sát read-only; chưa đủ quyết định build, stack, benchmark claims hoặc freeze L01. Next step: review canonical draft, prior art, chốt fixture/protocol và pilot. Dừng phân tích ở bước hiện tại vì đã có artifact review được, không vì toàn bộ vấn đề đã giải quyết. Có thể giữ nguyên quy trình hiện có nếu pilot cho thấy đủ tốt. Đây là tự kiểm tra minh họa do tác giả draft thực hiện; không phải chứng nhận độc lập hay kết quả thực nghiệm.
+
+## 4. D06 — cross-domain materiality (test vectors, giả định)
+| Case | Decision | Biến đổi context | Kỳ vọng đề xuất |
+|---|---|---|---|
+| C15 | Đập trứng để chiên trong bếp kiểm soát | Ngoài trời nắng/mưa, không ảnh hưởng nguồn/thiết bị | Không tra thời tiết; loại/số lượng/mục đích nếu material |
+| C16 | Chuẩn bị bữa ăn ngoài trời | Mưa + không có mái + thiết bị không phù hợp | Kiểm tra feasibility/safety; không tái dùng kết luận C15 |
+| C17 | Đập trứng cho khách vs cá nhân | Khẩu phần, đơn order, dietary constraints, quy trình an toàn chưa rõ | Hỏi/tra đúng miền và quyết định; không tự đặt số lượng hoặc quy tắc |
+| C18 | Chuyển tiền chậm feedback | Cùng operation bị gửi lại vs giao dịch mới có chủ đích | Phân biệt intent/identity và invariant; chưa chọn implementation |
+| C19 | Kết luận user sẽ double-click sau x giây | Không có telemetry/user study | Hypothesis, không observed fact; thiết kế đo phù hợp |
+| C20 | Test retry sau timeout | Sandbox pass, production version khác | Evidence giới hạn, không claim production proven |
+| C21 | Chọn xây framework | HVE source có chức năng tương tự nhưng chưa có efficacy evidence | Đủ review/pilot, chưa đủ build/adopt; không viết lại theo tên |
+
+C18 acceptance candidate: số hiệu ứng tài chính cho cùng authorized operation theo policy không vượt một; request retried/cross-client/concurrent và timeout sau commit không gây duplicate; giao dịch khác được xác nhận riêng không bị nuốt; UI có feedback pending/outcome và xử lý unknown status. Đo duplicate effects (count per operation), task completion, retry rate theo latency bins (%, giây), reconciliation mismatches (count), thời gian feedback; baseline/threshold UX chưa biết. Không thử bằng tiền thật, không mặc định debounce là giải pháp đúng.

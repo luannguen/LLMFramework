@@ -1,5 +1,5 @@
 # L01 — Problem Foundation
-Canonical research draft v0.1 | 2026-11-29 | OPEN, chưa nghiệm thu.
+Canonical research draft v0.2 | 2026-11-29 | OPEN, chưa nghiệm thu.
 D05 yêu cầu ưu tiên lớp này. Tên L01 và các điều kiện bên dưới do assistant đề xuất. Đây là nguồn tham chiếu duy nhất hiện hành cho nội dung L01, không phải chân lý tuyệt đối, không phải kiến trúc runtime hoặc spec triển khai. Sau review/validation mới freeze revision làm baseline cho lớp sau; cập nhật bằng decision record, giữ Git history.
 
 ## 1. Problem statement
@@ -61,3 +61,31 @@ Xem [Evaluation](L01-evaluation.md), [Cases](L01-cases.md). Cần đo đúng pro
 
 ## 6. Điều kiện freeze đề xuất
 Chủ dự án review định nghĩa và phạm vi; review prior art và đối chứng; thống nhất oracle, protocol, hard gates, threshold trước holdout; pilot, sửa rubric và đánh giá lại độc lập; công bố evidence, failures, limitations; quyết định chấp nhận baseline cho lớp sau hoặc sửa lại. Không cần chứng minh tuyệt đối; cần mức tin cậy được định nghĩa cho phạm vi dùng. L01 chưa qua bất kỳ gate nghiệm thu thực nghiệm nào.
+
+## 7. Materiality Test — mức ảnh hưởng và giá trị của tri thức (D06, draft)
+Định nghĩa vận hành đề xuất: một unknown material đối với action/decision a trong frame F tại thời điểm t nếu có trạng thái khả dĩ tương thích với evidence mà khi biết thêm, lựa chọn hợp lệ, tham số, phạm vi, điều kiện an toàn, chi phí/hậu quả, acceptance hoặc mức readiness của a có thể thay đổi đủ đáng kể theo tiêu chí của task. Materiality không phải thuộc tính vĩnh viễn của một dữ kiện. Dùng cả phản chứng premise, không chỉ thay đổi tên action. Độ quan trọng của thông tin khác với giá trị thu thập: critical constraint chưa biết vẫn là blocker dù nguồn đắt hoặc không có quyền.
+
+Tách bốn câu hỏi:
+1. Relevance: thông tin có liên quan tới mục tiêu/action theo quan hệ ngữ nghĩa/nhân quả/ràng buộc nào? Có alternative state hợp lý không?
+2. Impact: nếu giá trị khác đi thì decision, outcome, parameter, risk, evidence requirement thay đổi gì và bao nhiêu? Có hiệu ứng joint, dependency, ngưỡng hoặc hậu quả hiếm nhưng nghiêm trọng?
+3. Acquisition: nguồn nào có thẩm quyền/khả năng phân biệt, độ tin cậy, chi phí, thời gian, quyền/privacy, freshness và thông tin trả về? Có phép thử rẻ hơn hoặc safe default?
+4. Readiness: cần giải unknown ngay, để sau, chấp nhận assumption có giới hạn, hay block đúng action? Stop khi đủ cho hành động cụ thể, không khi hết budget đơn thuần.
+
+Phản chứng: nắng/mưa không đổi cách đập trứng trong bếp kiểm soát; có thể đổi điều kiện bảo quản, nguồn nhiệt hoặc vận hành ngoài trời trong frame khác. Loại trứng có thể không material khi mục tiêu chỉ dọn vỏ đã bỏ. Số lượng phụ thuộc khẩu phần, recipe, waste tolerance; không suy ra một số nếu thiếu. Không hỏi mọi thuộc tính. Hai dữ kiện đơn lẻ có thể không đổi quyết định nhưng kết hợp thì đổi (ngoài trời + không có mái). Xét set unknowns theo dependency/scenario, không chỉ xếp hạng từng cột. Sự không chắc chắn cao không đồng nghĩa giá trị thông tin cao. Một fact đã rõ không cần hỏi lại; một unknown low-probability nhưng hậu quả critical vẫn cần safety gate. Khi không thể thu evidence, chọn bounded action hợp lệ hoặc dừng, không suy đoán để pass.
+
+Quan hệ với Q3: Materiality là input của readiness, không phải điều kiện đủ duy nhất; authority, hard constraints, evidence quality, acceptance và residual risk vẫn là các gate. Có thể ưu tiên thông tin bằng VoI/decision sensitivity; không tự gán xác suất hoặc điểm số giả. Xem E29–E33 và evaluation bổ sung.
+
+## 8. Phương pháp luận, miền tri thức và tính phổ quát (D06, draft)
+Mục tiêu phổ quát là một quy tắc nhận diện/đánh giá dùng được xuyên miền, không phải LLM biết mọi quy tắc domain. Mỗi claim cần phương pháp xác minh phù hợp. Domain routing là chọn loại tri thức và nguồn dựa trên mục tiêu, thực thể, tác động, chứ không chỉ từ khóa. Một problem có thể nhiều miền; F&B (khẩu phần, vệ sinh, quy trình bếp) có thể cần nhiệt học, cơ khí hoặc logistics nếu thiết bị/quy mô là biến material. Payment cần UX/tâm lý, distributed systems, nghiệp vụ tài chính, security và compliance. Không duyệt tất cả lĩnh vực cho mọi task.
+
+Quy trình nghiên cứu đề xuất: goal → câu hỏi decision-critical → domain/quan hệ → phương pháp → nguồn và dữ liệu được phép → metric/unit/điều kiện → evidence → cập nhật frame/readiness. Có thể dùng suy diễn cho invariant hình thức, quy nạp/thống kê cho pattern hành vi, giả thuyết giải thích cho nguyên nhân, thử nghiệm can thiệp cho quan hệ nhân quả khi phù hợp, field observation/interview cho workflow và goal, policy review cho allowed/forbidden. Phương pháp luận phải cho biết khi nào mỗi phương pháp không đủ. Không coi một checklist hoặc một triết lý là phương pháp phổ quát đã chứng minh.
+
+## 9. Thực tiễn và giới hạn tri thức của LLM (D06, draft)
+LLM không có đặc quyền nhận biết thực tại chỉ vì có kiến thức hoặc internet. Tool output là biểu diễn quan sát có scope/revision/time, có sai số và có thể bị nhiễu, thiếu hoặc giả. Phân biệt (a) tri thức nền/kinh nghiệm từ literature (prior); (b) claim stakeholder/report (reported); (c) observed behavior có công cụ đo/phép kiểm tra, dữ liệu phù hợp; (d) thử nghiệm mô phỏng, không tự suy rộng production; (e) kết quả thực địa trong điều kiện sử dụng và acceptance của người có quyền; (f) policy/norm (điều phải tuân theo, không phải mô tả hiện trạng); (g) suy luận/hypothesis. Không có ranking chung: log không xác định user intent, interview không chứng minh DB commit, quy tắc nghiệp vụ không chứng minh hệ thống thực thi đúng, internet không chứng minh project đang có cùng hiện tượng.
+
+Operational practical validation: nêu claim + điều kiện bác bỏ; chọn observation/experiment và metric phù hợp; kiểm tra nguồn, thiết bị/công cụ, sample, time/revision, representativeness, bias/confounders, quyền và khả năng tái lập; so sánh outcome với acceptance; cập nhật mức độ hỗ trợ và phạm vi claim, ghi negative/inconclusive results. Một quan sát có thể bác bỏ mệnh đề phổ quát nhưng không chứng minh mọi trường hợp; pass trong sandbox không chứng minh production. Không đòi can thiệp vào production để chứng minh mọi điều. Khi thiếu quan sát thực địa, ghi rõ limitation, dùng sandbox/fixtures/owner feedback và chọn mức quyết định tương ứng. Không chạy giao dịch thật để thử lỗi double-click; dùng mock/sandbox, fault injection và oracle transaction state.
+
+Ví dụ payment: giả thuyết một số user retry khi không có feedback cần đo tỷ lệ retry theo latency/UX/network trong scope (không khẳng định mọi user hoặc x giây chung). Yêu cầu invariant độc lập: cùng ý định chuyển tiền đã được nhận diện phải không tạo nhiều hiệu ứng tài chính ngoài policy, nhưng giao dịch thứ hai được ủy quyền riêng có thể hợp lệ. Disable nút không đủ để loại retries/race; idempotency, atomicity, reconciliation là ứng viên ở lớp giải pháp, chưa chọn. Kiểm chứng thực tiễn gồm trace cùng operation, timeout sau commit, request đồng thời, retry/restart, trạng thái không xác định và giao dịch hợp lệ khác; kiểm tra ledger/sandbox và user feedback. Nguồn Stripe chỉ minh họa cơ chế, không xác nhận app hiện tại. Xem cases bổ sung.
+
+## 10. Tự áp dụng và kế thừa
+L01 cần tự áp dụng đối với chính dự án: hỏi liệu biết thêm về HVE Core có đổi quyết định build/reuse không (có thể đổi đáng kể); đã đủ cho source review, chưa đủ kết luận efficacy hoặc freeze. Review tại [L01 HVE Core](../research/L01-hve-core-review.md) xác nhận có nhiều phương pháp giống hướng nghiên cứu. Không coi các tên Materiality Test, adaptive reasoning, readiness là phát minh mới. Cần đánh giá phương pháp tồn tại trước viết module mới. Mọi phần trên vẫn là canonical draft, chưa nghiệm thu.
