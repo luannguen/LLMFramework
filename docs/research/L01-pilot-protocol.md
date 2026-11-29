@@ -42,3 +42,6 @@ Hai trace S15 tiếp tục theo [S16 records](../../research/l01/s16/README.md);
 
 ## S18 — Matched contrast in progress
 [S18 record](../../research/l01/s18/README.md) begins provisional Gemini D-B/A after S17 D-A terminal. Same initial view and first source request; full prompt/model version/freshness unverified. D-B workflow reply prepared by unchanged replay; one query charged, three left. Decision sensitivity not evaluated until evidence is received and subsequent response observed. No treatment/rubric change, no comparative result.
+
+## S19 — Contrast: second query
+[S19 record](../../research/l01/s19/README.md) observes one new Gemini QUERY policy following D-B workflow. D-A baseline queried existing at analogous stage. Evidence-sensitive query choice observed, not causal or terminal comparison; exact version/freshness/full input unverified. Unchanged replay two queries, two remaining. Prepared policy reply not yet delivered, existing unobserved. No treatment/rubric change; continue until terminal; H12 open.

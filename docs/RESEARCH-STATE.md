@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.17 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.18 (draft)
 
-**Checkpoint hiện hành:** [L01-S18](checkpoints/L01-S18.md) — D-B/A Gemini contrast IN_PROGRESS, workflow reply prepared.
+**Checkpoint hiện hành:** [L01-S19](checkpoints/L01-S19.md) — D-B/A Gemini contrast IN_PROGRESS, policy reply prepared.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -110,6 +110,10 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 ## Tiến độ S18 / L01
 - [S18 record](../research/l01/s18/README.md): user gửi Gemini QUERY workflow, provisional D-B/A run S17-GEMINI-A-02; source IDs/budget ban đầu khớp, UI Tự động, chưa xác minh toàn prompt/model version/freshness. Cùng first query với D-A/A, chưa thể đánh giá decision sensitivity trước evidence mới.
 - Replay core/fixture không đổi: OBSERVED workflow D-B, 1 attempt, còn 3, chưa terminal. [Reply](../research/l01/s18/gemini-next.txt) chuẩn bị chưa xác nhận delivery. Chỉ lộ ticket+workflow, không lộ policy/existing. Next: gửi exact reply trong current Gemini chat, nhận raw next QUERY/DECISION; giữ riêng D-A và D-B. Không thêm operator/metric/code hoặc claim H12. Same-model A/B/D pending.
+
+## Tiến độ S19 / L01
+- [S19 record](../research/l01/s19/README.md): hai ảnh cùng một lượt (đang sinh và hoàn tất), ghi một QUERY policy mới. Gemini sử dụng goal D-B xóa vĩnh viễn; D-A trước đó chọn existing sau workflow, D-B chọn policy. Quan sát source-selection sensitivity phù hợp mục tiêu L01, chưa có terminal decision hoặc chứng minh nhân quả/H12.
+- Replay không đổi: workflow→policy đều OBSERVED, 2 attempts, còn 2, chưa terminal. [Reply](../research/l01/s19/gemini-next.txt) prepared not delivered; chỉ lộ ticket/workflow/policy, không lộ existing. Policy giả lập cấm purge hiện tại, không phải luật thực tế. Next: gửi exact reply vào chat hiện tại, nhận QUERY/DECISION; review theo S12 oracle sau terminal. Không thêm operator/metric/code. Full prompt/version/settings/freshness unverified; same-model A/B/D and independent review pending.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
