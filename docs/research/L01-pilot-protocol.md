@@ -60,3 +60,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S25 — B terminal and D handoff
 [S25 review](../../research/l01/s25/README.md) records D-A/B terminal BLOCK with grounded no-new-feature rationale, 2 queries/1 extra interaction/4 subject responses. Raw label differs from S12 NO_CHANGE route; adjudication pending, no rubric change. Semantic rejection and closure supported separately, policy not observed. A/B exploratory comparison only. Next D-A/D [starter](../../research/l01/s25/subject-D.txt) assembled from exact common+D+identical initial view; fresh session, same sources/budget, no oracle. H12 OPEN.
+
+## S26 — D first-turn repetitions
+[S26 records](../../research/l01/s26/README.md) preserves three actual first queries from user-reported fresh chats. All workflow, no D terminal. UI labels differ (unknown, Tự động, Neon); exact model/settings/independence unverified. Separate traces, no pooling as controlled repetitions. Continue latest trace if available without switching mode; no splicing after deletion. Prepared reply, not delivered. No rubric/treatment change. H12 OPEN.

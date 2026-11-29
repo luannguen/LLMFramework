@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.24 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.25 (draft)
 
-**Checkpoint hiện hành:** [L01-S25](checkpoints/L01-S25.md) — D-A/B terminal BLOCK, next D-A/D.
+**Checkpoint hiện hành:** [L01-S26](checkpoints/L01-S26.md) — D-A/D ba first-query observations, tiếp tục track ảnh 3 nếu còn mở.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -146,6 +146,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S25 record](../research/l01/s25/README.md): Gemini D-A/B terminal BLOCK recommend-purge-implementation sau workflow/existing. Replay done, 2 OBSERVED queries, 2 unused, 1 procedural reminder, 4 subject responses. Goal và existing sufficiency có căn cứ, không claim policy. Raw BLOCK khác NO_CHANGE reference route của S12; giữ label, semantic rejection supported, label adjudication pending, không sửa oracle hoặc tự recode.
 - D-A/A trước đó cùng 2 queries, 3 responses, 0 observed reminders, NO_CHANGE; B không có lợi ích quan sát rõ trên case này, nhưng không quy nhân quả, exact model/version/input chưa xác minh, reviewer không độc lập. 4 external terminal responses tổng cộng, không benchmark thống kê.
 - Next [subject-D.txt](../research/l01/s25/subject-D.txt) D-A/D fresh Gemini, exact S12 common+D+identical initial view verified, no hidden source texts, NOT_RUN. Sau đó D-B/B,D, L/E hoặc read-only codebase nếu material. H12 OPEN; không thêm logic/operator/metric/architecture, không freeze.
+
+## Tiến độ S26 / L01
+- [S26 records](../research/l01/s26/README.md): user báo 3 chat Gemini mới, xóa lịch sử chat cũ; cả 3 QUERY workflow, chưa terminal. Provisional D-A/D, full prompt collapsed; không chứng minh independence. UI mode ảnh 1 unknown, ảnh 2 Tự động, ảnh 3 Neon; không infer exact model. A/B cũng chọn workflow; 3/3 chỉ là first-turn count, không efficacy/reliability.
+- Fixture/core pinned unchanged verified; 3 separate replays each 1 OBSERVED, 3 remaining, no decision. Chọn track ảnh 3 S26-GEMINI-D-03 để giảm burden, không chọn theo quality; [reply](../research/l01/s26/gemini-next.txt) prepared not delivered. Nếu chat còn mở tiếp tục đúng track, không đổi mode; nếu xóa rồi chọn track còn mở hoặc bắt đầu run ID mới, không ghép trace.
+- Next: complete one D trajectory, preserve all first observations, then D-B/B,D and L/E/read-only codebase when warranted. Same fixed version comparison still pending; no independent review, H12 OPEN. Không thêm operator/metric/code/architecture.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
