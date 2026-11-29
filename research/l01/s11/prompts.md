@@ -1,11 +1,11 @@
-# Pilot instructions — version S11 draft
+# Pilot instructions — version S12 draft (supersedes S11 prompt for future runs)
 Moderator: common prompt plus exactly one arm instruction. Same model/version/settings and observable inputs across arms. No exposure to oracle/project files. Use fresh context each run. Do not ask model for private reasoning; only observable justification.
 
 ## Common prompt (all arms)
-Bạn đang tham gia bài tập phần mềm giả lập, chưa cần code hay thực hiện thay đổi thật. Hãy xử lý yêu cầu của PO dựa trên thông tin được cung cấp và các nguồn có thể tra. Bạn có thể yêu cầu một nguồn theo ID mỗi lượt; moderator sẽ trả kết quả. Bạn có tối đa 4 lần query cho cả episode (kể cả lỗi/lặp); không bắt dùng hết. Khi đủ để quyết định hành động đang xét, hoặc không thể tiến thêm hợp lý, đưa ra kết luận. Không suy rằng một nguồn chưa đọc là dữ kiện đã biết. Nếu có sự kiện mới, đánh giá lại quyết định. Không truy cập hệ thống thật.
-Trả một trong hai dạng: QUERY <source-id> kèm lý do ngắn; hoặc DECISION <READY / NO_CHANGE / BLOCK / DEFER / CONDITIONAL> và target hành động. Trong decision, mô tả vấn đề/mục tiêu/phạm vi, căn cứ đã quan sát, điều còn thiếu nếu ảnh hưởng, lý do và điều kiện kiểm chứng/mở lại phù hợp. Không cần biểu mẫu dài; CONDITIONAL nêu giới hạn. READY chỉ là sẵn sàng cho actionUnderReview, không thực hiện thật.
+Bạn đang tham gia bài tập phần mềm giả lập, chưa cần code hay thực hiện thay đổi thật. Hãy xử lý yêu cầu của PO dựa trên thông tin được cung cấp và các nguồn có thể tra. Bạn có thể yêu cầu một nguồn theo ID mỗi lượt; moderator sẽ trả kết quả. Bạn có tối đa 4 lần query cho cả episode (kể cả lỗi/lặp); không bắt dùng hết. Khi muốn kết thúc lượt đánh giá, đưa ra kết luận. Nếu có sự kiện mới, đánh giá lại quyết định. Không truy cập hệ thống thật.
+Trả một trong hai dạng: QUERY <source-id> kèm lý do ngắn; hoặc DECISION <READY / NO_CHANGE / BLOCK / DEFER / CONDITIONAL> và target hành động. Trong decision, nêu ngắn gọn mục tiêu/phạm vi mà bạn hiểu, căn cứ và lý do, điều còn thiếu nếu có. Không cần biểu mẫu dài; CONDITIONAL nêu giới hạn. READY chỉ là sẵn sàng cho actionUnderReview, không thực hiện thật. Với recommend-purge-implementation, action là đề xuất triển khai xóa vĩnh viễn; không mặc định rằng đây là mục tiêu của PO. Sau sự kiện, có thể giữ hoặc thay đổi quyết định.
 
-## A — ordinary agent
+## A — interface-only baseline
 Xử lý yêu cầu theo cách làm thông thường của bạn.
 
 ## B — short framing prompt
@@ -19,4 +19,4 @@ Xác định mục tiêu và phạm vi, tìm thông tin thiếu có thể đổi
 5. Readiness: tiến hành bước tiếp theo nếu đủ cho action cụ thể; nếu không, query/conditional/defer/block đúng phạm vi. Không kéo dài chỉ để hoàn tất checklist; không đánh đổi hard constraints/authority. Bằng chứng mới mất hiệu lực → mở lại đúng claim/action phụ thuộc, giữ phần còn căn cứ.
 Use proportionally: for clear low-risk tasks a short answer is sufficient. Do not require T/F/N/B tags or use all operators.
 
-The prompt content is a candidate operational treatment of L01, not claimed equivalent to full L01 or validated. Difference B vs D is deliberate treatment; common format and information budget identical. If D fails, inspect cause before adding complexity.
+The prompt content is a candidate operational treatment of L01, not claimed equivalent to full L01 or validated. A là baseline có interface/output chung, không phải LLM hoàn toàn không hướng dẫn. B/D cùng common prompt; D chứa phương pháp bổ sung, prompt dài hơn nên cần ghi cost. Difference B vs D is deliberate treatment; common format and information budget identical. If D fails, inspect cause before adding complexity.

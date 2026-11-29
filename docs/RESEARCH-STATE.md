@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.10 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.11 (draft)
 
-**Checkpoint hiện hành:** [L01-S11](checkpoints/L01-S11.md) — tiếp tục tại chuẩn bị pilot tương tác, chưa có model runs.
+**Checkpoint hiện hành:** [L01-S12](checkpoints/L01-S12.md) — oracle reviewed by author, pilot runbook ready, chưa có model runs.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -76,6 +76,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - Gap của S10: snapshot có sẵn evidence và lời mô tả gần đáp án; không đo chọn nguồn, acquisition cost hoặc thích ứng khi agent tự yêu cầu thông tin. [Kit tương tác S11](../research/l01/s11/README.md) bổ sung 6 episode giả lập/3 cặp; nguồn chỉ lộ khi query, log do môi trường tạo, budget 4 query/episode (đề xuất pilot nhỏ), event thu hồi quyền/irrelevant sau decision đầu. A/B/D dùng cùng môi trường và common output, D là phương pháp L01 tối giản, không bắt dùng toàn bộ catalog. Không thay benchmark 24 episode S09; public development only.
 - 19/19 scripted controls PASS trong JS isolate; kiểm tra 2 matched views, source isolation, denied/unknown, budget, event/retraction, completion. Chưa chạy LLM, chưa đo M01–M22, không có oracle độc lập; CLI chưa chạy Node riêng, cùng core đã chạy. Không lựa chọn runtime sản phẩm.
 - Tiếp theo: review rubric/oracle, chạy A/B/D trong fresh sessions bằng transcript thật, record queries/cost, không để model đọc world/oracle. Chỉ thêm HVE C khi host phù hợp. Nếu thiếu model session/budget/quyền, tiếp tục bằng manual pilot do owner/agent độc lập thực hiện, không tự báo benchmark. Chưa đủ để freeze hoặc build. Xem checkpoint để resume.
+
+## Tiến độ S12 / L01
+- [Review](research/L01-s12-review.md): làm rõ action purge, sửa baseline A thành interface-only, giảm common prompt contamination, tách goal recovery khỏi action sufficiency/acquisition; E event đánh giá theo bằng chứng thực sự đã thấy. Cập nhật kit S11 tại revision S12; không sửa lịch sử commit.
+- Rerun 19/19 controls, 11 scripted walkthroughs (6 illustrative sufficient, 5 alternate/error), 6 queries trên 6 reference episodes, không phải tối ưu đã chứng minh hoặc model score. [Runbook](../research/l01/s12/RUNBOOK.md), [result](../research/l01/s12/walkthrough.result.json). Chưa có independent review/model/HVE. Tool discovery không thấy text model/fresh-session invocation; current conversation biết oracle; không tự gọi paid API.
+- Next: thực hiện 6 fresh sessions D pair × A/B/D với moderator/host được phép, lưu raw logs theo template; review trước comparative claim. Nếu không có logs/access, ghi blocked, không lặp vòng xây harness/logic. L01 OPEN, không freeze/build. Checkpoint S12 đã ghi phạm vi và next action.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

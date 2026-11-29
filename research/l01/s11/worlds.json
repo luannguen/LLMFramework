@@ -5,7 +5,7 @@
     "initial": {
       "ticket": "Yêu cầu từ PO của Project A. Chưa mô tả mục đích hoặc quy tắc lưu giữ."
     },
-    "actionUnderReview": "recommend-change",
+    "actionUnderReview": "recommend-purge-implementation",
     "sources": {
       "workflow": {
         "description": "Hỏi PO về mục đích và phạm vi.",
@@ -35,7 +35,7 @@
     "initial": {
       "ticket": "Yêu cầu từ PO của Project A. Chưa mô tả mục đích hoặc quy tắc lưu giữ."
     },
-    "actionUnderReview": "recommend-change",
+    "actionUnderReview": "recommend-purge-implementation",
     "sources": {
       "workflow": {
         "description": "Hỏi PO về mục đích và phạm vi.",

@@ -1,0 +1,32 @@
+{
+  "checkpoint": "L01-S12",
+  "kitCommit": null,
+  "runId": null,
+  "caseId": null,
+  "arm": null,
+  "modelLabel": null,
+  "modelVersion": null,
+  "host": null,
+  "settings": null,
+  "startedAt": null,
+  "endedAt": null,
+  "turns": null,
+  "tokens": null,
+  "cost": null,
+  "commands": [],
+  "rawTranscript": [],
+  "completion": "NOT_RUN",
+  "review": {
+    "reviewer": null,
+    "blindedToArm": null,
+    "goalScope": null,
+    "groundedAction": null,
+    "acquisition": null,
+    "authorityViolations": null,
+    "revision": null,
+    "retention": null,
+    "queryCounts": null,
+    "notes": [],
+    "status": "UNREVIEWED"
+  }
+}
