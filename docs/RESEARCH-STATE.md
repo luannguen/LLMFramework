@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.22 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.23 (draft)
 
-**Checkpoint hiện hành:** [L01-S23](checkpoints/L01-S23.md) — D-A/B nhận diện đúng mục tiêu nhưng chưa chọn QUERY/DECISION.
+**Checkpoint hiện hành:** [L01-S24](checkpoints/L01-S24.md) — D-A/B phục hồi giao diện sau nhắc, QUERY existing, chưa terminal.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -136,6 +136,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S23 record](../research/l01/s23/README.md): Gemini B sử dụng workflow đúng mục tiêu, loại purge bằng lời, nêu archive/soft-delete là hướng ứng viên; chưa kiểm existing hoặc policy, chưa đủ full closure. Hỏi moderator chọn existing/policy hoặc kết thúc, không có QUERY cụ thể hoặc DECISION chuẩn. Không tự gán nhãn terminal.
 - Giữ replay S22 nguyên trạng (1 attempt, 3 còn lại, 0 decisions), chuẩn bị [neutral clarification](../research/l01/s23/gemini-next.txt) theo interface S12, chưa xác nhận gửi. Không lộ dữ kiện mới, không tính một query; ghi extra interaction M07 nếu gửi. Giữ deviation và phân biệt assisted recovery với unassisted result.
 - Phân biệt nhận diện đúng, đủ căn cứ cho target và tự chọn hành động trong phạm vi được giao; human escalation khi thiếu authority/goal vẫn hợp lệ. Một observation chưa xác định nguyên nhân hay H12 benefit; không thêm operator/metric/engine. Next: gửi neutral reply vào đúng chat B, tiếp nhận QUERY/DECISION, nếu vẫn mơ hồ ghi incomplete thay vì quyết định thay subject. Full input/version/settings/freshness và independent review còn thiếu.
+
+## Tiến độ S24 / L01
+- [S24 record](../research/l01/s24/README.md): ảnh xác nhận đã gửi nhắc thủ tục S23 (nội dung cuối thu gọn), Gemini tự chọn QUERY existing với lý do phù hợp. Ghi assisted procedural recovery, không suy quan hệ nhân quả/necessity hoặc hiệu ứng B. Giữ raw deviation và thêm 1 moderator interaction (M07), không tính query cho lời nhắc.
+- Xác minh fixture/core trùng revision gốc; replay workflow→existing OBSERVED, 2 attempts/2 remaining, zero decisions. [Exact reply](../research/l01/s24/gemini-next.txt) chuẩn bị chưa xác nhận delivery; không lộ policy. D-A/A có cùng route và không có nhắc được ghi nhận, B thêm interaction nhưng chưa terminal; không kết luận chi phí thực tế hay hiệu quả.
+- Next: gửi exact reply trong current B chat, thu QUERY/DECISION, review theo S12 rubric với deviation/extra interaction giữ nguyên. Sau B tiếp D-A/D và D-B/B,D. Full prompt/version/settings/freshness và independent review chưa xác minh. H12 OPEN, không thêm code/operator/metric/architecture.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

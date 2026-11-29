@@ -54,3 +54,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S23 — Ambiguous next action (B exploratory)
 [S23 record](../../research/l01/s23/README.md) preserves narrative goal/target rejection and question asking moderator to select existing/policy or conclude. No single executable QUERY or terminal DECISION. Apply S12 neutral interface clarification; no source disclosure, no replay command/charged query, log extra turn and assisted recovery separately. Do not substitute moderator preference or silently normalize a terminal decision. Existing scoring unchanged. If still ambiguous document incomplete rather than fabricate output; this is proposed practical handling, not a new benchmark rule. H12 not tested conclusively.
+
+## S24 — Assisted procedural recovery
+[S24 record](../../research/l01/s24/README.md) observes explicit QUERY existing after S23 procedural reminder. Preserve ambiguous response and one extra moderator interaction separately from source attempts. No source chosen by moderator, no causal conclusion. Original fixture and core verified unchanged; replay 2 attempts, 2 remaining, no terminal. Prepared observation not yet delivered. Keep S12 rubric; no new metric or treatment.
