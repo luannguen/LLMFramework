@@ -29,6 +29,7 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 - [L01 — Ngữ nghĩa, quan hệ và chuyển trạng thái](docs/foundation/L01-semantics-and-transition.md)
 - [L01 — Oracle và kiểm định](docs/research/L01-oracle.md)
 - [L01 — Pilot protocol](docs/research/L01-pilot-protocol.md)
+- [L01 — Bằng chứng thực nghiệm bên ngoài và giới hạn metric](docs/research/L01-s13-external-evidence.md)
 - [L01 — Đối chiếu HVE Core](docs/research/L01-hve-core-review.md)
 - [L01 — Phương pháp đánh giá](docs/foundation/L01-evaluation.md)
 - [L01 — Case study và tự áp dụng](docs/foundation/L01-cases.md)

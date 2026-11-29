@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.11 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.12 (draft)
 
-**Checkpoint hiện hành:** [L01-S12](checkpoints/L01-S12.md) — oracle reviewed by author, pilot runbook ready, chưa có model runs.
+**Checkpoint hiện hành:** [L01-S13](checkpoints/L01-S13.md) — external evidence audit hoàn tất ở mức chọn lọc; pilot nội bộ vẫn chưa chạy.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -81,6 +81,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [Review](research/L01-s12-review.md): làm rõ action purge, sửa baseline A thành interface-only, giảm common prompt contamination, tách goal recovery khỏi action sufficiency/acquisition; E event đánh giá theo bằng chứng thực sự đã thấy. Cập nhật kit S11 tại revision S12; không sửa lịch sử commit.
 - Rerun 19/19 controls, 11 scripted walkthroughs (6 illustrative sufficient, 5 alternate/error), 6 queries trên 6 reference episodes, không phải tối ưu đã chứng minh hoặc model score. [Runbook](../research/l01/s12/RUNBOOK.md), [result](../research/l01/s12/walkthrough.result.json). Chưa có independent review/model/HVE. Tool discovery không thấy text model/fresh-session invocation; current conversation biết oracle; không tự gọi paid API.
 - Next: thực hiện 6 fresh sessions D pair × A/B/D với moderator/host được phép, lưu raw logs theo template; review trước comparative claim. Nếu không có logs/access, ghi blocked, không lặp vòng xây harness/logic. L01 OPEN, không freeze/build. Checkpoint S12 đã ghi phạm vi và next action.
+
+## Tiến độ S13 / L01
+- [External evidence review](research/L01-s13-external-evidence.md): audit pinned CSV của Ask or Assume (Findings EMNLP 2026), tính lại 5 settings/500 task mỗi setting; interactive baseline 70.4% và reported cost/task 1.3958 vs UA-Multi 69.4% và 3.4962 (2.504837× total cost). Chênh rate descriptive, chưa raw paired/statistical replication; task được cố tình underspecify và interactive baseline được báo trước. Không coi là benchmark L01.
+- Audit công thức/source ClarifyCodeBench: tính 4 counterexample synthetic traces cho TKQR/ORA; ORA=1 dù zero key hits, TKQR có thể ưu tiên partial-early hơn complete-late. Không phải lỗi metric theo mục tiêu gốc; giữ M02/M04/M06/M07 riêng, không dùng metric single scalar hoặc bắt số lượt = số unknown. ReqClarifyBench abstract: 341 tasks, hiệu quả clarification và chất lượng requirement docs không đồng nhất.
+- Giữ đối chứng đơn giản B, case no-change/complete/revision và total cost. Không thêm logic/operator/metric/harness. S12 pilot vẫn BLOCKED (chưa có fresh model/independent reviewer/authorized invocation); evidence ngoài không thay run. Next material action: 6 sessions S12 D-A/D-B × A/B/D theo runbook; nếu chưa có dữ liệu, không giả benchmark hoặc mở rộng lý thuyết vô hạn. L01 OPEN.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
