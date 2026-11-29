@@ -36,3 +36,6 @@ Giữ A/B/D S12; nếu có chênh lệch, chỉ nói effect của treatment tron
 
 ## S16 — Trace continuity
 Hai trace S15 tiếp tục theo [S16 records](../../research/l01/s16/README.md); replay không đổi. Gemini existing sau workflow; DeepSeek workflow sau UNAVAILABLE, separate unassigned policy query due to ambiguous sequence. Do not merge screenshots into a fabricated linear trace, or count prepared evidence as delivered. No terminal decisions yet, no controlled comparison. Keep rubric fixed.
+
+## S17 — First terminal observations
+[S17 records](../../research/l01/s17/README.md) has two actual terminal outputs and same-author review, not controlled A/B/D. Distinguish grounded rejection of purge from full no-change (goal already achieved). Record unsupported source availability separately; no assumption that unobserved is unavailable. Do not relabel decisions or change S12 oracle to favor subjects. Next exploratory D-B/A with Gemini only to reduce moderator burden; exact same initial prompt, verified identical views. This changes proposed ordering for exploration, not controlled design. No new metric or operator. Controlled comparison pending.

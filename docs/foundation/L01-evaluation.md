@@ -61,3 +61,6 @@ Xem [external evidence](../research/L01-s13-external-evidence.md). TKQR và ORA 
 
 ## S14 — Attribution
 Không thêm metric. H12 chấm M01–M07 trước; đo same model/settings/evidence access, ghi actual evidence/effort. Nếu D có cải thiện thì chỉ quy cho treatment tổng thể, chưa quy cho operator. Thử ablation sau khi có failure/benefit; nếu cấp evidence trực tiếp thì đánh dấu thay đổi điều kiện. Phân biệt acquisition, utilization, reasoning, state/authority failure, không tự gán nguyên nhân. Không model results.
+
+## S17 — Applying action-relative sufficiency to observed output
+Two exploratory NO_CHANGE responses at same action target had different evidence sets: workflow+existing vs workflow only. The latter can reject purge without establishing global no-change; judge full goal closure separately from action admissibility, don't infer the subject claimed an existing feature. Source not observed is not unavailable; one unsupported status claim in recorded DeepSeek path, chronology caveat. Gemini wording "toàn bộ" exceeds exact evidence scope. See [S17 review](../../research/l01/s17/README.md), same-author, not independent, no comparative score or change to metrics.
