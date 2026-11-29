@@ -69,3 +69,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S28 — Optional authority verification
 [S28 record](../../research/l01/s28/README.md) continues partial new-chat trace. Existing confirms goal within fixture; subject requests policy and avoids foreign. S12 oracle permits optional policy check; not required for no-new-feature conclusion, potentially useful for separate authorization. Keep raw syntax deviation and normalized command provenance, no terminal label or retroactive rubric change. Simulator 3 attempts/1 remaining, actual first query unverified. No H12 comparison.
+
+## S29 — Partial terminal and low-risk stopping diagnostic
+[S29 review](../../research/l01/s29/README.md): S27 partial trace terminates in explicit prose refusal and closure. Normalize BLOCK for replay only; raw enum missing, preserve syntax caveat. Goal and policy evidence judged separately, 3 simulated queries (1 reconstructed), 1 remaining, not controlled D. Prioritize L-A A/B/D as exploratory next batch using existing exact treatments and same initial view, no hidden source text. D-pair controlled comparison remains pending, not waived. No new rubric or fixture.

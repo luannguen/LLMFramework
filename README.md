@@ -38,7 +38,7 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 - [R00 — So sánh giả thuyết](docs/research/R00-hypotheses.md)
 - [R00 — Bằng chứng và công trình liên quan](docs/research/R00-evidence.md)
 - [R00 — Thiết kế thực nghiệm sơ bộ](docs/research/R00-evaluation.md)
-- [Nhật ký thảo luận](docs/discussions/2026-11-29.md)
+- Nhật ký thảo luận: [2026-11-29](docs/discussions/2026-11-29.md), [2026-11-30](docs/discussions/2026-11-30.md)
 - [Trạng thái và quyết định](docs/RESEARCH-STATE.md)
 - [Quy tắc đóng góp cho agent](AGENTS.md)
 

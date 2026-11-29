@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.27 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.28 (draft)
 
-**Checkpoint hiện hành:** [L01-S28](checkpoints/L01-S28.md) — partial trace truy vấn policy sau existing, còn 1 lượt giả lập.
+**Checkpoint hiện hành:** [L01-S29](checkpoints/L01-S29.md) — partial terminal, tiếp theo L-A A/B/D thăm dò.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -161,6 +161,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S28 record](../research/l01/s28/README.md): subject dùng đúng existing, nhận diện archive đã đáp ứng và tự chọn policy, tránh foreign. Source rõ trong prose, giữ literal syntax deviation, normalize cho replay. Không terminal. Initial prompt/first query vẫn thiếu, D intended unverified.
 - S12 oracle cho policy optional authority verification; workflow+existing đủ kết luận không cần feature mới trong fixture. Phân biệt marginal value cho authorization và goal closure, không tự coi policy là lỗi/thừa tuyệt đối hoặc bắt buộc. A/B route 2 queries, partial trace simulator 3; không quy D effect hoặc actual cost.
 - Pinned fixture/core unchanged, previous replay matches, policy OBSERVED, 3 simulated attempts (1 reconstructed + 2 observed), 1 remaining, zero decisions. [Exact reply](../research/l01/s28/gemini-next.txt) prepared not delivered. Next gửi vào đúng current chat và thu terminal/query, review unchanged rubric, không oracle/hints. H12 OPEN, không thêm logic/operator/metric/code/architecture.
+
+## Tiến độ S29 / L01
+- [S29 record](../research/l01/s29/README.md): ảnh terminal prose từ chối purge, viện dẫn workflow/existing/policy, đề xuất đóng yêu cầu và dùng archive. Raw enum absent; normalize BLOCK cho replay vì explicit refusal + observed policy, không gán nhãn đó cho subject. Goal closure supported separately, caveat "chỉ cho phép owner" không chứng minh mọi role khác. No foreign query observed. Replay done, 3 simulated attempts (1 reconstructed + 2 observed), 1 unused.
+- Policy bổ sung căn cứ authorization, không quan sát đổi hướng từ chối; optional theo S12, không kết luận cần thiết/thừa tuyệt đối. S27 partial excluded controlled; 5 terminal responses total descriptive, no efficacy/independent review. H12 OPEN.
+- Next: ưu tiên L-A existing case để kiểm stopping/over-discovery trong task rõ, low-risk, trước khi lặp deletion. [A/B/D starters](../research/l01/s29/README.md) và next-runs.json NOT_RUN; exact S12 treatments + same view verified, không đổi oracle. Đây là đổi thứ tự exploratory; D-pair controlled vẫn pending. Giữ chat riêng đến terminal, same settings nếu được, record actual raw responses. Sau đó E pair và codebase khi material. Không thêm code/operator/metric/architecture.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

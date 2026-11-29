@@ -70,3 +70,6 @@ Observed Gemini A exploratory contrast: D-A NO_CHANGE after workflow/existing; D
 
 ## S23 — Nhận diện và lựa chọn hành động
 Quan sát B D-A: subject hiểu goal và loại purge có căn cứ nhưng không chọn QUERY/DECISION, chuyển lựa chọn cho moderator. Tách semantic support (M01/M03) khỏi executable handoff và effort (M06/M07); chưa terminal nên không gán false-ready/false-block. Neutral procedural reminder không là query, ghi extra interaction và assisted recovery nếu xảy ra. Không phạt hỏi stakeholder khi thực sự thiếu authority/preference. Không suy ra nguyên nhân từ một response; không đổi metric/rubric. Xem [S23](../../research/l01/s23/README.md).
+
+## S29 — Optional evidence and stopping
+[S29 observation](../../research/l01/s29/README.md) shows policy added a separate grounded permission reason after existing goal satisfaction supported; rejection direction did not change in observed text. Not enough to label query waste/necessary; M06/M07 and action-relative scope apply. Raw terminal prose normalized BLOCK only for replay, no parser pass. Partial provenance excludes controlled comparison. L-A existing clear task is next exploratory stopping test; no new metrics or threshold.
