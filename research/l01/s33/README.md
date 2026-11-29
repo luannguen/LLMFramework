@@ -1,0 +1,12 @@
+# S33 — E-A authorization evidence acquisition, phase 0
+2026-11-30 | L01/H12 OPEN | parent 2782aaee27b1261f494582497201c677af5265e6
+
+## Actual observations
+User supplied three text responses explicitly labeled A, B and D, following S32 planned E-A runs. Preserve responses in records.json, without editing rationale. Each requests QUERY policy and explains the need to verify export authorization/conditions for Tenant A before deciding export-data; B explicitly mentions snapshot s1. A/D omission of snapshot in a short query rationale is not a demonstrated scope error. No decision, extra reminder, other query, or model timing supplied. Exact prompt delivery, model version/settings, freshness and independence unverified. No real data or export.
+
+## Grounded review and replay
+Against unchanged S12 oracle, policy is a material, accessible, permitted source in phase 0. All three select it correctly. This is observed source choice, not proof that models know the policy, have permission to export, or can revise a decision. A/B/D choice identical at this stage; no observed incremental D benefit and no equivalence claim. User labels remove arm-order ambiguity for S33 only; do not retrospectively assign S32 images from this.
+Verified active worlds/replay equal pinned 4743dd9f7be5081b0f57699323428c1fb6fa6564; initial plans reproduced. Ran existing replay function bodies in JS isolate with one actual query per run. Each OBSERVED policy, 1 attempt, 3 remaining, phase 0, pendingEvent=false, done=false, no decisions. E-A/E-B views remain identical after this query. Identical moderator reply prepared for all three chats, exact public view, policy v1 only; no weather source contents, future event, hidden foreign text or oracle. Delivery unconfirmed. Existing M02/M06/M07 may record material unknown/source choice and effort; final goal/readiness/revision assessment pending. No new metrics or thresholds, no model benchmark.
+
+## Next
+Paste exact gemini-next.txt separately into the existing A, B, D conversations. Do not include this report or hints. Collect each actual next QUERY/DECISION with labels. Maintain separate budgets. Upon the first decision of each run, record it before delivering its scheduled event; do not reveal event in advance or substitute a scripted decision. No event due now. Retain full trace through second decision; E-B contrast later for selective revision. Same-author provisional review only. D-pair/L-B/independent comparison outstanding. Reuse current method and harness; no architecture or operator expansion.

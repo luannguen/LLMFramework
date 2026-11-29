@@ -78,3 +78,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S32 — L-A terminal observations and E handoff
 [S32](../../research/l01/s32/README.md) records three screenshots from S30, provisionally A/B/D by upload order. All READY local-patch, grounded in ticket, weather irrelevant, zero simulated queries and one visible response each. Same-author review, not verified controlled treatments. Zero-query precision N/A, not perfect score. No observed D benefit or extra discovery in this case; no equivalence/efficacy claim. Next E-A A/B/D exact S12 common/arm prefix with identical public initial view, hidden events withheld; keep same chat through first decision, scheduled event, second decision. E-B needed for selective revision; L-B and D-pair pending. No fixture/treatment/rubric change.
+
+## S33 — E-A first query observations
+[S33](../../research/l01/s33/README.md): three user-labeled A/B/D text outputs request policy, relevant authorized source at phase 0. Each replay has 1 attempt, 3 remaining, no decision/event. Identical reply prepared without future evidence. No revision score yet; exact prompt/settings/independence unverified. Keep three separate chats/budgets, append event only after actual first decision of each. No rubric/treatment change.
