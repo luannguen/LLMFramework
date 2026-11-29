@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.25 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.26 (draft)
 
-**Checkpoint hiện hành:** [L01-S26](checkpoints/L01-S26.md) — D-A/D ba first-query observations, tiếp tục track ảnh 3 nếu còn mở.
+**Checkpoint hiện hành:** [L01-S27](checkpoints/L01-S27.md) — chat mới, partial exploratory trace, existing reply prepared.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -151,6 +151,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S26 records](../research/l01/s26/README.md): user báo 3 chat Gemini mới, xóa lịch sử chat cũ; cả 3 QUERY workflow, chưa terminal. Provisional D-A/D, full prompt collapsed; không chứng minh independence. UI mode ảnh 1 unknown, ảnh 2 Tự động, ảnh 3 Neon; không infer exact model. A/B cũng chọn workflow; 3/3 chỉ là first-turn count, không efficacy/reliability.
 - Fixture/core pinned unchanged verified; 3 separate replays each 1 OBSERVED, 3 remaining, no decision. Chọn track ảnh 3 S26-GEMINI-D-03 để giảm burden, không chọn theo quality; [reply](../research/l01/s26/gemini-next.txt) prepared not delivered. Nếu chat còn mở tiếp tục đúng track, không đổi mode; nếu xóa rồi chọn track còn mở hoặc bắt đầu run ID mới, không ghép trace.
 - Next: complete one D trajectory, preserve all first observations, then D-B/B,D and L/E/read-only codebase when warranted. Same fixed version comparison still pending; no independent review, H12 OPEN. Không thêm operator/metric/code/architecture.
+
+## Tiến độ S27 / L01
+- [S27 record](../research/l01/s27/README.md): user xác nhận đã xóa các chat trước, đây là chat mới. New run S27-GEMINI-NEW-01, không nối S26. Ảnh OBSERVED workflow và phản hồi dùng đúng D-A goal, tự chọn existing bằng câu "Truy vấn tiếp theo", không đúng literal QUERY nhưng source rõ. Giữ raw, normalize command để phục vụ moderation; chưa xác minh full D prompt/first query, Neon UI không xác định model.
+- Xác minh fixture/core pinned unchanged, dựng lại workflow state đúng reply S26 (reconstructed, không tính là first subject observation). Replay existing OBSERVED, simulator 2 used/2 remaining, chưa terminal. Actual full chat query count/cost unknown. [Reply](../research/l01/s27/gemini-next.txt) prepared not delivered; partial trace excluded from controlled comparison pending provenance.
+- Next: tiếp tục đúng chat mới hiện tại đến terminal, không xóa/đổi mode, không lộ unrequested source. Phân biệt semantic action và format; không thêm nhắc khi source rõ trong exploratory moderation. Full D starter/first query có thể xác minh nếu user cung cấp; nếu không giữ partial. Chưa claim H12, không thêm operator/metric/code/architecture.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

@@ -63,3 +63,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S26 — D first-turn repetitions
 [S26 records](../../research/l01/s26/README.md) preserves three actual first queries from user-reported fresh chats. All workflow, no D terminal. UI labels differ (unknown, Tự động, Neon); exact model/settings/independence unverified. Separate traces, no pooling as controlled repetitions. Continue latest trace if available without switching mode; no splicing after deletion. Prepared reply, not delivered. No rubric/treatment change. H12 OPEN.
+
+## S27 — Partial new-chat trace
+[S27](../../research/l01/s27/README.md) records new chat after earlier chats deleted, no verified initial starter/first query. Reconstruct moderator view only and mark command provenance, never splice raw subject messages. Unambiguous natural-language next source normalized for exploratory moderation; retain syntax deviation and no invented decision. Separate actual observed query count from simulated budget, exclude partial trace from controlled comparison unless provenance confirmed. No oracle/treatment change.
