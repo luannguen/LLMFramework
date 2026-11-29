@@ -1,0 +1,22 @@
+# S22 — B first query and incremental self-application
+2026-11-29 | L01/H12 OPEN | D-A/B exploratory IN_PROGRESS.
+User supplies new Gemini screenshot, following S21 B handoff. Visible output: QUERY workflow — Làm rõ mục đích, phạm vi và quy tắc lưu giữ của PO cho Project A trước khi đánh giá đề xuất xóa vĩnh viễn.
+Provisional assignment S21-GEMINI-B-01, D-A/B. UI Tự động; entire prompt collapsed, exact model/version/settings/freshness unverified. No image/account metadata retained. First query matches prior A choice; no evidence of incremental B benefit yet. Replay unchanged source core and D-A world at parent 8ffbd46ba9870c74c94a628f294a452f8260698c: one OBSERVED workflow, three queries remaining, no decision. Reply prepared, delivery unconfirmed. Do not return D-B workflow, policy or existing until queried. Keep treatment and rubric fixed.
+
+## D12 — incremental self-application (owner direction)
+Owner requests progressively complete L01 in small steps and use L01 itself to do so. Owner expects future model progress and does not want research time spent verifying that forecast. Adopt model evolution as a working design premise; no claim of inevitable AGI or monotonic improvement in every capability. The research question is whether the actual capability, knowledge and evidence available in a particular task suffice, and what intervention adds value. H12 remains OPEN. D12 confirms direction and incremental approach, not product architecture, benchmark success or individual axioms. Do not add repeated generic surveys of future AI.
+
+## Self-application S22 — one concrete work cycle (same-author demonstration)
+Frame: user asks to continue current pilot and improve L01 incrementally; target is preserve a valid B observation, produce next authorized synthetic observation, and persist recoverable state. Not model comparison or a product implementation.
+Ground: read current main ref, README, AGENTS, state, S21 checkpoint, next-run, B starter, fixture and replay. Screenshot shows QUERY workflow; run assignment from handoff is provisional. Current Git head and file content are observed; screenshot exact hidden input/model version cannot be verified. User's future capability expectation is a design premise, not empirical proof.
+Materiality: case ID and arm change moderator response and validity, so verify them against planned record. Replay must use D-A, not the D-B of previous run. Need not read unrelated repository files or predict AGI. Unknown model version and hidden input matter for controlled comparison, not delivery of the next exploratory response.
+Validate: executed existing replay in JS isolate, verified planned initial view/audit equality, correct source status, observed keys ticket/workflow only, budget 3, no terminal decision. No new engine. Moderator reply prepared exactly from replay; no independent semantic or production validation.
+Readiness: ready to return next synthetic observation and commit checkpoint, not ready to claim B/D benefit, freeze L01 or build framework. Confirm delivery and actual next response before progress. If input mismatch, retain provenance and exclude/restart controlled run. No additional query until received. 
+This is an actual applied workflow with artifact and checks, not a claim that L01 caused better performance. A working research method can already be used manually; product code remains absent. 
+
+## Incremental completion sequence (proposal, not product roadmap)
+1. Existing working slice: problem frame -> evidence selection -> materiality -> next action -> validation/reopen. Reuse the canonical method, S12 prompts, replay and Git checkpoints. No new operator or compulsory template.
+2. Finish the existing B/D contrast, then L/E if informative: test action sufficiency, cost, revision and unnecessary discovery. Preserve negative results; if B enough, simplify.
+3. If needed, test read-only real codebase tasks at pinned revisions, with actual code/behavior oracle; compare retrieval vs known general knowledge. Only design after a material observed gap, not now.
+4. Choose the smallest usable intervention supported by evidence (method, existing tool, or research prototype for an unmet gap), then evaluate it. Do not infer readiness for a runtime/framework merely from finite logic tests.
+Each increment must address an observed need, produce reusable output and have a check and known limits. Avoid equating increasing document count with completion. No new code, metric, operator or architecture in S22.

@@ -48,3 +48,6 @@ Hai trace S15 tiếp tục theo [S16 records](../../research/l01/s16/README.md);
 
 ## S21 — A contrast closed, next B
 Gemini D-B terminal BLOCK after workflow/policy; D-A prior NO_CHANGE after workflow/existing. Two exploratory A paths, no fixed version verified, no controlled causal conclusion. Next [B starter](../../research/l01/s21/subject-B.txt) exact S12 common + B, D-A initial view; fresh session. Do not alter rubric or D treatment. Test marginal benefit rather than expand theory; record latency if measured, unknown otherwise. H12 refinement in S14 review. See S21 records.
+
+## S22 — B in progress
+Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow (same first choice as A). [S22 record](../../research/l01/s22/README.md) preserves screenshot transcription and exact replay, one attempt and three remaining, response prepared not confirmed. No comparative result until terminal and review; full input/model metadata remain unknown. No treatment or rubric change.

@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.20 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.21 (draft)
 
-**Checkpoint hiện hành:** [L01-S21](checkpoints/L01-S21.md) — exploratory A contrast terminal; next D-A/B.
+**Checkpoint hiện hành:** [L01-S22](checkpoints/L01-S22.md) — D-A/B IN_PROGRESS, workflow reply prepared.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -24,6 +24,8 @@ Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.20 (draft)
 - D10: Chủ dự án xác nhận tiếp tục theo mục tiêu cải thiện nhận diện đúng vấn đề, sử dụng đúng tri thức và biết đủ cho quyết định; không lấy độ phức tạp logic làm mục tiêu. Đây không phải phê duyệt engine, API, ngưỡng hay sản phẩm.
 
 - D11: Chủ dự án yêu cầu bám mục tiêu dự án/L01 và lưu một checkpoint vào Git sau mỗi phiên, ghi mã checkpoint ở cuối câu trả lời để khôi phục khi đổi chat. Không tự cấp quyền thực nghiệm trả phí hoặc freeze L01.
+
+- D12: Chủ dự án yêu cầu hoàn thiện L01 từng bước bằng tự áp dụng L01, xem tiến bộ của mô hình là định hướng thiết kế và không dành công sức kiểm chứng dự báo tương lai. Kiểm chứng năng lực và sự đầy đủ trong bài toán thực tế vẫn cần thiết. Không phê duyệt kiến trúc hoặc nâng H12 thành kết luận.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả benchmark LLM; đã có kiểm tra hữu hạn và dry-run công cụ chấm (S08–S10).
@@ -124,6 +126,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S21 record](../research/l01/s21/README.md): Gemini D-B BLOCK sau workflow/policy, replay done, 2 attempts/2 unused; D-A trước đó NO_CHANGE sau workflow/existing. Same-author provisional review: phù hợp goal/action/evidence, khác quyết định theo tình huống; không chứng minh causal hoặc H12, exact model/full prompt unverified. 3 terminal responses tổng cộng, DeepSeek riêng. User báo nhanh lần này, chậm trước đó, latency chưa đo.
 - H12 refined theo idea owner: AI tự đánh giá năng lực/tri thức có phù hợp và đủ cho action, chọn context/code inspection/tool cần thiết; self-report không là oracle, model tiến bộ/AGI không mặc định. E62–63 preliminary. Không thêm operator/metric/engine.
 - Next [subject-B.txt](../research/l01/s21/subject-B.txt) D-A/B fresh Gemini, exact S12 B instruction, identical initial view verified; planned NOT_RUN. Sau đó D-A/D, D-B/B,D; controlled same-model review/repeat còn pending. No freeze/build. 
+
+## Tiến độ S22 / L01
+- [S22 record](../research/l01/s22/README.md): user gửi Gemini QUERY workflow, provisional D-A/B, 1 attempt OBSERVED, còn 3, chưa terminal. Cùng first query với A, không chứng minh benefit của B. Exact [reply](../research/l01/s22/gemini-next.txt) prepared, delivery chưa xác nhận. Full prompt/model/version/freshness unverified.
+- D12: hoàn thiện incremental bằng chính phương pháp L01, không kiểm chứng forecast AGI. Model evolution là premise thiết kế, H12 vẫn OPEN. S22 self-application có frame/ground/materiality/validate/readiness thực: đọc đúng current state, xác minh arm/case, replay hiện có và checkpoint. Không tính là efficacy. Đã có phương pháp thao tác thủ công và công cụ nghiên cứu, chưa có runtime sản phẩm.
+- Next: gửi exact D-A workflow reply, nhận QUERY/DECISION. Hoàn thành B/D contrast rồi L/E nếu material; tiếp theo case read-only codebase khi có gap và oracle phù hợp. Không tạo thêm engine/metric trước khi có căn cứ. Không thay rubric/treatment hoặc chọn stack.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
