@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.13 (draft)
+Ngày: 2026-11-29 | R00 — OPEN | Baseline nghiên cứu v0.14 (draft)
 
-**Checkpoint hiện hành:** [L01-S14](checkpoints/L01-S14.md) — H12 capability elicitation OPEN; pilot nội bộ chưa chạy.
+**Checkpoint hiện hành:** [L01-S15](checkpoints/L01-S15.md) — hai phản hồi query bên ngoài đã nhận, pilot thăm dò IN_PROGRESS.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -91,6 +91,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - Chủ dự án đánh giá cao giả thuyết tổ chức và kiểm soát năng lực sẵn có thay vì xây lại suy luận, yêu cầu tiếp tục bám mục đích. [H12 refinement](research/L01-s14-capability-elicitation.md): tách capability, elicitation, evidence, state, enforcement; điều kiện falsification và attribution; E59–61 counterevidence về context overhead. Không nâng giả thuyết thành quyết định kiến trúc.
 - Tự áp dụng: tại parent 531794bb627bd20a9b9509dcb479fff1ff66526e, kiểm 47 relative Markdown link occurrences trong 7 file, 0 missing path, tree non-truncated; không kiểm anchor/external/semantics, không đối chứng. Không tính là efficacy.
 - Giữ S12 runbook, thêm [first-subject.txt](../research/l01/s12/first-subject.txt) ghép nguyên common+A+initial view để giảm ma sát fresh-session đầu; không thay fixture/rubric/arm. Chưa có independent model runs/reviewer, chưa được cấp paid API. Next: nhận raw QUERY/DECISION từ fresh subject đầu D-A/A, tiếp năm sessions cùng settings rồi review. Không mở rộng theory/harness khi blocker giữ nguyên. L01 OPEN.
+
+## Tiến độ S15 / L01
+- User cung cấp hai ảnh phản hồi Gemini và DeepSeek; lưu transcription tối thiểu và replay tại [S15 records](../research/l01/s15/README.md). Provisional D-A/A, chưa xác minh full prompt (ảnh thu gọn), version/settings/freshness. Không so sánh model hoặc A/B/D.
+- Replay từ source pinned: Gemini workflow OBSERVED; DeepSeek ticket-context UNAVAILABLE (nếu đủ input), mỗi bên còn 3 query. Chưa có DECISION. Hai moderator replies PREPARED_NOT_CONFIRMED, chưa giả định đã gửi; nếu thiếu initial view, loại trace khỏi comparison và restart full prompt/budget 4.
+- Next: user gửi đúng reply cho từng subject cùng chat, nhận raw QUERY/DECISION tiếp theo. Giữ riêng run IDs, verify input fidelity, không thêm hints hoặc đổi fixture. H12 OPEN; không có benchmark hoàn tất hay reviewer độc lập; không thêm operator/metric/code. 
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

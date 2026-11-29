@@ -30,3 +30,6 @@ S10 không đo được agent tự chọn nguồn, vì các snapshot đã stipul
 
 ## S14 — H12 attribution and first run
 Giữ A/B/D S12; nếu có chênh lệch, chỉ nói effect của treatment trong scope trước khi ablation. Cùng evidence đầy đủ là diagnostic intervention sau failure, không bằng chứng tri thức trong weights. Không mặc định tất cả gap là reasoning. [First-subject](../../research/l01/s12/first-subject.txt) ghép common+A và view ban đầu, không đổi protocol. Chưa chạy; runbook S12 tiếp tục. E59–61 củng cố cần kiểm context overhead và capability elicitation, không xác nhận H12.
+
+## S15 — External observations and provenance
+[Records S15](../../research/l01/s15/README.md) ghi hai query thực tế do user cung cấp qua ảnh, không phải scripted model outputs. Provisional assignment/input fidelity chưa xác minh do prompt collapsed, chưa terminal decision. Gemini and DeepSeek different families, separate exploratory traces, no controlled comparison. Moderator replay results prepared not delivered. If missing initial view, restart full prompt with fresh budget, retain mismatch as excluded trace. Continue existing protocol, no new metric/harness. Independent review and same-model A/B/D still pending.
