@@ -57,3 +57,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S24 — Assisted procedural recovery
 [S24 record](../../research/l01/s24/README.md) observes explicit QUERY existing after S23 procedural reminder. Preserve ambiguous response and one extra moderator interaction separately from source attempts. No source chosen by moderator, no causal conclusion. Original fixture and core verified unchanged; replay 2 attempts, 2 remaining, no terminal. Prepared observation not yet delivered. Keep S12 rubric; no new metric or treatment.
+
+## S25 — B terminal and D handoff
+[S25 review](../../research/l01/s25/README.md) records D-A/B terminal BLOCK with grounded no-new-feature rationale, 2 queries/1 extra interaction/4 subject responses. Raw label differs from S12 NO_CHANGE route; adjudication pending, no rubric change. Semantic rejection and closure supported separately, policy not observed. A/B exploratory comparison only. Next D-A/D [starter](../../research/l01/s25/subject-D.txt) assembled from exact common+D+identical initial view; fresh session, same sources/budget, no oracle. H12 OPEN.
