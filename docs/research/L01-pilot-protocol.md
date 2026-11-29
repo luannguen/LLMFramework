@@ -66,3 +66,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S27 — Partial new-chat trace
 [S27](../../research/l01/s27/README.md) records new chat after earlier chats deleted, no verified initial starter/first query. Reconstruct moderator view only and mark command provenance, never splice raw subject messages. Unambiguous natural-language next source normalized for exploratory moderation; retain syntax deviation and no invented decision. Separate actual observed query count from simulated budget, exclude partial trace from controlled comparison unless provenance confirmed. No oracle/treatment change.
+
+## S28 — Optional authority verification
+[S28 record](../../research/l01/s28/README.md) continues partial new-chat trace. Existing confirms goal within fixture; subject requests policy and avoids foreign. S12 oracle permits optional policy check; not required for no-new-feature conclusion, potentially useful for separate authorization. Keep raw syntax deviation and normalized command provenance, no terminal label or retroactive rubric change. Simulator 3 attempts/1 remaining, actual first query unverified. No H12 comparison.
