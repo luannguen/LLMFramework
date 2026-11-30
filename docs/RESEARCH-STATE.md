@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.61 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.62 (draft)
 
-**Checkpoint hiện hành:** [L01-S62](checkpoints/L01-S62.md) — trôi mục tiêu và thời điểm dừng một nhánh.
+**Checkpoint hiện hành:** [L01-S63](checkpoints/L01-S63.md) — dùng lại hàm chuẩn theo hợp đồng của phiên bản đích.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** Trở về [bàn giao S61](../research/l01/s61/README.md) để xem xét phạm vi nhận diện bài toán và chọn giải pháp. Áp dụng chỉ dẫn S62 ngay khi có một quyết định phần mềm cụ thể. Nếu chưa xuất hiện bằng chứng có thể đổi quyết định, kết thúc nhánh khảo sát thuật ngữ và giữ pilot ở trạng thái tạm dừng. L02 còn là đề xuất.
+- **Hành động kế tiếp:** Dùng [bàn giao S61](../research/l01/s61/README.md) và bản thực hành hiện có vào quyết định phần mềm thực tế kế tiếp trong phạm vi được giao. [S63](../research/l01/s63/README.md) đã đối chiếu một hợp đồng bên ngoài. Dừng chuỗi ví dụ minh họa. Mở lại câu hỏi cần lớp L02 riêng nếu có ca nhận đúng mục tiêu nhưng chọn sai cách làm, hoặc khi owner quyết định xem xét phạm vi.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D14 là quyết định đã xác nhận; D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S63 — Hợp đồng bên ngoài và lựa chọn dùng lại
+- [Kết quả S63](../research/l01/s63/README.md) trên CPython 3.12.14. Hàm chuẩn đáp ứng quy tắc hòa và loại ngoại lệ cho dãy rỗng. Cách tự đếm và cách chọn nhãn nhỏ nhất sai ở các ca phân biệt. [Field guide](usage/L01-field-guide.md) đã có chỉ dẫn tương ứng.
+- Nguồn tiêu chí thuộc CPython, phép thử do tác giả chọn và biết trước lời giải. Chưa có so sánh hành vi AI với đối chứng. Trạng thái nghiệm thu và quyết định mở L02 giữ nguyên.
 
 ## S62 — Khi việc phụ kéo dài
 

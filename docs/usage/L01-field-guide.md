@@ -1,5 +1,5 @@
 # L01 — Hướng dẫn sử dụng thực tế (v0.3.1, working draft)
-2026-11-30 | S38–S62 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
+2026-11-30 | S38–S63 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
 
 ## Prompt áp dụng trực tiếp cho coding agent
 [Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.3.1. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. S60 tích hợp bài học A1–A4 và S57–S59 về dependency, memory và selective learning. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
@@ -23,6 +23,8 @@ Dùng task thật có phạm vi/acceptance rõ, kiểm chứng kết quả bằn
 Với yêu cầu “lọc đơn đã thanh toán, trang 2 đơn”, hãy làm rõ **trang của tập dữ liệu nào**. Nếu trang đang hiển thị có đơn 1 đã thanh toán và đơn 4 chưa thanh toán, lọc ngay trên trang trả [1]. Nếu người dùng muốn hai đơn đã thanh toán đầu tiên của tenant, kết quả trên cùng dữ liệu là [1, 8]. Một ví dụ đầu vào/đầu ra có thể phân giải yêu cầu. Khi tài liệu hiện hành đã xác định kết quả, lấy đó làm căn cứ.
 
 Bàn giao kết quả mong muốn cùng ràng buộc có thể đổi lựa chọn. Người chọn giải pháp kiểm tra phiên bản đang dùng, khả năng có sẵn và cách kiểm chứng. Với mục tiêu [1, 8], phiên bản mới trong ví dụ đã có hàm phù hợp. Phiên bản cũ cần đọc qua trang tiếp hoặc cần quyền đổi truy vấn nếu có trần một lượt đọc. Nếu vướng giới hạn, trả về đúng giới hạn cần làm rõ và giữ lại phần mục tiêu đã xác định. Xem [đối chiếu hai phiên bản ở S61](../../research/l01/s61/README.md).
+
+Khi đi từ một issue cũ tới quyết định dùng thư viện, kiểm tra hợp đồng đã phát hành cho phiên bản đích. Để chọn giữa hai cách làm cùng đúng trên dữ liệu thông thường, dùng đầu vào khiến chúng có thể trả kết quả khác nhau. Nếu hợp đồng quy định cách báo lỗi, so cả kiểu lỗi. Xem [ca chọn hàm chuẩn Python ở S63](../../research/l01/s63/README.md).
 
 ## Điểm dừng
 
