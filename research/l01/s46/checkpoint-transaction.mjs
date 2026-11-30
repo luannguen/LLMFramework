@@ -11,6 +11,9 @@ export async function publishTextCheckpoint(tools, { repository, branch, expecte
       !entries.some(([path]) => /^docs\/discussions\/\d{4}-\d{2}-\d{2}\.md$/.test(path)))
     throw Error("Missing checkpoint, research state or journal");
   for (const [path, content] of entries) {
+    // Exactly one new checkpoint per publication; never include another checkpoint in the batch.
+    if (path.startsWith("docs/checkpoints/") && path !== checkpointPath)
+      throw Error("Additional checkpoint path is forbidden: " + path);
     if (typeof content !== "string" || path.includes("\\") ||
         path.split("/").some(part => !part || part === "." || part === ".."))
       throw Error("Only reviewed regular UTF-8 text updates are supported");
