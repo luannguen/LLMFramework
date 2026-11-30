@@ -93,3 +93,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S37 — E-B matched first query
 [S37](../../research/l01/s37/README.md): all three labeled outputs query policy. Replay public views match E-A and prepared reply equals S33 byte for byte; one query/three remaining each, no decisions/event. Keep separate delivery and raw traces; do not confuse prepared with received or reveal future event. No treatment/rubric change; revision not assessable.
+
+## S38 — Pause manual moderation
+[S38](../../research/l01/s38/README.md): user reports excessive testing burden. E-B paused incomplete at S37, preserve records and pending comparisons. Do not request additional manual moderator turns by default. [Field guide](../usage/L01-field-guide.md) is a practical draft derived from foundation, not S12 treatment or verified benchmark result. Prefer real scoped task and material gaps; resume pilot only for clear decision value with appropriate access/budget or owner request. No change to oracle; H12 OPEN.

@@ -20,6 +20,10 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 
 Đọc [RESEARCH-STATE](docs/RESEARCH-STATE.md) để lấy checkpoint hiện hành và việc tiếp theo. Hồ sơ checkpoint ở `docs/checkpoints/`; dùng mã trong commit message để tra đúng revision. Xem AGENTS.md về quy tắc khôi phục; không cần nhớ toàn bộ chat, không tự rollback main.
 
+## Bản thực hành (chưa nghiệm thu)
+
+- [L01 v0.1 — Hướng dẫn dùng cho coding agent](docs/usage/L01-field-guide.md): bản dẫn xuất vận hành, sử dụng thử ngay; không thay canonical foundation.
+
 ## Hồ sơ nghiên cứu
 
 - [L01 — Problem Foundation (canonical draft)](docs/foundation/L01-problem-foundation.md)
