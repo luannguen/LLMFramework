@@ -1,5 +1,5 @@
 # L01 — Problem Foundation
-Canonical research draft v0.6 | 2026-11-29 | OPEN, chưa nghiệm thu.
+Canonical research draft v0.7 | 2026-11-29 | OPEN, chưa nghiệm thu.
 D05 yêu cầu ưu tiên lớp này. Tên L01 và các điều kiện bên dưới do assistant đề xuất. Đây là nguồn tham chiếu duy nhất hiện hành cho nội dung L01, không phải chân lý tuyệt đối, không phải kiến trúc runtime hoặc spec triển khai. Sau review/validation mới freeze revision làm baseline cho lớp sau; cập nhật bằng decision record, giữ Git history.
 
 ## 1. Problem statement
@@ -75,6 +75,15 @@ Các nhóm trên là tổ chức lại §2–4 và Semantics §4, không thêm l
 
 ### 4.2. S44 — Nhu cầu của người tiếp nhận (đề xuất)
 Đầu ra L01 phải đủ cho action đích, không phải đủ để biết trước mọi solution. Người tiếp nhận cần phân biệt (i) mục tiêu/acceptance, (ii) điều kiện loại trừ phương án, (iii) tiêu chí và preference dùng để so sánh, (iv) căn cứ/unknown có thể làm đổi lựa chọn. Chi phí, feasibility, dependency hoặc kiểm chứng đặc thù của candidate có thể chỉ xuất hiện sau khi khảo sát; nếu làm đổi frame thì phản hồi vào L01. Khi nhiều phương án hợp lệ có trade-off chưa được owner xác định, không tự gán trọng số hay tuyên bố tối ưu duy nhất. Xem [S44](../../research/l01/s44/README.md) đối chiếu hồi cứu S39/S40. Đây là làm rõ ranh giới §4.1, không thêm trường bắt buộc, không chứng minh sufficiency phổ quát, không phê duyệt L02.
+
+### 4.3. S60 — Môi trường vận hành tối thiểu (working proposal)
+[S57](../../research/l01/s57/README.md), [S58](../../research/l01/s58/README.md) và [S59](../../research/l01/s59/README.md) phân biệt nhận thức, nội dung tri thức, bộ nhớ và công cụ. L01 sử dụng các vai trò hỗ trợ ngay trong discovery. Memory cung cấp locator/content/provenance; L01 đánh giá relevance, support, scope, applicability, materiality và readiness. Retrieval không đồng nghĩa grounding; grounding không tự cấp quyền. Công cụ quan sát/kiểm chứng/thực thi theo contract và quyền bên ngoài. Không định danh memory/capability là L02.
+
+Mô hình thực hành: request + target frame + authorized context/tools → khôi phục trạng thái khi cần → xác định unknown material → tìm và đọc nguồn đúng revision → đánh giá căn cứ/điều kiện áp dụng → cập nhật frame → quyết định hành động đích theo §3 → bàn giao theo §4.1. Feedback có thể mở lại phần phụ thuộc. Không bắt buộc mọi bước cho task đơn giản.
+
+Có thể dùng context làm working state, docs/source/skill/test làm knowledge/procedure, Git/checkpoint làm provenance/lịch sử, README làm navigation, active handoff làm current view. Không mặc định nguồn mới hơn đúng hơn; không dùng kết quả search làm chứng cứ trực tiếp. Khi premise đổi, giữ phần còn support và lịch sử theo [Semantics](L01-semantics-and-transition.md). Tích hợp bài học material vào nguồn chuẩn phù hợp theo [Knowledge System](L01-knowledge-system.md), giữ trạng thái epistemic/approval. Không tạo thêm engine chỉ vì cần bộ nhớ.
+
+Đây là working proposal dùng LLM và công cụ hiện có, không phải API/schema/runtime. §1/§3/§6 không đổi. Formal acceptance và H12 OPEN; chưa chứng minh autonomy, transfer hoặc comparative benefit.
 
 ## 5. Đánh giá, phản biện và giới hạn
 Xem [Evaluation](L01-evaluation.md), [Cases](L01-cases.md). Cần đo đúng problem, detection material unknown, readiness correctness, effort và downstream outcome. Không thưởng verbosity, hỏi nhiều, không làm gì hoặc chặn mọi thứ. Nếu workflow hiện có (HVE Core/ClarifyGPT/agent mặc định + prompt) đạt tương đương ở cost thấp hơn, không cần viết framework mới. Không có benchmark đã chạy, không thể khẳng định con người hay LLM vượt trội tổng quát.

@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.58 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.59 (draft)
 
-**Checkpoint hiện hành:** [L01-S59](checkpoints/L01-S59.md) — knowledge retrieval theo mục đích và khả năng áp dụng.
+**Checkpoint hiện hành:** [L01-S60](checkpoints/L01-S60.md) — D14, Foundation v0.7 và Skill v0.3.0.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
-- **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S59](../research/l01/s59/README.md) dùng navigation/tree/read cho câu hỏi về oracle và raw decision evaluation. Tổng hợp bộ nhớ thực hành tối thiểu và handoff L01 từ S57–S59, chỉ build nếu có gap material; không tự mở L02.
+- **Dùng ngay:** [Agent Skill v0.3.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
+- **Hành động kế tiếp:** [S60](../research/l01/s60/README.md) tích hợp operational model và D14. Bám D04: đề xuất ranh giới L02 (solution selection) theo nhu cầu bàn giao thực tế và owner review; không tự freeze/mở L02. Không mở rộng memory taxonomy/engine khi chưa có gap.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
-- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D14 là quyết định đã xác nhận; D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S60 — Tích hợp tri thức
+- D14 theo yêu cầu owner: tích hợp bài học hữu ích vào nguồn chuẩn, không chỉ checkpoint; bám D04.
+- Foundation v0.7 §4.3 và skill v0.3.0, đồng bộ README/guide; giữ scope, operators, sandbox và pilot. [Hồ sơ](../research/l01/s60/README.md). Formal acceptance/H12 OPEN, L02 chưa duyệt.
 
 ## S59 — Knowledge Retrieval
 - [S59](../research/l01/s59/README.md): actual pinned tree 243 entries, nontruncated, 7 path candidates theo filter; đọc 5 nguồn, phân biệt oracle, checker normalized trace và recorder. Không blind discovery, search mới, model run hay metric comparison.

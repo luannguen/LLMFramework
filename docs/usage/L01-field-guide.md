@@ -1,8 +1,8 @@
-# L01 — Hướng dẫn sử dụng thực tế (v0.2, working draft)
-2026-11-30 | S38–S50 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
+# L01 — Hướng dẫn sử dụng thực tế (v0.3, working draft)
+2026-11-30 | S38–S60 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
 
 ## Prompt áp dụng trực tiếp cho coding agent
-[Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.2.0. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
+[Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.3.0. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. S60 tích hợp bài học A1–A4 và S57–S59 về dependency, memory và selective learning. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
 
 ## Cài vào Antigravity hoặc agent tương thích
 - Copy riêng thư mục `.agents/skills/l01/` từ repo này vào thư mục dự án cần làm việc, giữ đường dẫn `.agents/skills/l01/SKILL.md`. Không cần clone toàn bộ LLMFramework vào dự án đích, không ghi đè skill cùng tên nếu chưa xem khác biệt.
