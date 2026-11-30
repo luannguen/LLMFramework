@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.59 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.60 (draft)
 
-**Checkpoint hiện hành:** [L01-S60](checkpoints/L01-S60.md) — D14, Foundation v0.7 và Skill v0.3.0.
+**Checkpoint hiện hành:** [L01-S61](checkpoints/L01-S61.md) — ranh giới L01 và chọn giải pháp qua hai cách hiểu yêu cầu phân trang.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.3.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S60](../research/l01/s60/README.md) tích hợp operational model và D14. Bám D04: đề xuất ranh giới L02 (solution selection) theo nhu cầu bàn giao thực tế và owner review; không tự freeze/mở L02. Không mở rộng memory taxonomy/engine khi chưa có gap.
+- **Hành động kế tiếp:** Owner xem xét [đề xuất bàn giao S61](../research/l01/s61/README.md). Đủ căn cứ để dùng hai outcome cụ thể khi thảo luận phạm vi. Nếu có task độc lập làm lộ sai khác material, đối chiếu lựa chọn với cách làm hiện có trước khi đề xuất tách L02. Chưa có quyết định mở lớp hoặc freeze L01.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D14 là quyết định đã xác nhận; D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S61 — Từ outcome sang lựa chọn giải pháp
+- [S61](../research/l01/s61/README.md) đối chiếu cùng fixture tại S52/S60. Hai nghĩa của “lọc đơn đã thanh toán” cho hai oracle [1] và [1, 8]. Với oracle thứ hai, đọc xuyên trang cần hai SELECT trên fixture, còn helper có sẵn ở S60 cần một.
+- [PROPOSAL] Bàn giao outcome và ràng buộc. Người chọn giải pháp kiểm tra capability tại revision đích và phản hồi khi ràng buộc thay đổi lựa chọn. [Field guide](usage/L01-field-guide.md) đã có ví dụ. D01–D14 giữ nguyên, H12/P0–P4 OPEN, E-B paused.
 
 ## S60 — Tích hợp tri thức
 - D14 theo yêu cầu owner: tích hợp bài học hữu ích vào nguồn chuẩn, không chỉ checkpoint; bám D04.
