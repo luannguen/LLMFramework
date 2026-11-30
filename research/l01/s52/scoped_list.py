@@ -11,7 +11,7 @@ _RESOURCES = {
 def _list_scoped(db, resource, tenant_id, *, after, limit):
     if not isinstance(tenant_id, str) or not tenant_id:
         raise ValueError("tenant scope required")
-    if type(after) is not int or after < 0 or type(limit) is not int or not 1 <= limit <= 100:
+    if type(after) is not int or after < 0 or type(limit) is not int or not 1 <= limit <= 50:
         raise ValueError("invalid pagination")
     table, fields, predicate, params = _RESOURCES[resource]
     return db.execute(

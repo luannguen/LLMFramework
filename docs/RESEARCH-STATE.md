@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.52 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.53 (draft)
 
-**Checkpoint hiện hành:** [L01-S53](checkpoints/L01-S53.md) — A2 specialization, filter-before-limit và regression.
+**Checkpoint hiện hành:** [L01-S54](checkpoints/L01-S54.md) — A3 shared constraint change, 11 test methods đạt.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S53](../research/l01/s53/README.md) đã kiểm chứng specialization: post-filter sai, fixed predicate trước limit đạt 10/10. Tiếp tục A3 shared-constraint change hoặc contrasting contract nếu material; dùng cùng sandbox, không mở rộng CRUD vô hạn, không tự freeze/mở L02.
+- **Hành động kế tiếp:** [S54](../research/l01/s54/README.md) hoàn thành khảo sát A1–A3; tiếp theo xét A4 diagnosis/unknown root cause hoặc gap material của L01, không mở rộng CRUD vô hạn. Không tự freeze/mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S54 — A3 Change Propagation
+- [S54](../research/l01/s54/README.md): synthetic shared limit 100→50; một guard, ba wrappers, không sửa call site. Deliberate contract change for 51–100; default 20 unchanged.
+- Actual Python/SQLite: baseline 10/10; new test on old code fails three subtests; revised guard 11/11 methods. Ten original tests unchanged. Tested blobs recorded, source/test remain in s52.
+- Structural change count, not comparative cost or LLM efficacy; shared policy has blast radius. Next contrasting A4 diagnosis or material gap, no endless CRUD, no skill/engine change. D01–D13, H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S53 — A2 Capability Evolution
 - [S53](../research/l01/s53/README.md): synthetic paid orders requirement; baseline S52 7/7 rerun, post-filter candidate 9/10 (filter-before-limit fail), final 10/10. Python/SQLite thật, same-author tests. Chỉ lọc sau LIMIT không tương đương lọc trước LIMIT.

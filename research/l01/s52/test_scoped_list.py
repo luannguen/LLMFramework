@@ -78,6 +78,15 @@ class ListsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             list_paid_orders(self.db, '')
 
+    def test_shared_page_size_policy(self):
+        for method in (list_products, list_orders, list_paid_orders):
+            with self.subTest(method=method.__name__):
+                self.assertEqual(method(self.db, 'A', limit=50),
+                                 method(self.db, 'A'))
+                for limit in (51, 100):
+                    with self.assertRaises(ValueError):
+                        method(self.db, 'A', limit=limit)
+
 
 if __name__ == '__main__':
     unittest.main()
