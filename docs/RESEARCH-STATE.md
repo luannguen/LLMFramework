@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.46 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.47 (draft)
 
-**Checkpoint hiện hành:** [L01-S47](checkpoints/L01-S47.md) — phân rã theo contract và hiệu chỉnh capability tái sử dụng.
+**Checkpoint hiện hành:** [L01-S48](checkpoints/L01-S48.md) — tương đương bài toán theo contract, phân biệt reuse implementation/knowledge/result.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S47](../research/l01/s47/README.md) đã phân rã công việc thật theo dependency/invariant, sửa guard trong helper S46. Nghiên cứu tương đương subproblem theo contract/state; phân biệt reuse implementation và reuse result. Chỉ mở công việc khi có nhu cầu material, không tự freeze/mở L02.
+- **Hành động kế tiếp:** [S48](../research/l01/s48/README.md) đã làm rõ điều kiện applicability và đối chiếu record cũ; tiếp tục tìm/chọn năng lực theo mục tiêu/contract trên bài toán thực có nhiều hướng giải. Dùng nguồn hiện có trước, không tạo registry/helper nếu không có gap; không tự freeze/mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S48 — Tương đương bài toán và khả năng thay thế
+- [S48](../research/l01/s48/README.md): applicability có hướng, cần ánh xạ input, precondition, guarantees, effects/failure, evidence version/scope; không suy từ similarity hoặc dùng chung tool. Không thêm axiom/operator/function/metric.
+- Đối chiếu JSON S36/S37 từng arm: cùng evidence phase0, E-A READY→BLOCK sau invalidation, E-B chưa có decision. Tái sử dụng method/knowledge hợp lệ khác result; không gộp episode hay tự hoàn thành E-B. S10 checker/S11 recorder không thay thế trực tiếp; giữ nguyên code.
+- Capability card dẫn source S46 đã sửa S47; dùng lại nguyên source tại parent để publish S48, không mở rộng helper. Next tìm/chọn năng lực theo mục tiêu/contract trong công việc thật, không tạo registry hoặc test đại trà. D01–D13, L01/H12/P0–P4 OPEN; L02 chưa duyệt.
 
 ## S47 — Phân rã theo contract và hiệu chỉnh capability
 - [S47](../research/l01/s47/README.md): tách nhận diện, nội dung, batch admissibility, publication và verification. S46 source cho phép additional historical checkpoint path đi tới create_tree; mock tái hiện, không có ghi đè thật. Sửa guard đúng một checkpoint mới tại cùng file S46; không thay signature.
