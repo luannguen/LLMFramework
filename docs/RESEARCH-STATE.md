@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.44 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.45 (draft)
 
-**Checkpoint hiện hành:** [L01-S45](checkpoints/L01-S45.md) — khảo sát có điều kiện về khả năng tái sử dụng giải pháp.
+**Checkpoint hiện hành:** [L01-S46](checkpoints/L01-S46.md) — trích xuất capability tái sử dụng từ thao tác Git có thật.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S45](../research/l01/s45/README.md) đã khảo sát điều kiện reuse/adapt/build trong phạm vi R00 và dùng lại L01 cho nghiên cứu hiện tại. Tiếp tục làm rõ phần giải pháp dùng lại được và điều kiện áp dụng, không mặc định registry/generator. Không tự freeze hoặc mở L02 chính thức.
+- **Hành động kế tiếp:** [S46](../research/l01/s46/README.md) đã tách phần bất biến/biến thiên và tạo helper nghiên cứu cho checkpoint Git. Tái sử dụng khi có công việc thực, không sinh checkpoint để thử helper; tiếp tục nhận diện subproblem/contract có giá trị cho mục tiêu gốc. Không tự freeze hoặc mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S46 — Từ thao tác lặp tới capability có contract
+- [S46](../research/l01/s46/README.md) dùng S39/S43/S45 và AGENTS §13 để tách phần cơ học checkpoint lặp khỏi nhận thức/nội dung thay đổi theo phiên. Không suy ra universal hoặc economics chưa đo.
+- Tạo [research-only helper](../research/l01/s46/checkpoint-transaction.mjs) dùng GitHub connector hiện có; caller review/pin parent, text only, checkpoint mới, non-force expected_sha, kiểm candidate rồi verify ref. Dùng chính helper để xuất bản S46. Không tự retry/force, không semantic/security validator, không CLI/runtime sản phẩm. Chưa kiểm các failure paths hoặc lợi ích đo được.
+- Next dùng lại khi có task thật, nghiên cứu khả năng nhận diện subproblem và contract, không thêm registry/generator hoặc pilot mặc định. D01–D13 không đổi, formal L01/H12 OPEN, L02 chưa duyệt.
 
 ## S45 — Khảo sát khả năng tái sử dụng giải pháp
 - [S45](../research/l01/s45/README.md): phân biệt knowledge/artifact/applicability, sử dụng giả thuyết R00 và H12 hiện có. Căn cứ tương thích, authority, acceptance, effort trước chọn; chưa xác định không đồng nghĩa không phù hợp. Không tự gán trade-off hoặc tuyên bố optimal toàn cục.
