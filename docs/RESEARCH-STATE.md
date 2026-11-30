@@ -1,16 +1,32 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.39 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.40 (draft)
 
-**Checkpoint hiện hành:** [L01-S40](checkpoints/L01-S40.md) — Agent Skill v0.1.0 sẵn sàng cài thử; manual pilot paused.
+**Checkpoint hiện hành:** [L01-S41](checkpoints/L01-S41.md) — v0.1.0 usable draft; đề xuất bàn giao, chờ quyết định owner.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** áp dụng vào task phần mềm thật trong phạm vi được phép, ưu tiên đầu ra có thể sử dụng; kiểm chứng acceptance của task. Khi chưa có task ngoài repo, chọn cải tiến có nhu cầu thực tại repo này; không tạo thêm thử nghiệm chỉ để tăng checkpoint.
+- **Hành động kế tiếp:** xem đề xuất bàn giao S41 bên dưới. Skill v0.1.0 đã có; không phát sinh công việc L01 chỉ vì yêu cầu tiếp tục. Nếu có task thật, sử dụng skill và sửa theo gap material; chuyển L02 cần quyết định owner.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D12 vẫn là quyết định đã xác nhận. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## Đề xuất bàn giao L01 v0.1.0 — S41 (chờ chủ dự án quyết định)
+[OBS] Đã có canonical foundation, hệ tri thức/logic ứng viên, protocol/oracle, pilot thăm dò, hướng dẫn vận hành và Agent Skill v0.1.0 (S40). Artifact hướng dẫn đã hoàn thành trong phạm vi đóng gói; chưa có kết quả cài/chạy client thực tế hoặc bằng chứng hiệu quả độc lập. Không có task phần mềm mới cụ thể được giao trong lượt này. Không tạo task hành chính hoặc lỗi giả định chỉ để kéo dài L01.
+
+[PROPOSAL] Chấp nhận **working baseline v0.1.0 để sử dụng và làm mốc tham chiếu có thể hiệu chỉnh**, không đồng nhất với freeze/acceptance khoa học P0–P4 tại Evaluation §4. Phạm vi: nhận diện mục tiêu và scope, ground evidence, material unknowns, lựa chọn discovery, action-specific readiness, kiểm chứng và mở lại đúng phạm vi. L01 dừng tại đầu ra problem frame có căn cứ và next action; agent sử dụng phương pháp này có thể tiếp tục thực hiện công việc được cấp quyền, nhưng lựa chọn giải pháp chi tiết, sinh code, runtime và deployment không trở thành chức năng đã được nghiệm thu của L01.
+
+| Hạng mục bàn giao | Trạng thái |
+|---|---|
+| Nguồn chuẩn, logic và tri thức ứng viên | Có, draft |
+| Phương pháp áp dụng và skill | Có, v0.1.0 |
+| Pilot thăm dò | Có kết quả giới hạn; E-B paused |
+| Hiệu quả trên công việc thực tế, đối chứng độc lập, chi phí | Chưa xác nhận |
+| Nghiệm thu L01 / H12 / freeze P0–P4 | OPEN |
+| Chuyển sang L02 | Chờ owner quyết định |
+
+[PROPOSAL] Điểm dừng công việc L01 hiện tại: không thêm module, toán tử, metric, wrapper, tài liệu lặp hay pilot thủ công nếu không có gap material. Giữ bản skill nguyên trạng. Chỉ sửa khi task thực tế cho thấy lỗi nhận diện, thiếu evidence, false readiness/blocking, rework hoặc overhead có căn cứ; ghi outcome và phạm vi, không tự nâng kết quả thành proof. Không yêu cầu chạy Gemini để chấp nhận working baseline. Nếu owner đồng ý bàn giao, có thể mở nghiên cứu lớp tiếp theo theo phạm vi được owner xác nhận, đồng thời vẫn giữ các nghĩa vụ đánh giá chưa hoàn thành. Nếu chưa đồng ý, chỉ giải quyết yêu cầu thay đổi cụ thể. Đây là đề xuất điểm dừng, không thay đổi gate chính thức, không tự phê duyệt D13.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -233,6 +249,10 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S40](../research/l01/s40/README.md): chọn đóng gói phương pháp thực hành thành Agent Skill v0.1.0, dùng định dạng có sẵn, không xây runtime. Chuyển nguyên văn prompt S38 vào .agents/skills/l01/SKILL.md làm nguồn hướng dẫn vận hành duy nhất; field guide trỏ tới skill, README cập nhật cách dùng.
 - Đối chiếu Agent Skills specification và Antigravity docs (2026-11-30), kiểm cấu trúc name/description/metadata và preservation prompt; chưa chạy Antigravity thật, không tuyên bố compatibility tuyệt đối/hiệu quả. Không cài vào dự án ngoài repo, không cấp thêm quyền, không thay canonical foundation.
 - Next ưu tiên dùng skill trên task thật; không tiếp tục đóng gói hay test lặp khi không có nhu cầu. Manual pilot vẫn paused tại S37, H12/L01 OPEN. Không mở L02/architecture/engine.
+
+## Tiến độ S41 / L01
+- Main đã có S40 (Agent Skill v0.1.0), nối tiếp đúng head, không làm lại packaging. Lượt này chưa có task phần mềm cụ thể. Áp dụng stop rule cho L01: đề xuất bàn giao working baseline có thể hiệu chỉnh; giữ P0–P4/H12 OPEN, không tuyên bố hiệu quả hoặc freeze.
+- Đề xuất và phạm vi bàn giao ở phần hiện hành; chờ quyết định owner nếu chuyển L02. Không thay đổi skill, foundation, oracle, pilot, code hay metrics; không yêu cầu user chạy thêm test. E-B paused, L-B/D-pair/independent review pending.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
