@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.50 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.51 (draft)
 
-**Checkpoint hiện hành:** [L01-S51](checkpoints/L01-S51.md) — prior art về tự học năng lực và điều kiện tích lũy có giá trị.
+**Checkpoint hiện hành:** [L01-S52](checkpoints/L01-S52.md) — sandbox phần mềm A1, runtime reuse từ products sang orders.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S51](../research/l01/s51/README.md) xác định prior art và working method học chọn lọc. Dùng skill v0.2.0 trên task phần mềm thật ngoài vòng checkpoint, chỉ giữ artifact có căn cứ; nếu chưa có task/phạm vi hoặc câu hỏi material mới, không tự sinh vòng nghiên cứu tiếp. Không tự mở L02 hoặc sửa repo khác.
+- **Hành động kế tiếp:** [S52](../research/l01/s52/README.md) đã triển khai sandbox list theo A1, 7 test methods đạt. Tiếp tục A2 thay đổi nghiệp vụ thực chất trong sandbox, xem contract/reuse có cần specialize; không sửa repo khác, không tự freeze/mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S52 — Bài toán software sandbox A1
+- [S52](../research/l01/s52/README.md): assistant chọn synthetic list products/orders trong R00 A1, không phải task production/owner spec. L01 v0.2.0 dùng làm hướng dẫn. Python sqlite3/unittest sẵn có; stage 1 direct 4/4, stage 2 tách _list_scoped, 7/7 (4 product regression + 3 order) trên SQLite in-memory. Source/test cuối lưu trong research/l01/s52.
+- Runtime reuse với fixed allowlist, scope filter và parameter binding; tenant_id phải từ trusted caller, positive ID/static fixture. Không phải auth/RLS, chưa test concurrency/performance/transfer. Không có comparative model evidence hoặc cost. Không chọn product stack, codegen hay engine.
+- Next A2 substantive domain change trên cùng sandbox, kiểm applicability/specialize và regression; giữ skill, helper, D01–D13 unchanged. H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S51 — Autonomous capability learning: học chọn lọc
 - [S51](../research/l01/s51/README.md) và E64–E67: SkillWeaver, CODESKILL, GSE, SWE-Skills-Bench cho thấy prior art trực tiếp và phản chứng skill overhead/context mismatch; partial source review, không reproduce, không claim novelty hoặc efficacy.
