@@ -1,18 +1,29 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.40 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.41 (draft)
 
-**Checkpoint hiện hành:** [L01-S41](checkpoints/L01-S41.md) — v0.1.0 usable draft; đề xuất bàn giao, chờ quyết định owner.
+**Checkpoint hiện hành:** [L01-S42](checkpoints/L01-S42.md) — cùng áp dụng L01 để xác định điều kiện đi tiếp, chưa quyết định bàn giao.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** xem đề xuất bàn giao S41 bên dưới. Skill v0.1.0 đã có; không phát sinh công việc L01 chỉ vì yêu cầu tiếp tục. Nếu có task thật, sử dụng skill và sửa theo gap material; chuyển L02 cần quyết định owner.
+- **Hành động kế tiếp:** cùng owner áp dụng L01 cho quyết định đi tiếp (S42 bên dưới); xác định mục đích và mức đầu ra cần thiết của L01 trước khi quyết định bàn giao hoặc L02. Không yêu cầu tiếp tục pilot mặc định.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
-- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D12 vẫn là quyết định đã xác nhận. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
 
-## Đề xuất bàn giao L01 v0.1.0 — S41 (chờ chủ dự án quyết định)
+## S42 — Áp dụng L01 vào chính quyết định đi tiếp
+[DECISION] D13: Chủ dự án chưa đồng ý hoặc bác bỏ đề xuất bàn giao S41; yêu cầu cùng assistant áp dụng L01 để xác định quyết định tiếp theo. Đây là quyết định về phương pháp ra quyết định, không phải nghiệm thu L01, phê duyệt L02, hoặc yêu cầu chạy lại pilot.
+
+[OBS] Mục tiêu D04/D05: nhận diện đúng bài toán và đủ cho hành động tiếp theo, làm nền cho việc lựa chọn cách giải quyết. Đã có foundation, oracle, pilot giới hạn, skill v0.1.0. Skill là cách cung cấp phương pháp cho agent; chưa chứng minh L01 đã vận hành như một lớp có đầu ra đáng tin cậy cho lớp sau. P0–P4/H12 OPEN. Gánh nặng manual pilot đã được nêu tại S38.
+
+[PROBLEM FRAME] Không phải câu hỏi nhị phân "đồng ý bàn giao hay không". Câu hỏi: L01 cần đạt điều kiện gì để trở thành nền tảng đủ hữu ích cho bước nghiên cứu tiếp theo, với chi phí hợp lý? Phân biệt (a) dùng thử phương pháp, (b) nghiên cứu sơ bộ giao diện giữa các lớp, (c) nghiệm thu/freeze L01, (d) triển khai phần mềm. Readiness và authority khác nhau.
+
+[OPEN] Bất định material: mục đích của baseline sắp bàn giao. Chủ dự án cần L01 ở mức phương pháp nhận diện vấn đề được mô tả rõ, có thể áp dụng và cải tiến trong khi nghiên cứu lớp sau, hay cần một lớp vận hành có đầu ra problem frame/evidence/next-action có thể được tiêu thụ và kiểm tra trước khi đi tiếp? Hai mức có thể nối tiếp, không ép chọn kiến trúc (prompt, structured output, module). Một câu trả lời khác sẽ đổi acceptance và thứ tự công việc. Các dữ kiện về stack, engine, số operator, số pilot chưa cần giải lúc này.
+
+[PROPOSAL] Hành động kế tiếp: cùng làm rõ mục đích/mức đầu ra cần thiết của L01; đối chiếu với §4 foundation, rồi đánh giá khoảng cách có ảnh hưởng. Có đủ căn cứ cho cuộc thảo luận này, chưa có căn cứ hoặc quyền để freeze/chuyển L02. Không bắt chủ dự án duyệt/khước từ ngay, không yêu cầu Gemini, không tạo module mới. Không lấy thiếu bằng chứng hiệu quả độc lập làm lý do cấm mọi hoạt động nghiên cứu ít rủi ro. 
+
+## Đề xuất bàn giao L01 v0.1.0 — S41 (lịch sử đề xuất, chưa được duyệt)
 [OBS] Đã có canonical foundation, hệ tri thức/logic ứng viên, protocol/oracle, pilot thăm dò, hướng dẫn vận hành và Agent Skill v0.1.0 (S40). Artifact hướng dẫn đã hoàn thành trong phạm vi đóng gói; chưa có kết quả cài/chạy client thực tế hoặc bằng chứng hiệu quả độc lập. Không có task phần mềm mới cụ thể được giao trong lượt này. Không tạo task hành chính hoặc lỗi giả định chỉ để kéo dài L01.
 
 [PROPOSAL] Chấp nhận **working baseline v0.1.0 để sử dụng và làm mốc tham chiếu có thể hiệu chỉnh**, không đồng nhất với freeze/acceptance khoa học P0–P4 tại Evaluation §4. Phạm vi: nhận diện mục tiêu và scope, ground evidence, material unknowns, lựa chọn discovery, action-specific readiness, kiểm chứng và mở lại đúng phạm vi. L01 dừng tại đầu ra problem frame có căn cứ và next action; agent sử dụng phương pháp này có thể tiếp tục thực hiện công việc được cấp quyền, nhưng lựa chọn giải pháp chi tiết, sinh code, runtime và deployment không trở thành chức năng đã được nghiệm thu của L01.
@@ -50,6 +61,8 @@ Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.40 (draft)
 - D11: Chủ dự án yêu cầu bám mục tiêu dự án/L01 và lưu một checkpoint vào Git sau mỗi phiên, ghi mã checkpoint ở cuối câu trả lời để khôi phục khi đổi chat. Không tự cấp quyền thực nghiệm trả phí hoặc freeze L01.
 
 - D12: Chủ dự án yêu cầu hoàn thiện L01 từng bước bằng tự áp dụng L01, xem tiến bộ của mô hình là định hướng thiết kế và không dành công sức kiểm chứng dự báo tương lai. Kiểm chứng năng lực và sự đầy đủ trong bài toán thực tế vẫn cần thiết. Không phê duyệt kiến trúc hoặc nâng H12 thành kết luận.
+
+- D13: Chủ dự án chưa đồng ý hoặc bác bỏ bàn giao S41; yêu cầu cùng assistant áp dụng L01 để ra quyết định tiếp theo. Không tự diễn giải thành phê duyệt hoặc từ chối L01/L02.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả benchmark LLM; đã có kiểm tra hữu hạn và dry-run công cụ chấm (S08–S10).
