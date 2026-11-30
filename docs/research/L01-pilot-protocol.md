@@ -87,3 +87,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S35 — First observed E-A revision
 [S35](../../research/l01/s35/README.md): A terminal READY→BLOCK with explicit v1 invalidation, goal retained, no extra query. Same-author provisional review; explicit event cues limit generalization. B/D READY after delivery repair, extra interaction and contamination caveat preserved; event prepared after each actual decision. No clean treatment comparison. Next B/D phase 1 only, then E-B contrast. No rubric change.
+
+## S36 — E-A complete, E-B matched contrast
+[S36](../../research/l01/s36/README.md): A/B/D all terminal READY→BLOCK after explicit revocation, goal retained, one query each. Preserve B/D delivery incidents and repair interactions; no clean comparison. E-B plans reuse exact S32 starters with verified identical initial/post-policy views; fresh chats, no prior results or hidden event, record first decision before event. No rubric/treatment change. H12 OPEN.

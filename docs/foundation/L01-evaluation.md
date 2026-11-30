@@ -79,3 +79,6 @@ Three Gemini L-A terminal screenshots, provisional A/B/D order, all READY local-
 
 ## S35 — Selective revision observation
 A E-A completes READY→BLOCK, explicit invalidation of v1 reliance and retained independent audit goal/scope, no extra query; provisional M08/M15/M16 support at case level. Event supplies invalidated ID and updated authority, so not evidence of general autonomous staleness detection. B/D phase 0 READY after delivery discrepancy repair; D's future reopen statement not scored as actual revision. No pooled rate or comparative efficacy, no new metric. [S35](../../research/l01/s35/README.md).
+
+## S36 — E-A complete
+B/D follow A with grounded BLOCK after explicit invalidation and revocation, retaining audit goal/scope; provisional case-level M08/M15/M16 support for all three. No extra queries after event. Repair interactions A/B/D 0/1/1; actual costs unknown. Do not treat correlated stages as independent trials or report a population rate. D more explicit rationale is not a measured gain. E-B needed to test unnecessary retraction/false blocking (M05/M16/M20). No new metrics. [S36](../../research/l01/s36/README.md).
