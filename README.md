@@ -25,6 +25,20 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 - [L01 v0.1.0 — Agent Skill](.agents/skills/l01/SKILL.md): gói thực hành dùng với coding agent, không cần runtime mới; chưa nghiệm thu.
 - [Cài đặt và sử dụng](docs/usage/L01-field-guide.md): cách đưa skill vào dự án, dùng với Antigravity hoặc copy phần hướng dẫn vào chat.
 
+## Tìm năng lực hiện có theo mục đích
+
+Điểm vào cho người và agent khi cần làm việc với repo này. Dùng link để đọc contract/source tại revision liên quan; bảng chỉ định tuyến, không phải registry runtime, không cấp quyền thực thi.
+
+| Nhu cầu | Nguồn hiện có | Ranh giới |
+|---|---|---|
+| Nhận diện bài toán và hành động đủ căn cứ | [L01 Agent Skill](.agents/skills/l01/SKILL.md) | Hướng dẫn LLM, chưa chứng minh hiệu quả |
+| Hiểu cách hiệu chỉnh claim khi evidence thay đổi | [Semantics and Transition](docs/foundation/L01-semantics-and-transition.md), [S09 fixture](research/l01/s09-state-fixture.mjs) | Kiến thức và minh họa finite signed rules; không phải engine tổng quát |
+| Ghi lại observation và decision của pilot | [S11 replay và hướng dẫn](research/l01/s11/README.md) | Moderator-only, recorder, không chấm đúng sai hay thực thi action; pilot thủ công đang paused |
+| Đối chiếu trace chuẩn hóa với oracle | [S10 checker và hướng dẫn](research/l01/s10/README.md) | Public development fixtures, không chấm raw LLM text, không thay thế recorder |
+| Xuất bản checkpoint text đã review | [publishTextCheckpoint — source](research/l01/s46/checkpoint-transaction.mjs), [contract S48](research/l01/s48/README.md#5-capability-card--dùng-ngay-không-registry) | Research-only, caller xác nhận scope/permission/parent và nội dung; không tự force/retry |
+
+Nếu tìm kiếm không trả kết quả, kiểm tra điểm vào này và tree theo revision trong phạm vi được phép trước khi kết luận thiếu capability. Đọc source/contract để xác nhận applicability; tên tương tự hoặc link tìm thấy không đồng nghĩa phù hợp. Không mặc định phải chạy các fixture khi chỉ cần hiểu phương pháp. Không thay đổi oracle, pilot status hay L01 acceptance.
+
 ## Hồ sơ nghiên cứu
 
 - [L01 — Problem Foundation (canonical draft)](docs/foundation/L01-problem-foundation.md)
