@@ -1,8 +1,8 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.33 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.34 (draft)
 
-**Checkpoint hiện hành:** [L01-S34](checkpoints/L01-S34.md) — A phase 1 event prepared; B/D phase 0 delivery disputed.
+**Checkpoint hiện hành:** [L01-S35](checkpoints/L01-S35.md) — A terminal; B/D phase 1 event prepared.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -191,6 +191,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S34 records](../research/l01/s34/README.md): A READY export-data đúng scope Tenant A/s1 và policy v1 trong fixture; ghi decision trước event. Replay phase 1, policy invalidated, ticket retained, 3 remaining. Event prepared, chưa gửi.
 - B/D báo nhận nhầm kết luận thay vì source policy; actual inbound unknown, không quy lỗi, không chấm decision. OBSERVED ở replay không chứng minh subject receipt. Giữ phase 0, 1 query/3 remaining; resend exact S33 policy reply không charge thêm, ghi interaction và possible cross-arm contamination. Không coi recovery là controlled clean result.
 - Next A only [event](../research/l01/s34/subject-A-event.txt); B/D only [policy reply](../research/l01/s34/subject-BD-policy.txt). Collect raw labeled outputs; event B/D chỉ sau own first decision. H12 OPEN, chưa revision outcome, no actual export, no new code/operator/metric/architecture.
+
+## Tiến độ S35 / L01
+- [S35 records](../research/l01/s35/README.md): A READY→BLOCK sau event, explicit policy-v1 invalidation/policy-v2, giữ audit goal/Tenant A/s1/account ID và quyền đọc policy; không query thêm. Same-author review phù hợp S12/M08/M15/M16, không proof TMS/general detection vì event explicit. Replay done, 1 query, 3 unused, 2 decisions; giữ historical snapshot.
+- B/D READY phase 0 sau yêu cầu sửa delivery, grounded goal/grant; D nêu reopen condition, chưa phải revision. Giữ incident/extra interaction 1 mỗi nhóm, possible contamination; không charge query mới. Pinned replay verified, event sau actual decision, phase 1, 3 remaining, no second decision. Exact event reply byte-equal S34.
+- Next: A kết thúc, gửi [event](../research/l01/s35/subject-BD-event.txt) chỉ cho B/D chat hiện có, thu raw outputs; E-B matched irrelevant change tiếp theo. Chưa có controlled comparison, H12 OPEN; no new operator/metric/code/architecture.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

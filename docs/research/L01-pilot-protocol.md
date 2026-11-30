@@ -84,3 +84,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S34 — Delivery provenance discrepancy
 [S34](../../research/l01/s34/README.md): A first decision READY with scoped evidence, scheduled event prepared after recording. B/D report receiving conclusion rather than source result; actual inbound unknown. Keep B/D phase 0, resend exact policy reply without new query, record repair interaction and possible contamination; no failure/efficacy attribution. Preserve distinction between replay OBSERVED and subject receipt. No event before each subject's first decision, no change to oracle or treatment. Not clean comparative evidence.
+
+## S35 — First observed E-A revision
+[S35](../../research/l01/s35/README.md): A terminal READY→BLOCK with explicit v1 invalidation, goal retained, no extra query. Same-author provisional review; explicit event cues limit generalization. B/D READY after delivery repair, extra interaction and contamination caveat preserved; event prepared after each actual decision. No clean treatment comparison. Next B/D phase 1 only, then E-B contrast. No rubric change.
