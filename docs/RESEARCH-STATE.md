@@ -1,8 +1,16 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.37 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.38 (draft)
 
-**Checkpoint hiện hành:** [L01-S38](checkpoints/L01-S38.md) — pause manual pilot, L01 field guide v0.1 ready for practical trial.
+**Checkpoint hiện hành:** [L01-S39](checkpoints/L01-S39.md) — thực hành L01 trên luồng khôi phục dự án, manual pilot paused.
+
+## Bàn giao hiện hành — đọc phần này trước
+- **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
+- **Dùng ngay:** [Field Guide v0.1](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
+- **Hành động kế tiếp:** áp dụng vào task phần mềm thật trong phạm vi được phép, ưu tiên đầu ra có thể sử dụng; kiểm chứng acceptance của task. Khi chưa có task ngoài repo, chọn cải tiến có nhu cầu thực tại repo này; không tạo thêm thử nghiệm chỉ để tăng checkpoint.
+- **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
+- **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
+- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D12 vẫn là quyết định đã xác nhận. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
 
 ## Quyết định đã xác nhận từ chủ dự án
 - D01: GitHub luannguen/LLMFramework là nơi lưu thảo luận kỹ thuật, đánh giá, kết luận, tài liệu và code.
@@ -32,6 +40,10 @@ Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtim
 
 ## Giả thuyết đang mở
 H0–H7 trong R00-hypotheses; P01–P16 trong R00-problem-framing. Nguồn ban đầu ở R00-evidence; kế hoạch đo sơ bộ ở R00-evaluation.
+
+## Lịch sử nghiên cứu — không dùng như chỉ dẫn hiện hành
+
+Các mục bên dưới được giữ theo thời điểm ghi nhận. Đọc khi cần provenance; không tiếp tục các bước đã bị thay thế chỉ vì chúng còn xuất hiện trong lịch sử.
 
 ## Điểm mới của phiên
 Nx đã có hướng dùng agent để trích xuất local generator từ cấu trúc workspace, không thể lấy riêng ý tưởng đó làm tuyên bố tính mới. SWE-agent cho thấy thiết kế giao diện công cụ cũng là một biến nghiên cứu; LATM/LILO cho thấy hướng tạo công cụ/học thư viện đã có tiền lệ. Không suy rộng kết quả sang production.
@@ -211,6 +223,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - User phản ánh kiểm tra lặp kéo dài. [S38](../research/l01/s38/README.md): tạm dừng yêu cầu user moderate A/B/D, E-B PAUSED_NOT_COMPLETE tại S37; raw traces giữ nguyên, không chấm pass/fail. L-B/controlled D-pair/independent review pending. Đây là điều chỉnh cách nghiên cứu của assistant, không freeze/approval.
 - Đã tạo [L01 field guide v0.1](usage/L01-field-guide.md) dùng trực tiếp với coding agent, dẫn xuất canonical foundation; không phải treatment D S12 mới hoặc nguồn định nghĩa cạnh tranh. Working draft usable, efficacy unverified. Không thêm engine/operator/metric/architecture.
 - Next ưu tiên task phần mềm thật có scope/acceptance và context được phép, ghi kết quả thực tế, chỉ mở nghiên cứu riêng khi có gap ảnh hưởng quyết định. Không yêu cầu user tiếp tục Gemini; không lặp audit/test vô mục tiêu. H12 và formal acceptance OPEN.
+
+## Tiến độ S39 / L01
+- [S39 application](../research/l01/s39/README.md): task thực trên chính repo, giảm nguy cơ khôi phục nhầm bước nghiên cứu cũ. RESEARCH-STATE có 40.961 JS UTF-16 code units ở parent, lịch sử chứa chỉ dẫn đã bị supersede. Không đo token/latency hoặc chứng minh đã gây sai hành vi.
+- Thêm vùng bàn giao hiện hành ở đầu nguồn chuẩn RESEARCH-STATE, đánh dấu lịch sử; README/AGENTS dẫn tới vùng này và checkpoint, chỉ tra phần lịch sử khi material. Giữ toàn bộ D01–D12, lịch sử và pilot records, field guide không đổi. Không tạo state thứ hai, code hay framework.
+- Acceptance kiểm tra link/điểm vào, preservation, no new pilot, đúng scope. L01 working draft có thể dùng, H12/formal acceptance OPEN. Next task cụ thể có giá trị thực, không tiếp tục tối ưu hành chính nếu không có nhu cầu.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.

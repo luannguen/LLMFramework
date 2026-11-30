@@ -12,13 +12,13 @@ LLMFramework nghiên cứu và kiểm chứng phương pháp giúp AI và con ng
 
 L01 nghiên cứu cách biến yêu cầu hoặc hiện tượng chưa đầy đủ thành một bài toán có căn cứ, đủ cho một hành động tiếp theo xác định, với mục tiêu, hệ quy chiếu, phạm vi, ràng buộc, oracle, material unknowns, bằng chứng và điều kiện mở lại. L01 không phải công cụ tìm chân lý tuyệt đối, không buộc tìm giải pháp tối ưu toàn cục, không tự quyết chính sách thay stakeholder, không mặc định viết phần mềm. Có thể đầu ra là câu hỏi, problem frame có điều kiện, quyết định đủ để tìm giải pháp, no-change, hoặc blocker có căn cứ. Hành động discovery ít rủi ro có thể được phép trước khi đủ cho implementation.
 
-Thành công L01: so với đối chứng mạnh, giảm lỗi nhận diện mục tiêu/phạm vi và false readiness, không làm tăng false blocking/chi phí quá mức chấp nhận, phát hiện và hiệu chỉnh kết luận mất căn cứ khi có thông tin mới; chứng minh bằng protocol và oracle độc lập, không dựa vào tự đánh giá. Ngưỡng/đối tượng/budget còn mở; chưa có benchmark hành vi AI. D09 cho phép tiếp tục dựa trên mục đích S07 như working baseline, không freeze toàn bộ chi tiết. Nếu HVE Core, prompt ngắn hoặc phương pháp sẵn có đáp ứng, kết quả nghiên cứu vẫn có giá trị dù không xây framework mới.
+Thành công L01: so với đối chứng mạnh, giảm lỗi nhận diện mục tiêu/phạm vi và false readiness, không làm tăng false blocking/chi phí quá mức chấp nhận, phát hiện và hiệu chỉnh kết luận mất căn cứ khi có thông tin mới; chứng minh bằng protocol và oracle độc lập, không dựa vào tự đánh giá. Ngưỡng/đối tượng/budget còn mở; đã có quan sát pilot thăm dò, chưa có benchmark hành vi AI đối chứng được xác nhận. D09 cho phép tiếp tục dựa trên mục đích S07 như working baseline, không freeze toàn bộ chi tiết. Nếu HVE Core, prompt ngắn hoặc phương pháp sẵn có đáp ứng, kết quả nghiên cứu vẫn có giá trị dù không xây framework mới.
 
 Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phương pháp có thể áp dụng, bộ đánh giá và kết quả có thể kiểm tra (kể cả âm), kết luận về reuse/adapt/build/no-build. Không mặc định phải có runtime, DSL, agent riêng, marketplace, proof assistant hay codegen.
 
 ## Tiếp tục từ checkpoint
 
-Đọc [RESEARCH-STATE](docs/RESEARCH-STATE.md) để lấy checkpoint hiện hành và việc tiếp theo. Hồ sơ checkpoint ở `docs/checkpoints/`; dùng mã trong commit message để tra đúng revision. Xem AGENTS.md về quy tắc khôi phục; không cần nhớ toàn bộ chat, không tự rollback main.
+Đọc [Bàn giao hiện hành trong RESEARCH-STATE](docs/RESEARCH-STATE.md#bàn-giao-hiện-hành--đọc-phần-này-trước) và checkpoint liên kết ở đầu file để lấy việc tiếp theo. Chỉ tra lịch sử khi có câu hỏi material; không tự động chạy lại các pilot đã tạm dừng. Hồ sơ checkpoint ở `docs/checkpoints/`; dùng mã trong commit message để tra đúng revision. Xem AGENTS.md về quy tắc khôi phục; không cần nhớ toàn bộ chat, không tự rollback main.
 
 ## Bản thực hành (chưa nghiệm thu)
 
