@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.49 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.50 (draft)
 
-**Checkpoint hiện hành:** [L01-S50](checkpoints/L01-S50.md) — composition và bản thực hành L01 v0.2.0.
+**Checkpoint hiện hành:** [L01-S51](checkpoints/L01-S51.md) — prior art về tự học năng lực và điều kiện tích lũy có giá trị.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** dùng [skill v0.2.0](../.agents/skills/l01/SKILL.md) trên task phần mềm thật có phạm vi/acceptance; tập trung outcome và gap thực tế của chuỗi nhận diện/tìm/chọn/ghép năng lực. Không mở thêm nghiên cứu hành chính hoặc tự chuyển L02.
+- **Hành động kế tiếp:** [S51](../research/l01/s51/README.md) xác định prior art và working method học chọn lọc. Dùng skill v0.2.0 trên task phần mềm thật ngoài vòng checkpoint, chỉ giữ artifact có căn cứ; nếu chưa có task/phạm vi hoặc câu hỏi material mới, không tự sinh vòng nghiên cứu tiếp. Không tự mở L02 hoặc sửa repo khác.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S51 — Autonomous capability learning: học chọn lọc
+- [S51](../research/l01/s51/README.md) và E64–E67: SkillWeaver, CODESKILL, GSE, SWE-Skills-Bench cho thấy prior art trực tiếp và phản chứng skill overhead/context mismatch; partial source review, không reproduce, không claim novelty hoặc efficacy.
+- [PROPOSAL] Chỉ giữ/cập nhật knowledge hoặc capability có ích, đúng scope, evidence, acceptance, cost và authority; no-change là outcome hợp lệ. S46–S50 chưa chứng minh tự học độc lập/transfer/production readiness. Không thêm skill, operator, schema, runtime hoặc chọn dependency.
+- Next task phần mềm thật ngoài checkpoint, cần phạm vi được phép; không thêm hồ sơ/test nếu chỉ lặp. D01–D13 giữ nguyên, H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S50 — Capability Composition và bản thực hành v0.2.0
 - [S50](checkpoints/L01-S50.md): hợp nhất bài học S45–S49 thành một chỉ dẫn có điều kiện trong skill hiện có: search negative, contract/state, mapping/dependency/effects/failure, outcome toàn chuỗi. Không thêm runtime/registry, không biến checklist thành thủ tục bắt buộc.
