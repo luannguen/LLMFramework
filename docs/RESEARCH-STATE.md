@@ -1,12 +1,12 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.38 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.39 (draft)
 
-**Checkpoint hiện hành:** [L01-S39](checkpoints/L01-S39.md) — thực hành L01 trên luồng khôi phục dự án, manual pilot paused.
+**Checkpoint hiện hành:** [L01-S40](checkpoints/L01-S40.md) — Agent Skill v0.1.0 sẵn sàng cài thử; manual pilot paused.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
-- **Dùng ngay:** [Field Guide v0.1](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
+- **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
 - **Hành động kế tiếp:** áp dụng vào task phần mềm thật trong phạm vi được phép, ưu tiên đầu ra có thể sử dụng; kiểm chứng acceptance của task. Khi chưa có task ngoài repo, chọn cải tiến có nhu cầu thực tại repo này; không tạo thêm thử nghiệm chỉ để tăng checkpoint.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
@@ -228,6 +228,11 @@ Canonical draft v0.2 bổ sung materiality (tác động, mức độ, chi phí,
 - [S39 application](../research/l01/s39/README.md): task thực trên chính repo, giảm nguy cơ khôi phục nhầm bước nghiên cứu cũ. RESEARCH-STATE có 40.961 JS UTF-16 code units ở parent, lịch sử chứa chỉ dẫn đã bị supersede. Không đo token/latency hoặc chứng minh đã gây sai hành vi.
 - Thêm vùng bàn giao hiện hành ở đầu nguồn chuẩn RESEARCH-STATE, đánh dấu lịch sử; README/AGENTS dẫn tới vùng này và checkpoint, chỉ tra phần lịch sử khi material. Giữ toàn bộ D01–D12, lịch sử và pilot records, field guide không đổi. Không tạo state thứ hai, code hay framework.
 - Acceptance kiểm tra link/điểm vào, preservation, no new pilot, đúng scope. L01 working draft có thể dùng, H12/formal acceptance OPEN. Next task cụ thể có giá trị thực, không tiếp tục tối ưu hành chính nếu không có nhu cầu.
+
+## Tiến độ S40 / L01
+- [S40](../research/l01/s40/README.md): chọn đóng gói phương pháp thực hành thành Agent Skill v0.1.0, dùng định dạng có sẵn, không xây runtime. Chuyển nguyên văn prompt S38 vào .agents/skills/l01/SKILL.md làm nguồn hướng dẫn vận hành duy nhất; field guide trỏ tới skill, README cập nhật cách dùng.
+- Đối chiếu Agent Skills specification và Antigravity docs (2026-11-30), kiểm cấu trúc name/description/metadata và preservation prompt; chưa chạy Antigravity thật, không tuyên bố compatibility tuyệt đối/hiệu quả. Không cài vào dự án ngoài repo, không cấp thêm quyền, không thay canonical foundation.
+- Next ưu tiên dùng skill trên task thật; không tiếp tục đóng gói hay test lặp khi không có nhu cầu. Manual pilot vẫn paused tại S37, H12/L01 OPEN. Không mở L02/architecture/engine.
 
 ## Bước thảo luận đề xuất (không phải roadmap thực thi)
 R00A: Mổ xẻ một tác vụ phần mềm từ yêu cầu đến thay đổi đã được chấp nhận, dựng taxonomy chi phí/lỗi. R00B: phân biệt việc tạo mới, tìm hiểu, chỉnh sửa, sửa lỗi, di trú, vận hành; phân loại khả năng tự động hóa. R00C: review prior art và đối chứng mạnh, định nghĩa khoảng trống. R00D: thống nhất tiêu chí/giới hạn/thực nghiệm nhỏ. R00E: review quyết định có cần xây gì không. Các mã này chỉ là cách tổ chức thảo luận do assistant đề xuất.
