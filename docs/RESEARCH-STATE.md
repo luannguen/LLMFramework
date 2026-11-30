@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.55 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.56 (draft)
 
-**Checkpoint hiện hành:** [L01-S56](checkpoints/L01-S56.md) — tổng hợp A1–A4, ranh giới evidence và khảo sát codegen có điều kiện.
+**Checkpoint hiện hành:** [L01-S57](checkpoints/L01-S57.md) — ranh giới nhận thức, tri thức, bộ nhớ và công cụ.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S56](../research/l01/s56/README.md) tổng hợp A1–A4; khảo sát R00 một case nhiều artifact từ cùng contract để phân biệt direct/runtime reuse/existing generator, chỉ build nếu có gap. Không mở rộng CRUD, không tự freeze/mở L02.
+- **Hành động kế tiếp:** [S57](../research/l01/s57/README.md) làm rõ vai trò logic và memory contract tối thiểu; khảo sát nhu cầu khôi phục/hiệu chỉnh claim theo revision/support bằng Git/docs và S09/S39 hiện có. Tạm hoãn codegen S56, không tự xây memory engine hoặc mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S57 — Ranh giới nhận thức và bộ nhớ
+- [S57](../research/l01/s57/README.md): câu hỏi owner về L01/L02/tools/memory; phân biệt nhận thức, nội dung tri thức, lưu/truy xuất và công cụ. Foundation §1/4 vẫn là chuẩn: readiness không phải solution selection. Không suy ra owner duyệt kiến trúc hoặc mở L02.
+- Git/docs/context/skill/code đang hỗ trợ các vai trò memory; semantic read/write/revise/recover contract đề xuất kế thừa taxonomy và operators, không API/schema/engine mới. Khôi phục pinned state thực tế, không benchmark.
+- Tạm hoãn codegen S56, khảo sát memory gap cụ thể và reuse S09/S39; D01–D13, H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S56 — Tổng hợp A1–A4
 - [S56](../research/l01/s56/README.md): hồi cứu report S52–S55, H1 minh họa feasibility, H3 chưa thử, H6 chưa transfer/autonomy, H12 chưa causal evidence; H0 vẫn viable. Không chạy lại code/model, không cộng test thành sample size.
