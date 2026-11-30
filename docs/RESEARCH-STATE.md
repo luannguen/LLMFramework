@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.42 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.43 (draft)
 
-**Checkpoint hiện hành:** [L01-S43](checkpoints/L01-S43.md) — semantic handoff candidate, áp dụng L01 cho quyết định dự án.
+**Checkpoint hiện hành:** [L01-S44](checkpoints/L01-S44.md) — nhu cầu tri thức của người chọn giải pháp; đề xuất bước nghiên cứu có điều kiện.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** review [nội dung bàn giao tối thiểu §4.1](foundation/L01-problem-foundation.md#41-s43--nội-dung-bàn-giao-tối-thiểu-đề-xuất-làm-rõ-4) và [đầu ra thực tế S43](../research/l01/s43/README.md); xác định mức đảm bảo cần cho bước nghiên cứu tiếp theo. Không ép A/B, không tự chuyển L02.
+- **Hành động kế tiếp:** xem [S44](../research/l01/s44/README.md): đề xuất sử dụng L01 draft làm tham chiếu có điều kiện khi khảo sát lựa chọn giải pháp; owner quyết định phạm vi chuyển lớp. Không freeze hoặc mở L02 tự động, không lặp pilot nếu không có gap material.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S44 — Nhu cầu tri thức từ phía lựa chọn giải pháp
+- [S44](../research/l01/s44/README.md): đối chiếu §4.1 với hai quyết định thật S39/S40 theo chiều nhu cầu người tiếp nhận; phân biệt evidence problem-level với candidate-specific feasibility/cost. Bảy nhóm hiện có biểu đạt được căn cứ đã dùng; không chứng minh đủ cho mọi task, chưa có consumer độc lập.
+- [PROPOSAL] Foundation §4.2 làm rõ ranh giới; không bắt biết mọi solution trước khi khảo sát, không tự đặt trade-off weights. Đủ căn cứ cho đề xuất khảo sát giải pháp có điều kiện, chưa nghiệm thu hoặc mở L02. Owner chưa quyết định bàn giao. Giữ D01–D13, P0–P4/H12 OPEN, E-B paused, skill v0.1.0.
+- Không thêm operator/function/metric/schema/engine; không lặp audit/pilot. Next chỉ xử lý quyết định phạm vi hoặc gap material thực tế.
 
 ## S43 — Nội dung đầu ra cần bàn giao
 - [PROPOSAL] A (phương pháp) tạo B (nội dung problem frame); phương tiện biểu diễn chưa cần quyết định. [Foundation §4.1](foundation/L01-problem-foundation.md) làm rõ 7 nhóm nội dung vốn có, không schema bắt buộc.

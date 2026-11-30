@@ -73,6 +73,9 @@ Các nhóm trên là tổ chức lại §2–4 và Semantics §4, không thêm l
 
 [OPEN] Chưa có consumer L02 được xác định hoặc kết quả kiểm chứng tính đầy đủ liên lớp. Đây là semantic handoff candidate, không tuyên bố contract runtime hay acceptance L01. [S43](../../research/l01/s43/README.md) là ví dụ tự áp dụng trên quyết định dự án hiện tại, không phải independent evaluation. Giữ §6 và Evaluation §4 về freeze; không dùng handoff để tự phê duyệt L02.
 
+### 4.2. S44 — Nhu cầu của người tiếp nhận (đề xuất)
+Đầu ra L01 phải đủ cho action đích, không phải đủ để biết trước mọi solution. Người tiếp nhận cần phân biệt (i) mục tiêu/acceptance, (ii) điều kiện loại trừ phương án, (iii) tiêu chí và preference dùng để so sánh, (iv) căn cứ/unknown có thể làm đổi lựa chọn. Chi phí, feasibility, dependency hoặc kiểm chứng đặc thù của candidate có thể chỉ xuất hiện sau khi khảo sát; nếu làm đổi frame thì phản hồi vào L01. Khi nhiều phương án hợp lệ có trade-off chưa được owner xác định, không tự gán trọng số hay tuyên bố tối ưu duy nhất. Xem [S44](../../research/l01/s44/README.md) đối chiếu hồi cứu S39/S40. Đây là làm rõ ranh giới §4.1, không thêm trường bắt buộc, không chứng minh sufficiency phổ quát, không phê duyệt L02.
+
 ## 5. Đánh giá, phản biện và giới hạn
 Xem [Evaluation](L01-evaluation.md), [Cases](L01-cases.md). Cần đo đúng problem, detection material unknown, readiness correctness, effort và downstream outcome. Không thưởng verbosity, hỏi nhiều, không làm gì hoặc chặn mọi thứ. Nếu workflow hiện có (HVE Core/ClarifyGPT/agent mặc định + prompt) đạt tương đương ở cost thấp hơn, không cần viết framework mới. Không có benchmark đã chạy, không thể khẳng định con người hay LLM vượt trội tổng quát.
 
