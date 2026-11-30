@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.54 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.55 (draft)
 
-**Checkpoint hiện hành:** [L01-S55](checkpoints/L01-S55.md) — A4 diagnosis, input domain tại ranh giới SQLite.
+**Checkpoint hiện hành:** [L01-S56](checkpoints/L01-S56.md) — tổng hợp A1–A4, ranh giới evidence và khảo sát codegen có điều kiện.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S55](../research/l01/s55/README.md) đã tái hiện lỗi integer binding và sửa guard, 12/12. Tổng hợp A1–A4 theo D04/H1/H3/H6/H12, phân biệt kết quả kỹ thuật với bằng chứng so sánh còn thiếu; không kéo dài sandbox hoặc tự freeze/mở L02.
+- **Hành động kế tiếp:** [S56](../research/l01/s56/README.md) tổng hợp A1–A4; khảo sát R00 một case nhiều artifact từ cùng contract để phân biệt direct/runtime reuse/existing generator, chỉ build nếu có gap. Không mở rộng CRUD, không tự freeze/mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S56 — Tổng hợp A1–A4
+- [S56](../research/l01/s56/README.md): hồi cứu report S52–S55, H1 minh họa feasibility, H3 chưa thử, H6 chưa transfer/autonomy, H12 chưa causal evidence; H0 vẫn viable. Không chạy lại code/model, không cộng test thành sample size.
+- Giữ skill v0.2.0, tool hiện có, Git provenance; không thêm engine/registry. Đề xuất khảo sát case nhiều artifact từ một contract để phân biệt codegen/direct/runtime reuse, ưu tiên existing generator, no-build hợp lệ. Chưa phê duyệt stack/L02.
+- D01–D13, P0–P4/H12 OPEN, E-B paused; không tự resume manual pilot.
 
 ## S55 — A4 Problem Diagnosis
 - [S55](../research/l01/s55/README.md): white-box probe từ gap ID cực lớn S52/S53; cả ba wrapper OverflowError tại after=2**63, direct SELECT ? tái hiện cùng lỗi. Không injected bug hoặc production report.
