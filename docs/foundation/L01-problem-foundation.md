@@ -56,6 +56,23 @@ Có thể dùng Value of Information và sequential decision (E24), nhưng chưa
 ## 4. Đầu ra và vòng đời
 Đầu ra tối thiểu: goal/problem frame, evidence trọng yếu, material unknown/conflict, acceptance oracle, decision/next action kèm điều kiện và lý do. Trình bày ngắn cho low-risk, chi tiết cho high-risk. Baseline được quản lý version, không lưu một bản truth tĩnh cho cả thế giới. Khi evidence, revision, stakeholder goal, policy hay runtime đổi: xác định claim/action bị ảnh hưởng và mở lại đúng phạm vi; giữ lịch sử thay vì overwrite không dấu vết. Có thể dùng text, structured data hoặc công cụ sẵn có; chưa chọn representation/implementation.
 
+### 4.1. S43 — Nội dung bàn giao tối thiểu (đề xuất làm rõ §4)
+S42 đặt câu hỏi phương pháp nhận thức hay lớp có đầu ra xác định. Hai điều này không loại trừ nhau; §4 vốn đã yêu cầu problem frame và next action. [PROPOSAL] Tách **phương pháp tạo nhận thức** khỏi **nội dung nhận thức được bàn giao** và **phương tiện biểu diễn**. Chưa cần xác định phương tiện (text/JSON/schema/graph/engine). Nội dung phải đủ cho hành động đích, không bắt buộc mọi trường cho mọi task.
+
+| Nội dung | Điều người tiếp nhận cần biết |
+|---|---|
+| Problem frame | Vấn đề/mục tiêu thực sự, hiện trạng, kết quả mong muốn; reference frame và scope liên quan |
+| Constraints | Điều kiện bắt buộc, preference/trade-off và thẩm quyền; phân biệt đã xác nhận với chưa xác nhận |
+| Evidence | Căn cứ đủ cho claim có hậu quả, nguồn và hiệu lực/phạm vi, phân biệt inference/assumption |
+| Material unknowns | Điều chưa biết hoặc conflict có thể đổi hành động; hướng giải nếu còn cần |
+| Acceptance | Outcome nào được chấp nhận và cách kiểm tra phù hợp; chưa có oracle thì không tuyên bố đã đạt |
+| Decision | Action đích cụ thể, readiness, lý do, giới hạn; nếu chưa đủ thì discovery/need-decision/block đúng phạm vi |
+| Revision | Điều kiện làm mất căn cứ của quyết định và phần cần đánh giá lại; provenance/phiên bản khi material |
+
+Các nhóm trên là tổ chức lại §2–4 và Semantics §4, không thêm loại tri thức/operator/function/metric, không phải schema bắt buộc. Claim và decision phải có căn cứ truy ngược được tương ứng với hậu quả; không bắt người nhận diễn lại toàn bộ discovery. Output có thể là NO_CHANGE, discovery, hoặc BLOCKED, không mặc nhiên chuyển sang lựa chọn giải pháp. Một frame tốt chưa tự cấp quyền thực thi, chưa chứng minh kết quả ngoài đời. Người nhận có thể trả về bất định material phát sinh do feasibility, không cần chờ L01 giải mọi unknown trước khi nghiên cứu giải pháp.
+
+[OPEN] Chưa có consumer L02 được xác định hoặc kết quả kiểm chứng tính đầy đủ liên lớp. Đây là semantic handoff candidate, không tuyên bố contract runtime hay acceptance L01. [S43](../../research/l01/s43/README.md) là ví dụ tự áp dụng trên quyết định dự án hiện tại, không phải independent evaluation. Giữ §6 và Evaluation §4 về freeze; không dùng handoff để tự phê duyệt L02.
+
 ## 5. Đánh giá, phản biện và giới hạn
 Xem [Evaluation](L01-evaluation.md), [Cases](L01-cases.md). Cần đo đúng problem, detection material unknown, readiness correctness, effort và downstream outcome. Không thưởng verbosity, hỏi nhiều, không làm gì hoặc chặn mọi thứ. Nếu workflow hiện có (HVE Core/ClarifyGPT/agent mặc định + prompt) đạt tương đương ở cost thấp hơn, không cần viết framework mới. Không có benchmark đã chạy, không thể khẳng định con người hay LLM vượt trội tổng quát.
 
