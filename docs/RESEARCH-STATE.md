@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.57 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.58 (draft)
 
-**Checkpoint hiện hành:** [L01-S58](checkpoints/L01-S58.md) — memory theo revision và hiệu chỉnh có chọn lọc.
+**Checkpoint hiện hành:** [L01-S59](checkpoints/L01-S59.md) — knowledge retrieval theo mục đích và khả năng áp dụng.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S58](../research/l01/s58/README.md) đối chiếu source 5 revision, phân biệt historical/current support. Tiếp tục retrieval theo mục đích khi chưa biết locator, kế thừa S49; chỉ bổ sung cơ chế nếu gap material. Codegen hoãn, không tự mở L02.
+- **Hành động kế tiếp:** [S59](../research/l01/s59/README.md) dùng navigation/tree/read cho câu hỏi về oracle và raw decision evaluation. Tổng hợp bộ nhớ thực hành tối thiểu và handoff L01 từ S57–S59, chỉ build nếu có gap material; không tự mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S59 — Knowledge Retrieval
+- [S59](../research/l01/s59/README.md): actual pinned tree 243 entries, nontruncated, 7 path candidates theo filter; đọc 5 nguồn, phân biệt oracle, checker normalized trace và recorder. Không blind discovery, search mới, model run hay metric comparison.
+- Retrieval khác grounding/applicability; navigation/tree/read đủ cho câu hỏi giới hạn, chưa có gap để thêm index. Next tổng hợp memory thực hành và handoff, không mở rộng vô hạn. D01–D13, H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S58 — Memory theo revision
 - [S58](../research/l01/s58/README.md): đọc source cùng path tại S52/S53/S54/S55/S57; limit 100→50 tại S54, cursor guard tại S55, default 20 giữ nguyên; S55/S57 blob trùng. Source observation, không runtime rerun.
