@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.48 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.49 (draft)
 
-**Checkpoint hiện hành:** [L01-S49](checkpoints/L01-S49.md) — capability discovery theo mục đích và contract.
+**Checkpoint hiện hành:** [L01-S50](checkpoints/L01-S50.md) — composition và bản thực hành L01 v0.2.0.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
-- **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S49](../research/l01/s49/README.md) đã tìm capability bằng search/tree/source, bổ sung điểm vào README. Tiếp tục composition trên công việc thật, kiểm mapping/dependency/effects/acceptance; không mặc định orchestrator/registry hoặc mở L02.
+- **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
+- **Hành động kế tiếp:** dùng [skill v0.2.0](../.agents/skills/l01/SKILL.md) trên task phần mềm thật có phạm vi/acceptance; tập trung outcome và gap thực tế của chuỗi nhận diện/tìm/chọn/ghép năng lực. Không mở thêm nghiên cứu hành chính hoặc tự chuyển L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S50 — Capability Composition và bản thực hành v0.2.0
+- [S50](checkpoints/L01-S50.md): hợp nhất bài học S45–S49 thành một chỉ dẫn có điều kiện trong skill hiện có: search negative, contract/state, mapping/dependency/effects/failure, outcome toàn chuỗi. Không thêm runtime/registry, không biến checklist thành thủ tục bắt buộc.
+- Composition thật: đọc nguồn theo parent → LLM chọn thay đổi nhỏ → JS kiểm tính nhất quán bản skill/guide/README/state → reuse publishTextCheckpoint cho batch đã review, xác minh candidate/ref. Không dùng checker/recorder sai contract. Bản v0.1.0 giữ qua Git history, S12 treatment và foundation không đổi.
+- Next dùng bản thực hành vào yêu cầu phần mềm thực tế, không lặp pilot hoặc tạo thêm helper nếu thiếu nhu cầu. Chưa client activation/efficacy/cost measurement, formal P0–P4/H12 OPEN, E-B paused, D01–D13 không đổi; L02 chưa duyệt.
 
 ## S49 — Capability Discovery
 - [S49](../research/l01/s49/README.md): 4 query GitHub code search tại repo đều trả 0, cả tên hàm; nguyên nhân chưa rõ. Pinned tree/source fallback tìm được helper và artifact nghiên cứu. Không suy absence từ negative search; không blind test.

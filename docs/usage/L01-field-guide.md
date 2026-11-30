@@ -1,8 +1,8 @@
-# L01 — Hướng dẫn sử dụng thực tế (v0.1, working draft)
-2026-11-30 | S38 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
+# L01 — Hướng dẫn sử dụng thực tế (v0.2, working draft)
+2026-11-30 | S38–S50 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
 
 ## Prompt áp dụng trực tiếp cho coding agent
-[Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.1.0. Phần prompt từ S38 được chuyển nguyên văn vào skill ở S40, không duy trì hai bản sao.
+[Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.2.0. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
 
 ## Cài vào Antigravity hoặc agent tương thích
 - Copy riêng thư mục `.agents/skills/l01/` từ repo này vào thư mục dự án cần làm việc, giữ đường dẫn `.agents/skills/l01/SKILL.md`. Không cần clone toàn bộ LLMFramework vào dự án đích, không ghi đè skill cùng tên nếu chưa xem khác biệt.
@@ -12,6 +12,8 @@
 
 ## Cách dùng
 Dùng skill đã cài hoặc phần Markdown của SKILL.md cùng yêu cầu thật và context được phép. Áp dụng tỷ lệ thuận rủi ro; không cần chạy A/B/D mỗi lần. Đây là prompt thực hành mới, không phải treatment D S12; không gộp kết quả thực hành với pilot cũ. Không đưa dữ liệu riêng tư vào repo công khai.
+
+Ví dụ sử dụng cho một task nhiều phần: yêu cầu agent áp dụng /l01 vào yêu cầu thật; tìm và đọc contract các capability có sẵn; ghép phần phù hợp theo điều kiện đầu vào/đầu ra, quyền và tác động; bổ sung đúng gap còn thiếu, kiểm acceptance đầu cuối. Không cần in một plan nhiều tầng cho task đơn giản. S50 minh họa composition bằng việc cập nhật skill hiện có rồi dùng lại helper checkpoint của repo để xuất bản; chưa phải client activation hoặc benchmark.
 
 ## Điều kiện đánh giá trong công việc
 Dùng task thật có phạm vi/acceptance rõ, kiểm chứng kết quả bằng test/review/observation phù hợp. Ghi ngắn khi L01 giúp tránh làm sai bài toán, tái sử dụng, hoặc gây trì hoãn không cần thiết; giữ cả kết quả âm. Khi có lỗi material, phân biệt model capability, evidence/context, phương pháp, tool/enforcement trước khi quyết định bổ sung. Chỉ mở thực nghiệm riêng nếu cần phân biệt nguyên nhân hoặc quyết định build/reuse/no-build. Đây không phải yêu cầu người dùng chạy thêm một loạt test thủ công.
