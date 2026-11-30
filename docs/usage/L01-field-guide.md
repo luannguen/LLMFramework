@@ -1,8 +1,8 @@
-# L01 — Hướng dẫn sử dụng thực tế (v0.3, working draft)
-2026-11-30 | S38–S61 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
+# L01 — Hướng dẫn sử dụng thực tế (v0.3.1, working draft)
+2026-11-30 | S38–S62 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
 
 ## Prompt áp dụng trực tiếp cho coding agent
-[Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.3.0. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. S60 tích hợp bài học A1–A4 và S57–S59 về dependency, memory và selective learning. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
+[Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.3.1. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. S60 tích hợp bài học A1–A4 và S57–S59 về dependency, memory và selective learning. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
 
 ## Cài vào Antigravity hoặc agent tương thích
 - Copy riêng thư mục `.agents/skills/l01/` từ repo này vào thư mục dự án cần làm việc, giữ đường dẫn `.agents/skills/l01/SKILL.md`. Không cần clone toàn bộ LLMFramework vào dự án đích, không ghi đè skill cùng tên nếu chưa xem khác biệt.
@@ -25,4 +25,9 @@ Với yêu cầu “lọc đơn đã thanh toán, trang 2 đơn”, hãy làm r�
 Bàn giao kết quả mong muốn cùng ràng buộc có thể đổi lựa chọn. Người chọn giải pháp kiểm tra phiên bản đang dùng, khả năng có sẵn và cách kiểm chứng. Với mục tiêu [1, 8], phiên bản mới trong ví dụ đã có hàm phù hợp. Phiên bản cũ cần đọc qua trang tiếp hoặc cần quyền đổi truy vấn nếu có trần một lượt đọc. Nếu vướng giới hạn, trả về đúng giới hạn cần làm rõ và giữ lại phần mục tiêu đã xác định. Xem [đối chiếu hai phiên bản ở S61](../../research/l01/s61/README.md).
 
 ## Điểm dừng
+
+Nếu bước kế tiếp là nghiên cứu thêm một phương pháp hoặc thử thêm một vòng, hãy hoàn thành câu “Nếu thấy X thì mình sẽ làm gì khác cho mục tiêu ban đầu?”. Với nghiên cứu mở, X có thể là bằng chứng giúp phân biệt hai cách giải thích. Nếu kết quả khả dĩ đều dẫn đến cùng bước đi và đã đáp ứng các kiểm tra bắt buộc, dừng nhánh và thực hiện bước đó. Khi có dữ kiện mới làm mất căn cứ, mở lại đúng phần bị ảnh hưởng.
+
+Ví dụ, khi mục tiêu là có hướng dẫn L01 để dùng thử, có thể bàn giao bản nháp và ghi rõ giới hạn. Nếu mục tiêu là chứng minh hiệu quả so với đối chứng, bằng chứng độc lập còn thiếu. Quyết định dừng pilot thủ công giữ nguyên câu hỏi nghiệm thu đó. Xem [quyết định S38](../checkpoints/L01-S38.md).
+
 Đầu ra sử dụng được là bản hướng dẫn này; không đòi hoàn thành mọi giả thuyết mới được thử trong công việc có kiểm soát. Nghiệm thu L01 chính thức vẫn cần quyết định owner và bằng chứng theo [Evaluation](../foundation/L01-evaluation.md); chưa xác nhận H12. Nếu không thấy giá trị bổ sung, giản lược hoặc dùng phương pháp hiện có. Không tự chọn runtime/stack hoặc bắt đầu L02. Không dùng prompt làm thay thế hard authorization gate.

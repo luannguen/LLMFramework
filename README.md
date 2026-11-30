@@ -22,7 +22,7 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 
 ## Bản thực hành (chưa nghiệm thu)
 
-- [L01 v0.3.0 — Agent Skill](.agents/skills/l01/SKILL.md): gói thực hành dùng với coding agent, không cần runtime mới; chưa nghiệm thu.
+- [L01 v0.3.1 — Agent Skill](.agents/skills/l01/SKILL.md): gói thực hành dùng với coding agent, không cần runtime mới; chưa nghiệm thu.
 - [Cài đặt và sử dụng](docs/usage/L01-field-guide.md): cách đưa skill vào dự án, dùng với Antigravity hoặc copy phần hướng dẫn vào chat.
 
 Mô hình vận hành tối thiểu: xem §4.3 trong [Problem Foundation](docs/foundation/L01-problem-foundation.md).

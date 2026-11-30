@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.60 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.61 (draft)
 
-**Checkpoint hiện hành:** [L01-S61](checkpoints/L01-S61.md) — ranh giới L01 và chọn giải pháp qua hai cách hiểu yêu cầu phân trang.
+**Checkpoint hiện hành:** [L01-S62](checkpoints/L01-S62.md) — trôi mục tiêu và thời điểm dừng một nhánh.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
-- **Dùng ngay:** [Agent Skill v0.3.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** Owner xem xét [đề xuất bàn giao S61](../research/l01/s61/README.md). Đủ căn cứ để dùng hai outcome cụ thể khi thảo luận phạm vi. Nếu có task độc lập làm lộ sai khác material, đối chiếu lựa chọn với cách làm hiện có trước khi đề xuất tách L02. Chưa có quyết định mở lớp hoặc freeze L01.
+- **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
+- **Hành động kế tiếp:** Trở về [bàn giao S61](../research/l01/s61/README.md) để xem xét phạm vi nhận diện bài toán và chọn giải pháp. Áp dụng chỉ dẫn S62 ngay khi có một quyết định phần mềm cụ thể. Nếu chưa xuất hiện bằng chứng có thể đổi quyết định, kết thúc nhánh khảo sát thuật ngữ và giữ pilot ở trạng thái tạm dừng. L02 còn là đề xuất.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D14 là quyết định đã xác nhận; D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S62 — Khi việc phụ kéo dài
+
+- [OBS] Owner phản ánh quá trình nghiên cứu phương pháp và các vòng Gemini đã đi xa mục đích. [S38](checkpoints/L01-S38.md) ghi nhận gánh nặng thử và quyết định tạm dừng. Chưa định lượng mức độ lệch hoặc hiệu quả của điều chỉnh.
+- [PROPOSAL] Áp dụng điều kiện dừng của Foundation §3/Q3 cả khi mở nhánh và khi định lặp. Nêu kết quả có thể đổi quyết định gốc, mang kết luận về việc chính. Đã đưa vào skill v0.3.1 và field guide. [Nguồn E68–E71](research/R00-evidence.md). D01–D14 và trạng thái nghiệm thu giữ nguyên.
 
 ## S61 — Từ outcome sang lựa chọn giải pháp
 - [S61](../research/l01/s61/README.md) đối chiếu cùng fixture tại S52/S60. Hai nghĩa của “lọc đơn đã thanh toán” cho hai oracle [1] và [1, 8]. Với oracle thứ hai, đọc xuyên trang cần hai SELECT trên fixture, còn helper có sẵn ở S60 cần một.
