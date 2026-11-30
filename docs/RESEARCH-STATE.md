@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.53 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.54 (draft)
 
-**Checkpoint hiện hành:** [L01-S54](checkpoints/L01-S54.md) — A3 shared constraint change, 11 test methods đạt.
+**Checkpoint hiện hành:** [L01-S55](checkpoints/L01-S55.md) — A4 diagnosis, input domain tại ranh giới SQLite.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S54](../research/l01/s54/README.md) hoàn thành khảo sát A1–A3; tiếp theo xét A4 diagnosis/unknown root cause hoặc gap material của L01, không mở rộng CRUD vô hạn. Không tự freeze/mở L02.
+- **Hành động kế tiếp:** [S55](../research/l01/s55/README.md) đã tái hiện lỗi integer binding và sửa guard, 12/12. Tổng hợp A1–A4 theo D04/H1/H3/H6/H12, phân biệt kết quả kỹ thuật với bằng chứng so sánh còn thiếu; không kéo dài sandbox hoặc tự freeze/mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S55 — A4 Problem Diagnosis
+- [S55](../research/l01/s55/README.md): white-box probe từ gap ID cực lớn S52/S53; cả ba wrapper OverflowError tại after=2**63, direct SELECT ? tái hiện cùng lỗi. Không injected bug hoặc production report.
+- Chọn contract after exact int 0..2**63-1, ValueError ngoài miền; phương án empty result cũng có thể hợp lý nếu contract khác. Sửa một guard, test mới trước patch 3 subtest errors, final 12/12 methods; 11 old tests unchanged. Actual Python/SQLite, tested blobs recorded.
+- Next tổng hợp A1–A4, phân biệt engineering results với causal/comparative evidence; không thêm module/skill/pilot mặc định. D01–D13, H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S54 — A3 Change Propagation
 - [S54](../research/l01/s54/README.md): synthetic shared limit 100→50; một guard, ba wrappers, không sửa call site. Deliberate contract change for 51–100; default 20 unchanged.

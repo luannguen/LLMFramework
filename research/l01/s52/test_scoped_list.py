@@ -87,6 +87,14 @@ class ListsTest(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         method(self.db, 'A', limit=limit)
 
+    def test_cursor_integer_boundary(self):
+        for method in (list_products, list_orders, list_paid_orders):
+            with self.subTest(method=method.__name__):
+                self.assertEqual(method(self.db, 'A', after=2**63-1), [])
+                for cursor in (2**63, 2**100):
+                    with self.assertRaises(ValueError):
+                        method(self.db, 'A', after=cursor)
+
 
 if __name__ == '__main__':
     unittest.main()
