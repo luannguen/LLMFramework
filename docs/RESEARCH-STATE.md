@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.56 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.57 (draft)
 
-**Checkpoint hiện hành:** [L01-S57](checkpoints/L01-S57.md) — ranh giới nhận thức, tri thức, bộ nhớ và công cụ.
+**Checkpoint hiện hành:** [L01-S58](checkpoints/L01-S58.md) — memory theo revision và hiệu chỉnh có chọn lọc.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.2.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S57](../research/l01/s57/README.md) làm rõ vai trò logic và memory contract tối thiểu; khảo sát nhu cầu khôi phục/hiệu chỉnh claim theo revision/support bằng Git/docs và S09/S39 hiện có. Tạm hoãn codegen S56, không tự xây memory engine hoặc mở L02.
+- **Hành động kế tiếp:** [S58](../research/l01/s58/README.md) đối chiếu source 5 revision, phân biệt historical/current support. Tiếp tục retrieval theo mục đích khi chưa biết locator, kế thừa S49; chỉ bổ sung cơ chế nếu gap material. Codegen hoãn, không tự mở L02.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S58 — Memory theo revision
+- [S58](../research/l01/s58/README.md): đọc source cùng path tại S52/S53/S54/S55/S57; limit 100→50 tại S54, cursor guard tại S55, default 20 giữ nguyên; S55/S57 blob trùng. Source observation, không runtime rerun.
+- Phân biệt historical support, current applicability, supersession và conflict; reopen limit=75 recommendation cho current, không invalidate default chỉ vì commit đổi. Conditional inference, không actual agent test.
+- Next retrieval theo mục đích khi locator chưa biết, kế thừa S49, không engine/schema/skill mới. D01–D13, H12/P0–P4 OPEN, E-B paused, L02 chưa duyệt.
 
 ## S57 — Ranh giới nhận thức và bộ nhớ
 - [S57](../research/l01/s57/README.md): câu hỏi owner về L01/L02/tools/memory; phân biệt nhận thức, nội dung tri thức, lưu/truy xuất và công cụ. Foundation §1/4 vẫn là chuẩn: readiness không phải solution selection. Không suy ra owner duyệt kiến trúc hoặc mở L02.
