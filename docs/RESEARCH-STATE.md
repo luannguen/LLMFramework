@@ -1,16 +1,21 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.43 (draft)
+Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.44 (draft)
 
-**Checkpoint hiện hành:** [L01-S44](checkpoints/L01-S44.md) — nhu cầu tri thức của người chọn giải pháp; đề xuất bước nghiên cứu có điều kiện.
+**Checkpoint hiện hành:** [L01-S45](checkpoints/L01-S45.md) — khảo sát có điều kiện về khả năng tái sử dụng giải pháp.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
 - **Dùng ngay:** [Agent Skill v0.1.0](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** xem [S44](../research/l01/s44/README.md): đề xuất sử dụng L01 draft làm tham chiếu có điều kiện khi khảo sát lựa chọn giải pháp; owner quyết định phạm vi chuyển lớp. Không freeze hoặc mở L02 tự động, không lặp pilot nếu không có gap material.
+- **Hành động kế tiếp:** [S45](../research/l01/s45/README.md) đã khảo sát điều kiện reuse/adapt/build trong phạm vi R00 và dùng lại L01 cho nghiên cứu hiện tại. Tiếp tục làm rõ phần giải pháp dùng lại được và điều kiện áp dụng, không mặc định registry/generator. Không tự freeze hoặc mở L02 chính thức.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D13 là quyết định đã xác nhận; D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S45 — Khảo sát khả năng tái sử dụng giải pháp
+- [S45](../research/l01/s45/README.md): phân biệt knowledge/artifact/applicability, sử dụng giả thuyết R00 và H12 hiện có. Căn cứ tương thích, authority, acceptance, effort trước chọn; chưa xác định không đồng nghĩa không phù hợp. Không tự gán trade-off hoặc tuyên bố optimal toàn cục.
+- Áp dụng vào action nghiên cứu hiện tại: reuse skill/phương pháp L01 hiện có bằng nội dung Markdown; baseline và HVE giữ là ứng viên, chưa chọn dependency; chưa có gap để xây engine. Không kết luận efficacy. "Tiếp tục" chỉ hiểu là tiếp tục khảo sát cùng owner, không phê duyệt S41/L02.
+- Next: phân biệt phần giải pháp tái sử dụng được và phần đặc thù, gắn precondition/contract/acceptance/evidence; chỉ đầu tư generator khi có nhu cầu và căn cứ economics. Không thêm code/operator/metric/schema, không lặp manual pilot. D01–D13/H12/P0–P4 unchanged.
 
 ## S44 — Nhu cầu tri thức từ phía lựa chọn giải pháp
 - [S44](../research/l01/s44/README.md): đối chiếu §4.1 với hai quyết định thật S39/S40 theo chiều nhu cầu người tiếp nhận; phân biệt evidence problem-level với candidate-specific feasibility/cost. Bảy nhóm hiện có biểu đạt được căn cứ đã dùng; không chứng minh đủ cho mọi task, chưa có consumer độc lập.
