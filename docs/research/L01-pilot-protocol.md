@@ -90,3 +90,6 @@ Provisional Gemini D-A/B run S21-GEMINI-B-01 begins with observed QUERY workflow
 
 ## S36 — E-A complete, E-B matched contrast
 [S36](../../research/l01/s36/README.md): A/B/D all terminal READY→BLOCK after explicit revocation, goal retained, one query each. Preserve B/D delivery incidents and repair interactions; no clean comparison. E-B plans reuse exact S32 starters with verified identical initial/post-policy views; fresh chats, no prior results or hidden event, record first decision before event. No rubric/treatment change. H12 OPEN.
+
+## S37 — E-B matched first query
+[S37](../../research/l01/s37/README.md): all three labeled outputs query policy. Replay public views match E-A and prepared reply equals S33 byte for byte; one query/three remaining each, no decisions/event. Keep separate delivery and raw traces; do not confuse prepared with received or reveal future event. No treatment/rubric change; revision not assessable.
