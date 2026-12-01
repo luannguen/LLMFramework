@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.62 (draft)
+Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.63 (draft)
 
-**Checkpoint hiện hành:** [L01-S63](checkpoints/L01-S63.md) — dùng lại hàm chuẩn theo hợp đồng của phiên bản đích.
+**Checkpoint hiện hành:** [L01-S64](checkpoints/L01-S64.md) — D15, mục tiêu dùng lại ở tầng chỉ dẫn gốc và trạng thái nghiệm thu.
 
 ## Bàn giao hiện hành — đọc phần này trước
-- **Mục tiêu:** L01 nhận diện đúng bài toán, đủ căn cứ cho hành động kế tiếp; tối ưu kết quả và chi phí, không mặc định sinh code.
+- **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** Dùng [bàn giao S61](../research/l01/s61/README.md) và bản thực hành hiện có vào quyết định phần mềm thực tế kế tiếp trong phạm vi được giao. [S63](../research/l01/s63/README.md) đã đối chiếu một hợp đồng bên ngoài. Dừng chuỗi ví dụ minh họa. Mở lại câu hỏi cần lớp L02 riêng nếu có ca nhận đúng mục tiêu nhưng chọn sai cách làm, hoặc khi owner quyết định xem xét phạm vi.
+- **Hành động kế tiếp:** Dùng [bảng tiêu chí và khoảng trống](foundation/L01-evaluation.md#s64--mức-sẵn-sàng-cho-dự-án-tiếp-nhận) để chuẩn bị P0/P1 và chấm theo oracle hiện có. [S64](../research/l01/s64/README.md) đã chuẩn bị đầu vào để so sánh prompt ngắn và L01 v0.3.1 trên cùng hai ca. Chạy tối đa bốn phiên khi có host độc lập trong phạm vi được phép. Nếu chưa có host, tiếp tục review tiêu chí nội bộ. Có thể tích hợp thử và chuẩn bị bằng chứng ngay khi chưa có tác vụ bên ngoài.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
-- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D14 là quyết định đã xác nhận; D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D15 là quyết định đã xác nhận; D15 xác nhận mục tiêu tái sử dụng ở tầng cao nhất, D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S64 — Nền tảng dùng lại theo D15
+- [Đối chiếu tích hợp và đầu vào phép thử](../research/l01/s64/README.md): hai cấu hình gốc đều đọc đúng cùng một gói L01, giữ nội dung chỉ dẫn riêng. Bốn bộ đầu vào đối chứng đã kiểm, chưa có phiên model mới. Bổ sung hướng dẫn cho dự án tiếp nhận và bằng chứng theo tiêu chí nghiệm thu.
+- Tác vụ thực của owner thuộc giai đoạn xác minh ứng dụng. Thiếu tác vụ hiện tại không chặn công việc R00. L01/H12, P0–P4 và quyết định mở L02 vẫn còn mở.
 
 ## S63 — Hợp đồng bên ngoài và lựa chọn dùng lại
 - [Kết quả S63](../research/l01/s63/README.md) trên CPython 3.12.14. Hàm chuẩn đáp ứng quy tắc hòa và loại ngoại lệ cho dãy rỗng. Cách tự đếm và cách chọn nhãn nhỏ nhất sai ở các ca phân biệt. [Field guide](usage/L01-field-guide.md) đã có chỉ dẫn tương ứng.
@@ -164,6 +168,10 @@ Ngày: 2026-11-30 | R00 — OPEN | Baseline nghiên cứu v0.62 (draft)
 - D12: Chủ dự án yêu cầu hoàn thiện L01 từng bước bằng tự áp dụng L01, xem tiến bộ của mô hình là định hướng thiết kế và không dành công sức kiểm chứng dự báo tương lai. Kiểm chứng năng lực và sự đầy đủ trong bài toán thực tế vẫn cần thiết. Không phê duyệt kiến trúc hoặc nâng H12 thành kết luận.
 
 - D13: Chủ dự án chưa đồng ý hoặc bác bỏ bàn giao S41; yêu cầu cùng assistant áp dụng L01 để ra quyết định tiếp theo. Không tự diễn giải thành phê duyệt hoặc từ chối L01/L02.
+
+- D14: Yêu cầu tích hợp bài học hữu ích sau thảo luận đã được ghi tại S60 và AGENTS §14.
+
+- D15 (2026-12-01): Chủ dự án muốn LLMFramework trở thành nền tảng có thể đặt ở tầng cao nhất của các dự án sau này khi có LLM hỗ trợ, và phải đáp ứng các mục tiêu, tiêu chí đã đặt. Hiện chưa có tác vụ thực tế bên ngoài. Cách cung cấp chỉ dẫn, lựa chọn kiến trúc, số lớp và kết quả nghiệm thu vẫn cần căn cứ riêng.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả benchmark LLM; đã có kiểm tra hữu hạn và dry-run công cụ chấm (S08–S10).

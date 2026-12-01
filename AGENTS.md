@@ -2,6 +2,7 @@
 
 1. Đọc README, phần **Bàn giao hiện hành** và các quyết định liên quan trong docs/RESEARCH-STATE.md, checkpoint hiện hành, rồi tài liệu nghiên cứu có ảnh hưởng tới hành động. Phần lịch sử là provenance, không phải lệnh đang chờ thực thi. Không đọc lại toàn bộ lịch sử nếu không cần; khi có xung đột, mở đúng nguồn chuẩn.
 2. Hiện tại R00: đặt vấn đề, thu thập bằng chứng, phản biện, sử dụng thử phương pháp L01 theo docs/usage/L01-field-guide.md, chưa xây sản phẩm. Manual pilot tạm dừng theo S38; không yêu cầu owner chạy Gemini tiếp mặc định. Không tự chọn stack, kiến trúc, roadmap thực thi hoặc biến đề xuất cũ thành yêu cầu.
+   D15: Khi chưa có đầu việc nghiệp vụ bên ngoài, dùng ngay các tiêu chí còn thiếu trong Evaluation để chọn việc nghiên cứu nội bộ. Ưu tiên phần có thể thay đổi quyết định nghiệm thu hoặc tích hợp. Phân biệt kết quả đọc được gói chỉ dẫn, hành vi quan sát của model và nghiệm thu độc lập.
 3. Phân biệt [OBS] quan sát đã có bằng chứng, [HYP] giả thuyết, [PROPOSAL] đề xuất, [DECISION] quyết định được chủ dự án xác nhận, [OPEN] chưa giải quyết, [RESULT] kết quả có thể tái lập.
 4. Mỗi giả thuyết có phạm vi, đối chứng, điều kiện sai và thước đo. Không công bố mức cải thiện chưa đo.
 5. Lưu tài liệu, thảo luận kỹ thuật, nguồn, kết quả dương/âm và code thực nghiệm (nếu được phép) vào Git; mỗi phiên cập nhật RESEARCH-STATE và nhật ký. Dùng commit có ý nghĩa, không force-push, giữ lịch sử, không tạo nhiều bản chuẩn mâu thuẫn.

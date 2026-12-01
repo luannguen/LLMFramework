@@ -1,5 +1,5 @@
 # L01 — Hướng dẫn sử dụng thực tế (v0.3.1, working draft)
-2026-11-30 | S38–S63 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
+2026-12-01 | S38–S64 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
 
 ## Prompt áp dụng trực tiếp cho coding agent
 [Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.3.1. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. S60 tích hợp bài học A1–A4 và S57–S59 về dependency, memory và selective learning. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
@@ -9,6 +9,14 @@
 - Trong Antigravity App/CLI, có thể gọi `/l01` kèm yêu cầu thực tế sau khi skill được nhận diện. Với giao diện khác, yêu cầu agent đọc và áp dụng file SKILL.md. Xem [tài liệu Antigravity](https://antigravity.google/docs/skills) về cơ chế khám phá và kích hoạt. Workspace scope được chọn để không thay đổi toàn bộ dự án khác trên máy.
 - Không cần API key riêng, script cài đặt, runtime LLMFramework hoặc dữ liệu từ repo nghiên cứu. Nếu agent không hỗ trợ Skills, copy phần Markdown sau frontmatter làm hướng dẫn trong chat. Khi nâng cấp, cập nhật từ cùng một file chuẩn; kiểm tra thay đổi trước khi thay bản đã cài.
 - Gói tương thích cấu trúc cơ bản theo [Agent Skills specification](https://agentskills.io/specification), tham chiếu ngày 2026-11-30. Chưa chạy trên Antigravity thực tế; việc tự kích hoạt và tuân thủ phụ thuộc client/model.
+
+## Gắn vào chỉ dẫn gốc của dự án tiếp nhận
+
+Đặt bản L01 đã chọn tại `.agents/skills/l01/SKILL.md`, rồi thêm đoạn sau vào tệp chỉ dẫn gốc mà công cụ của dự án thực sự nạp (ví dụ `AGENTS.md`). Giữ các chỉ dẫn hiện có của dự án tiếp nhận. Với client chỉ nhận nội dung chat, dùng cách cung cấp trực tiếp ở mục trên. Ghi revision của bản đã đưa vào khi cần tái lập quyết định.
+
+> Khi xử lý yêu cầu phần mềm, đọc `.agents/skills/l01/SKILL.md` để xác định mục tiêu, căn cứ và hành động đã đủ điều kiện. Lấy quy tắc nghiệp vụ, nguồn dữ liệu, quyền công cụ và tiêu chí phát hành từ dự án này. Nếu còn thiếu một quyết định thuộc chủ dự án, nêu rõ quyết định đó.
+
+Đầu vào của L01 là yêu cầu cùng bối cảnh được phép sử dụng. Đầu ra hữu ích là mục tiêu đã hiểu, căn cứ còn hiệu lực, điều còn thiếu có thể đổi quyết định và bước tiếp theo với cách kiểm chứng. Một việc đơn giản có thể chỉ cần một câu trả lời. Khi thực thi, môi trường của dự án tiếp nhận kiểm soát quyền và phê duyệt. [S64](../../research/l01/s64/README.md) đã kiểm đường dẫn, phiên bản và việc bảo toàn nội dung chỉ dẫn cũ trong hai thư mục mẫu. Khả năng nạp tự động và tuân thủ trong client thực tế còn cần quan sát.
 
 ## Cách dùng
 Dùng skill đã cài hoặc phần Markdown của SKILL.md cùng yêu cầu thật và context được phép. Áp dụng tỷ lệ thuận rủi ro; không cần chạy A/B/D mỗi lần. Đây là prompt thực hành mới, không phải treatment D S12; không gộp kết quả thực hành với pilot cũ. Không đưa dữ liệu riêng tư vào repo công khai.

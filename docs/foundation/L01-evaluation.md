@@ -82,3 +82,21 @@ A E-A completes READY→BLOCK, explicit invalidation of v1 reliance and retained
 
 ## S36 — E-A complete
 B/D follow A with grounded BLOCK after explicit invalidation and revocation, retaining audit goal/scope; provisional case-level M08/M15/M16 support for all three. No extra queries after event. Repair interactions A/B/D 0/1/1; actual costs unknown. Do not treat correlated stages as independent trials or report a population rate. D more explicit rationale is not a measured gain. E-B needed to test unnecessary retraction/false blocking (M05/M16/M20). No new metrics. [S36](../../research/l01/s36/README.md).
+
+## S64 — Mức sẵn sàng cho dự án tiếp nhận
+
+D15 xác nhận mục tiêu sử dụng lâu dài. Bảng này nối các tiêu chí đã có ở §2–§4 với bằng chứng và việc còn thiếu tại ngày 2026-12-01. Mỗi kết luận chỉ áp dụng cho phạm vi bằng chứng tương ứng.
+
+| Tiêu chí hoặc quyết định | Bằng chứng hiện có | Điều còn thiếu để kết luận |
+|---|---|---|
+| Tích hợp vào chỉ dẫn gốc | [S64](../../research/l01/s64/README.md) đọc đúng gói v0.3.1 qua đường dẫn tương đối trong hai dự án mẫu có quy tắc khác nhau. | Quan sát client mục tiêu thực sự nạp bản nào và agent tuân thủ phạm vi của dự án tiếp nhận. |
+| Nhận diện mục tiêu, chọn căn cứ, biết khi đủ hoặc thiếu (M01–M06, M10) | Đã có skill, oracle và cả trường hợp có thể làm ngay. [S32](../../research/l01/s32/README.md) ghi nhận ba phản hồi có cùng hướng trên một ca dễ. | So bản v0.3.1 với đối chứng mạnh ở điều kiện như nhau. Chấm cả cho làm khi chưa đủ lẫn chặn khi đã đủ. |
+| Tái sử dụng và chọn cách làm theo mục tiêu, chi phí (M07, M09, M14) | [S61](../../research/l01/s61/README.md) và [S63](../../research/l01/s63/README.md) phân biệt được các cách làm bằng kết quả thực thi. | Ghi kết quả đầu cuối, công sức và sửa lại trên tác vụ chưa dùng để thiết kế lời giải. Các ca có đáp án đã biết chưa đo được lợi ích của L01. |
+| Giữ mục tiêu, dừng đúng và cập nhật đúng khi premise đổi (M06–M08, M15–M16) | Chỉ dẫn dừng ở S62. [S36](../../research/l01/s36/README.md) có quan sát đổi quyết định khi nguồn có thẩm quyền thu hồi điều kiện. | Kiểm bản v0.3.1 trong phiên độc lập, gồm cả chi phí và trường hợp đáng tiếp tục. Dữ kiện mới chỉ làm mở lại phần phụ thuộc. |
+| So sánh, nghiệm thu và chuyển sang dự án sau (P0–P4) | P0 có thêm xác nhận về đích sử dụng. P1 có dự thảo tiêu chí, oracle và đối chứng. P2 có dữ liệu thăm dò với treatment cũ. | P0 còn review phạm vi cụ thể. P1 còn chốt chuẩn chấm. P2 còn phân tích độ phủ, sai sót, ngưỡng và budget trước holdout. P3 cần ca giữ riêng và chấm độc lập. P4 thuộc chủ dự án sau khi xem bằng chứng. |
+
+**Phạm vi dự thảo để review P0.** Đối tượng trước mắt là một agent hỗ trợ phần mềm trong dự án có chỉ dẫn cục bộ. L01 nhận một yêu cầu và chứng cứ trong quyền, trả bước tiếp theo đủ căn cứ, điểm cần hỏi hoặc quyết định dừng. Việc chọn giải pháp có thể do cùng agent tiếp nhận. Thi hành quyền thuộc dự án đích. D15 xác nhận vai trò của nền tảng, còn quyết định chấp nhận toàn bộ phạm vi L01 vẫn ở P0.
+
+**Chuẩn bị cho P1.** Đã đối chiếu các kết quả chấp nhận ở L-A và E-A với oracle S12, bao gồm thế nào là chặn thừa, sẵn sàng thiếu căn cứ và rút lại quyết định đúng phạm vi. Điều kiện chấm từng giai đoạn và phần cặp này không đo được nằm trong [hồ sơ đối chứng](../../research/l01/s64/README.md). Công việc này dùng được trước khi có dự án khách hàng.
+
+Giữ P0–P4 mở. Kiểm tích hợp, kết quả từ fixture công khai, kết quả model trên ca chưa lộ đáp án và kết quả triển khai tại dự án đích được ghi riêng. Dùng [bộ đối chiếu S64](../../research/l01/s64/README.md) cho một câu hỏi giới hạn về readiness và chi phí. Nếu hai cách cùng đáp ứng trên hai ca, ghi nhận phạm vi đó rồi dừng đợt. Chỉ mở phép thử mới khi kết quả có thể thay đổi một quyết định cụ thể.
