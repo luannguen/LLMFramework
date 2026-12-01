@@ -1,6 +1,6 @@
 # Tích hợp các ứng dụng nông nghiệp vào một app tổng
 
-Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S69 ngày 01/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
+Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S70 ngày 01/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
 
 ## Người dùng sẽ thấy gì?
 
@@ -20,6 +20,14 @@ Ví dụ, người dùng đang ở **Vườn A**, chạm **Nhật ký canh tác*
 | Trợ lý AI | Đặt một câu hỏi về vườn trong trợ lý hiện có, nếu nhóm này đã có ứng dụng phục vụ. |
 
 Các việc trong bảng là ví dụ để trao đổi. Khách chưa xác nhận ưu tiên hoặc yêu cầu triển khai cả sáu.
+
+## Nếu giai đoạn đầu chỉ cần mở các app Android
+
+**Đánh giá độ khó.** Nếu mỗi đích là một ứng dụng Android có thể mở bình thường từ biểu tượng, phần lập trình cho một màn hình mở các app tương đối đơn giản. Sáu nút có thể dùng cùng một hàm mở ứng dụng, mỗi nút cấu hình tên hiển thị, package và trang cài tương ứng. Chỉ cần link CH Play hoặc tên package của từng app để bắt đầu. Nếu hai ô thuộc cùng một app, chúng có thể cùng mở trang chính. Để vào hai màn hình khác nhau cần hai điểm vào tương ứng.
+
+**Phép thử nhỏ nhất.** Lấy link của một app. Trên điện thoại mục tiêu thử chạm nút khi đã cài, dùng nút Quay lại, rồi thử đường dẫn cài trên thiết bị hoặc hồ sơ chưa cài app đó. Trường hợp app đã cài nhưng Android không trả được đích mở, kiểm tên package, khả năng truy vấn và điểm mở trước khi báo người dùng cài lại. Với phương thức tra cứu theo package, Android cho khai báo danh sách ứng dụng đã biết qua `<queries>`. Khi một nút đạt, dùng lại cách làm và đối chiếu từng đích thực tế. [PackageManager](https://developer.android.com/reference/android/content/pm/PackageManager#getLaunchIntentForPackage(java.lang.String)) · [Khai báo gói cần truy vấn](https://developer.android.com/training/package-visibility/declaring) · [Link CH Play](https://developer.android.com/distribute/marketing-tools/linking-to-google-play).
+
+**Phạm vi có thể giới thiệu với khách.** Bản đầu gom các điểm mở vào một nơi. Người dùng tiếp tục đăng nhập và làm việc trong từng ứng dụng như hiện nay. Chỉ liên hệ đội dev của đúng app có vướng mắc nếu khách cần vào sâu một màn hình, truyền vườn đang chọn hoặc thao tác ngay trong app tổng mà giao diện được hỗ trợ chưa rõ. Khách chưa xác nhận chọn bản này, và chưa có link app thực để chạy thử.
 
 ## Bấm “Nhật ký” thì cái gì chạy trên Android?
 
@@ -64,7 +72,7 @@ flowchart TD
 
 React Native có tài liệu gắn một màn hình hoặc một luồng vào app native. Flutter có Add-to-App cho Android/iOS, kèm giới hạn trên mobile về đóng nhiều Flutter library độc lập trong một ứng dụng. Vì vậy nếu nhận được vài app Flutter, nên đánh giá khả năng gom tính năng vào một ứng dụng hoặc module Flutter tương thích trước khi ước lượng. Tài liệu đọc ngày 01/12/2026. Chưa xác định công nghệ của app khách. [React Native](https://reactnative.dev/docs/integration-with-existing-apps) · [Flutter, gồm phần Limitations](https://docs.flutter.dev/add-to-app#limitations).
 
-## Nhận bàn giao và làm bản thử
+## Nhận bàn giao và làm bản thử khi cần thao tác ngay trong app tổng
 
 1. **Lấy bằng chứng cho một app.** Nhờ khách chọn công việc ưu tiên và thiết bị sẽ dùng. Với đội dev cũ, xin quyền đọc repo riêng hoặc bản source tương ứng với bản đang chạy, tag/commit nếu có, hướng dẫn build, môi trường và tài khoản demo, tài liệu API/SDK cho đúng luồng. Nếu có nhiều repo, một danh sách ngắn tên app – nền tảng – người phụ trách đủ để sàng lọc ứng viên app chủ. Source và thông tin truy cập của khách được trao đổi qua kênh riêng.
 2. **Dựng bản gốc trước khi tách.** Nhận diện project qua tệp build, chẳng hạn Gradle/AndroidManifest, Xcode project, `pubspec.yaml` hoặc phụ thuộc `react-native` trong `package.json`. Build đúng bản, làm một thao tác mẫu và lưu kết quả đối chiếu. Lần theo luồng từ điểm mở màn hình đến nơi lấy phiên, xác định vườn và lưu dữ liệu. Ghi phụ thuộc nào có thể truyền từ app chủ, phụ thuộc nào bắt buộc còn ở app cũ. Nếu build bị kẹt vì package riêng hoặc cấu hình demo, trả đúng thiếu sót đó cho đầu mối bàn giao.
@@ -75,6 +83,6 @@ React Native có tài liệu gắn một màn hình hoặc một luồng vào ap
 
 **Trạng thái L01.** Đủ để phác thảo trải nghiệm, ứng viên app chủ, đường tích hợp và phép thử. Chưa được cung cấp repo app khách, chưa build thử hoặc chọn stack. Điểm cần khách quyết là công việc ưu tiên và thiết bị mục tiêu. Việc nhận diện framework, cấu trúc và khả năng dùng lại thuộc đội kỹ thuật.
 
-### Tin nhắn xin bàn giao
+### Tin nhắn xin bàn giao khi đã chọn tích hợp bên trong
 
 > Anh/chị cho em biết chức năng muốn dùng ngay trong app tổng trước và điện thoại sẽ dùng để chạy thử. Nhờ anh/chị kết nối em với đội dev cũ hoặc cấp quyền đọc source của app đó qua kênh riêng. Em cần bản tương ứng với app đang chạy, cách build và môi trường demo. Em sẽ kiểm phần nào giữ được nguyên và phần nào cần tách để thao tác ngay trong app tổng.
