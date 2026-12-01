@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.64 (draft)
+Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
 
-**Checkpoint hiện hành:** [L01-S65](checkpoints/L01-S65.md) — bốn phiên đối chứng đã kết thúc, chưa quan sát lợi ích tăng thêm trên hai ca.
+**Checkpoint hiện hành:** [L01-S66](checkpoints/L01-S66.md) — đã quan sát một phiên Codex Work Mode đọc từ chỉ dẫn gốc đến đúng tệp L01 v0.3.1.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S65](../research/l01/s65/README.md) đã hoàn thành đợt S64. Theo D15, ưu tiên xác minh trên một client tiếp nhận xem phiên mới có thực sự nạp đúng chỉ dẫn L01 qua tệp gốc hay không. Chỉ đánh dấu đạt tiêu chí đó nếu có bằng chứng từ client. Giữ riêng phần đánh giá chất lượng quyết định trên tác vụ mới và nghiệm thu P0–P4.
+- **Hành động kế tiếp:** [S66](../research/l01/s66/README.md) đã trả lời câu hỏi tích hợp trong một phiên Work Mode. Dừng nhánh nạp chỉ dẫn tại đây. Tiếp theo, đối chiếu chuẩn chấm P1 hiện có cho hai lỗi dẫn đến hành động sai (tuyên bố đủ căn cứ quá sớm và chặn thừa khi căn cứ vẫn hợp lệ). Ghi đúng phần có thể chấm từ nguồn độc lập và phần cần quyết định của owner trước holdout.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D15 là quyết định đã xác nhận; D15 xác nhận mục tiêu tái sử dụng ở tầng cao nhất, D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S66 — Client đọc chỉ dẫn từ gốc dự án
+- [Dấu đọc, phiên bản và câu trả lời](../research/l01/s66/README.md). Trong một phiên mới, agent mở `AGENTS.md` rồi đọc bản L01 v0.3.1 đã đối chiếu Git blob. Agent đưa ra hai nhãn theo đúng quy ước màn hình và giữ yêu cầu chỉ tư vấn.
+- Mã riêng của fixture chưa được nhận ra trước khi tra cứu. Chưa xác nhận nạp ngầm lúc khởi động hoặc kết quả trên Antigravity. Codex CLI tại môi trường thử dừng trước khi khởi tạo phiên do sandbox. H12/P0–P4 mở.
 
 ## S65 — Kết quả thử L01 so với prompt ngắn
 - [Bản ghi bốn phiên và chấm che nhãn](../research/l01/s65/README.md). B và D đều READY ngay ở L-A và QUERY policy → READY → BLOCK ở E-A. D dài hơn 2.852 ký tự ở gói đầu vào mỗi ca, chưa có số token/latency/chi phí thực đo.

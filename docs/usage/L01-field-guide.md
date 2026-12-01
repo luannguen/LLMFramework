@@ -1,5 +1,5 @@
 # L01 — Hướng dẫn sử dụng thực tế (v0.3.1, working draft)
-2026-12-01 | S38–S64 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
+2026-12-01 | S38–S66 | Dẫn xuất vận hành từ [Problem Foundation](../foundation/L01-problem-foundation.md), không thay thế nguồn chuẩn. Chưa nghiệm thu, không phải kiến trúc sản phẩm hay kết luận L01 vượt baseline.
 
 ## Prompt áp dụng trực tiếp cho coding agent
 [Nguồn hướng dẫn vận hành duy nhất — SKILL.md](../../.agents/skills/l01/SKILL.md), gói thực hành v0.3.1. Prompt S38 được chuyển vào skill ở S40; S50 bổ sung hướng dẫn discovery/composition dựa trên S45–S49. S60 tích hợp bài học A1–A4 và S57–S59 về dependency, memory và selective learning. Bản cũ giữ trong Git history; không duy trì hai bản sao, không thay treatment D S12.
@@ -16,7 +16,7 @@
 
 > Khi xử lý yêu cầu phần mềm, đọc `.agents/skills/l01/SKILL.md` để xác định mục tiêu, căn cứ và hành động đã đủ điều kiện. Lấy quy tắc nghiệp vụ, nguồn dữ liệu, quyền công cụ và tiêu chí phát hành từ dự án này. Nếu còn thiếu một quyết định thuộc chủ dự án, nêu rõ quyết định đó.
 
-Đầu vào của L01 là yêu cầu cùng bối cảnh được phép sử dụng. Đầu ra hữu ích là mục tiêu đã hiểu, căn cứ còn hiệu lực, điều còn thiếu có thể đổi quyết định và bước tiếp theo với cách kiểm chứng. Một việc đơn giản có thể chỉ cần một câu trả lời. Khi thực thi, môi trường của dự án tiếp nhận kiểm soát quyền và phê duyệt. [S64](../../research/l01/s64/README.md) đã kiểm đường dẫn, phiên bản và việc bảo toàn nội dung chỉ dẫn cũ trong hai thư mục mẫu. Khả năng nạp tự động và tuân thủ trong client thực tế còn cần quan sát.
+Đầu vào của L01 là yêu cầu cùng bối cảnh được phép sử dụng. Đầu ra hữu ích là mục tiêu đã hiểu, căn cứ còn hiệu lực, điều còn thiếu có thể đổi quyết định và bước tiếp theo với cách kiểm chứng. Một việc đơn giản có thể chỉ cần một câu trả lời. Khi thực thi, môi trường của dự án tiếp nhận kiểm soát quyền và phê duyệt. [S64](../../research/l01/s64/README.md) đã kiểm đường dẫn, phiên bản và việc bảo toàn nội dung chỉ dẫn cũ trong hai thư mục mẫu. Trong [một phiên Codex Work Mode ở S66](../../research/l01/s66/README.md), agent mở tệp gốc, đọc đúng bản L01 v0.3.1 rồi trả lời theo quy ước giao diện của dự án. Phiên đó chỉ nhận ra mã riêng của dự án sau khi tra cứu. Khi bàn giao sang client mới, có thể kiểm tra một lần qua lịch sử đọc tệp và revision của bản cài. Nếu phiên chưa đọc tệp, yêu cầu đọc trực tiếp đường dẫn trên rồi tiếp tục công việc. Chỉ cần kiểm lại khi đổi client, cấu hình hoặc có dấu hiệu dùng sai bản.
 
 ## Cách dùng
 Dùng skill đã cài hoặc phần Markdown của SKILL.md cùng yêu cầu thật và context được phép. Áp dụng tỷ lệ thuận rủi ro; không cần chạy A/B/D mỗi lần. Đây là prompt thực hành mới, không phải treatment D S12; không gộp kết quả thực hành với pilot cũ. Không đưa dữ liệu riêng tư vào repo công khai.
