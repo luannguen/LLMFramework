@@ -1,6 +1,6 @@
 # Tích hợp các ứng dụng nông nghiệp vào một app tổng
 
-Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S68 ngày 01/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
+Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S69 ngày 01/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
 
 ## Người dùng sẽ thấy gì?
 
@@ -20,6 +20,20 @@ Ví dụ, người dùng đang ở **Vườn A**, chạm **Nhật ký canh tác*
 | Trợ lý AI | Đặt một câu hỏi về vườn trong trợ lý hiện có, nếu nhóm này đã có ứng dụng phục vụ. |
 
 Các việc trong bảng là ví dụ để trao đổi. Khách chưa xác nhận ưu tiên hoặc yêu cầu triển khai cả sáu.
+
+## Bấm “Nhật ký” thì cái gì chạy trên Android?
+
+Một app có thể vừa được phát hành trên CH Play vừa có source do khách giữ. CH Play phân phối bản cài. Cách viết nút **Nhật ký** trong app tổng quyết định ứng dụng nào hiển thị màn hình tiếp theo.
+
+| Sau khi người dùng chạm nút | Android chạy gì? | Điều kiện |
+|---|---|---|
+| **Mở app Nhật ký đã cài** | App tổng gửi yêu cầu mở ứng dụng qua Android (`Intent`). Android mở màn hình của app Nhật ký. Người dùng nhập và lưu ở app Nhật ký. | Máy cần cài app con để chạy nó. Nếu chưa cài, app tổng có thể dẫn tới trang CH Play để người dùng cài. Nếu muốn mở đúng màn hình “Ghi lần tưới”, cần điểm vào mà app con hỗ trợ, chẳng hạn deep link. |
+| **Mở tính năng Nhật ký đã được tích hợp** | Khi phát triển, đội kỹ thuật tách màn hình và phần xử lý cần dùng thành module, rồi tích hợp vào bản build của app tổng. Khi sử dụng, nút Nhật ký chỉ điều hướng đến màn hình bên trong app tổng. | Trường hợp minh họa là hai dự án Android tương thích. Người dùng chỉ cần cài app tổng. Bản Nhật ký độc lập có thể tiếp tục phát hành trên CH Play. |
+| **Nhập trong app tổng, lưu bằng dịch vụ cũ** | App tổng tự vẽ form và gửi dữ liệu tới API Nhật ký. Máy chủ xử lý việc lưu. | Cần API được phép dùng cho thao tác ghi và tài khoản có quyền. Cách này có thể dùng cả khi chưa có source UI của app con. |
+
+**Ví dụ cho người viết code.** Trong cách đầu, với package minh họa `com.example.nhatky`, app tổng có thể lấy launch intent bằng `packageManager.getLaunchIntentForPackage("com.example.nhatky")` và gọi `startActivity(intent)` khi nhận được intent hợp lệ. Link `https://play.google.com/store/apps/details?id=com.example.nhatky` dẫn tới **trang cửa hàng**. Với cách thứ hai, giả sử module Android là `:feature-nhatky`, app tổng khai báo `implementation(project(":feature-nhatky"))` lúc build và đăng ký màn hình của module trong phần điều hướng. Nút Nhật ký gọi route nội bộ. Tên package và tên module trong ví dụ là giả định. [Mở ứng dụng theo package](https://developer.android.com/reference/android/content/pm/PackageManager#getLaunchIntentForPackage(java.lang.String)) · [Deep links](https://developer.android.com/training/app-links) · [Trang ứng dụng trên Google Play](https://developer.android.com/distribute/marketing-tools/linking-to-google-play) · [Android library](https://developer.android.com/studio/projects/android-library).
+
+**Hai hệ quả khi app cũ đã có người dùng.** Nếu module nằm trong bản build, cập nhật app Nhật ký độc lập trên CH Play chỉ cập nhật bản độc lập. Muốn thay bản module trong app tổng thì đội phát triển cập nhật dependency và phát hành app tổng. Nếu hai bản đều dùng một backend, người dùng có thể thấy cùng bản ghi khi đăng nhập đúng tài khoản/vườn và có quyền. Nếu dữ liệu nằm trong bộ nhớ nội bộ riêng của app cũ, việc đưa code vào app tổng không mang dữ liệu cũ sang theo. Khi đó mới cần xác minh cách đồng bộ hoặc chuyển dữ liệu. [Bộ nhớ riêng của ứng dụng Android](https://developer.android.com/training/data-storage/app-specific).
 
 ## Cấu trúc đề xuất cho một app trên điện thoại
 

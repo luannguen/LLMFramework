@@ -2,7 +2,7 @@
 
 Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
 
-**Checkpoint trên nhánh ca khách hàng:** [L01-S68](checkpoints/L01-S68.md) — khảo sát cách thao tác trực tiếp trong app tổng với source do đội khác phát triển. Nhánh tách từ [L01-S66](checkpoints/L01-S66.md), baseline phương pháp v0.65.
+**Checkpoint trên nhánh ca khách hàng:** [L01-S69](checkpoints/L01-S69.md) — làm rõ cơ chế mở một app Android đã cài, dùng module từ source và gọi dịch vụ. Nhánh tách từ [L01-S66](checkpoints/L01-S66.md), baseline phương pháp v0.65.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
