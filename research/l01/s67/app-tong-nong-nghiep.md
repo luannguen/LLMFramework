@@ -1,16 +1,14 @@
-# App tổng cho các ứng dụng nông nghiệp
+# Tích hợp các ứng dụng nông nghiệp vào một app tổng
 
-Phân tích yêu cầu bằng [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · 01/12/2026 · nhánh khảo sát khách hàng
+Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S68 ngày 01/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
 
-## Bài toán của khách
+## Người dùng sẽ thấy gì?
 
-Theo người phụ trách trao đổi, khách đã có các app con và muốn người dùng mở được chúng từ một app tổng. Khách mong có thể thực hiện công việc ngay trong app tổng nếu khả thi. Ảnh cho thấy sáu nhóm nghiệp vụ. Chưa xác minh số app, mức hoàn thiện của từng nhóm, nền tảng chạy, quyền sử dụng mã nguồn hoặc giao diện tích hợp. Một app có thể phục vụ nhiều ô.
+Theo người phụ trách trao đổi, khách đang giữ mã nguồn ứng dụng do đội khác phát triển. Khách muốn mở được các app con và mong có thể làm việc ngay trong app tổng. Anh Luân muốn khảo sát sâu phương án thứ hai. Đây là hướng ưu tiên để thiết kế bản thử. Mức bắt buộc cho từng chức năng vẫn cần khách xác nhận.
 
-Cách hiểu làm việc là người vận hành có một nơi để **chọn đúng công việc và đi tới kết quả**, đồng thời tận dụng sản phẩm đã có. “Bật app con” tạm hiểu là mở ứng dụng. Việc quản trị viên bật/tắt dịch vụ cho từng khách hàng, đăng nhập một lần hay gom dữ liệu nhiều vườn chỉ đưa vào phạm vi nếu khách xác nhận nhu cầu tương ứng.
+Ví dụ, người dùng đang ở **Vườn A**, chạm **Nhật ký canh tác**, xem lịch sử, nhập một lần tưới, nhấn **Lưu** rồi quay về trang chính của Vườn A. Suốt công việc chỉ mở một ứng dụng. Khi đối chiếu ở hệ thống nhật ký cũ, người có quyền thấy đúng bản ghi vừa tạo. Nếu hiện tại nhật ký chỉ lưu trên điện thoại, việc người dùng app cũ và app tổng cùng thấy dữ liệu là một bài toán đồng bộ hoặc chuyển dữ liệu riêng. Phải biết nguồn dữ liệu thực trước khi hứa kết quả này.
 
-## App tổng trông như thế nào?
-
-Đề xuất ban đầu là một màn hình chính mang sáu mục trong ảnh. Hành vi khi chạm từng mục phụ thuộc vào việc khách muốn hoàn tất. Ví dụ, **Nhật ký canh tác → Mở nhật ký** có thể đưa người dùng sang app đang dùng. Nếu nhập nhật ký ngay tại chỗ mới đáp ứng nhu cầu, cũng tại mục đó app tổng có thể cung cấp **Ghi công việc**. Người dùng nhập một lần và xem được bản ghi trong app hiện tại. Đây là hai kết quả bàn giao và có thể có hai mức công sức khác nhau.
+Ảnh cung cấp sáu nhóm nghiệp vụ. Số app thực tế, nền tảng, phiên bản source khớp bản chạy, phạm vi bàn giao, nguồn dữ liệu và khả năng tái sử dụng chưa được kiểm.
 
 | Ô trong ảnh | Ví dụ một việc để khách đánh dấu ưu tiên |
 |---|---|
@@ -23,29 +21,46 @@ Cách hiểu làm việc là người vận hành có một nơi để **chọn 
 
 Các việc trong bảng là ví dụ để trao đổi. Khách chưa xác nhận ưu tiên hoặc yêu cầu triển khai cả sáu.
 
-## Những cách dùng lại đáng xét cho từng app
+## Cấu trúc đề xuất cho một app trên điện thoại
 
-| Kết quả khách chọn | Kiểm tra đầu tiên | Phương án có căn cứ khi kiểm tra đạt |
+**App chủ** giữ trang chính, điều hướng vào/ra từng mục và vườn đang chọn nếu sản phẩm có nhiều vườn. Có hai ứng viên làm app chủ. Nếu một app hiện có đã chạy trên thiết bị mục tiêu, có luồng đăng nhập và quản lý vườn phù hợp, thử thêm trang chính vào app đó trước. Nếu app này gắn quá chặt với một nghiệp vụ hoặc thiếu nền tảng khách cần, thử một app chủ mỏng mới. Chọn dựa trên bản build và phụ thuộc quan sát được.
+
+**Tính năng con** cung cấp một điểm mở, chẳng hạn “mở nhật ký cho vườn đang chọn”. Nó có thể tái sử dụng nhiều màn hình, kiểm tra dữ liệu và cách lưu hiện có. App chủ cần biết cách vào, quay lại và nhận kết quả. Ví dụ khi lưu thành công, tính năng trả mã bản ghi để app chủ biết cần làm mới mục nào. Dịch vụ nhật ký vẫn quyết định tài khoản nào được ghi ở vườn đó. Nếu hai hệ thống định danh vườn hoặc người dùng theo cách khác nhau, xác minh phép ánh xạ và cơ chế cấp phiên được hỗ trợ. Việc đăng nhập một lần cho tất cả là một quyết định riêng.
+
+Sơ đồ minh họa **trường hợp** có thể tách phần Nhật ký thành module và dịch vụ cũ là nguồn dữ liệu. App cũ có thể tiếp tục dùng cùng module nếu khách cần vận hành cả hai. Với module đóng gói trong bản cài, lên kế hoạch phát hành lại app chủ khi nâng phiên bản module.
+
+```mermaid
+flowchart TD
+  Host["App tổng"] --> Diary["Module Nhật ký"]
+  Legacy["App Nhật ký cũ"] --> Diary
+  Host --> Camera["Mục Camera"]
+  Diary --> Service["Dịch vụ Nhật ký hiện có"]
+```
+
+## Chọn cách tích hợp theo thứ thực sự có trong source
+
+| Khi kiểm source thấy gì | Cách nên thử | Điều có thể đổi quyết định |
 |---|---|---|
-| Chuyển sang app con | Thiết bị thực tế, cách mở app hiện nay, đích là trang chủ hay một màn hình cụ thể. Nếu đã có cổng hoặc menu chung, xem có thể thêm mục vào đó. | Dùng URL hoặc cách mở app chính thức trên nền tảng đó. Nếu app đã hỗ trợ liên kết vào đúng màn hình, tận dụng liên kết đó. Nếu chỉ mở được trang chủ, xác nhận khách có chấp nhận. |
-| Giữ giao diện con trong app tổng | Nhà cung cấp có trang web cho phép nhúng hoặc component/SDK có giao diện phù hợp? Phiên đăng nhập, nút quay lại và quyền người dùng có hoạt động trong cách hiển thị đó? | Dùng lại màn hình được hỗ trợ. Thử đúng tác vụ trên thiết bị khách dùng. Với web nhúng vào trang web, kiểm chính sách cho phép trang cha của dịch vụ. |
-| Làm một việc cụ thể ngay trong giao diện chung | App có API/SDK chính thức cho đúng thao tác? Ai cấp quyền? Bản ghi thuộc người/vườn nào? Nguồn nào xác nhận kết quả? | Xây màn hình nhỏ cho đúng tác vụ và dùng dịch vụ hiện có. Nếu chỉ có bản cài và chưa biết điểm tích hợp, ghi phần thiếu và làm việc với bên duy trì trước khi ước lượng. Nếu được phép sửa nguồn, cân nhắc bổ sung đúng điểm mở/giao diện còn thiếu. |
+| Các app có runtime tương thích và tính năng có thể mở riêng | Tách màn hình, nghiệp vụ và phần truy cập dữ liệu của một luồng thành module dùng lại. Cho app cũ và app chủ cùng gọi một điểm mở. | Màn hình có tự khởi động cả app, thay phiên đăng nhập, phụ thuộc dữ liệu toàn cục hay SDK buộc dùng mã định danh app cũ không? |
+| App con khác công nghệ nhưng framework hoặc nhà cung cấp có cách gắn màn hình vào app chủ | Thử một màn hình sống trong app chủ, kiểm vòng đời, quay lại, quyền thiết bị và khả năng chạy trên từng nền tảng yêu cầu. Với màn hình web đã có, chỉ xét cách hiển thị web nếu tương tác và đăng nhập thực sự hoạt động trên thiết bị đích. | Có giữ được tính năng chính khi đóng/mở lại, chuyển nền hay mất kết nối? Nếu camera/IoT phụ thuộc SDK, kiểm phiên bản và điều kiện dùng SDK trong app chủ. |
+| UI cũ phụ thuộc sâu vào app, nhưng có API hoặc SDK nghiệp vụ dùng được | Viết lại đúng màn hình cần dùng chung, giữ dịch vụ và dữ liệu gốc. Ví dụ form ghi công việc của app tổng gọi cùng nghiệp vụ lưu nhật ký. | API có cho phép đúng thao tác và trả lỗi, danh tính, phạm vi vườn phù hợp? Có SDK cho cả hai hệ điều hành được yêu cầu không? |
+| Mã nguồn thiếu backend, phụ thuộc riêng hoặc khóa chức năng theo app ID mà khách chưa được bàn giao | Khoanh đúng thành phần thiếu, người duy trì và phần ảnh hưởng. Các mục độc lập vẫn đánh giá được. | Nếu không thể tích hợp nội bộ cho mục này, mở app riêng là phương án dự phòng cần khách chấp nhận. |
 
-Android App Links và iOS Universal Links là hai cơ chế mở nội dung được app đích hỗ trợ. Với trang web nhúng trong một trang web khác, dịch vụ có thể giới hạn trang cha qua CSP `frame-ancestors`. Đây là tài liệu nền tảng để xét phương án, chưa xác minh app nào của khách dùng các cơ chế đó. Truy cập 01/12/2026. [Android Developers](https://developer.android.com/training/app-links) · [Apple Developer](https://developer.apple.com/documentation/xcode/allowing-apps-and-websites-to-link-to-your-content) · [MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors).
+**Căn cứ nền tảng.** Android cho phép rút code, giao diện và tài nguyên dùng chung thành Android library. Apple hỗ trợ đóng gói code và tài nguyên dùng lại bằng Swift Package. Đây là hai đường triển khai theo hệ điều hành. Source chỉ có Android vẫn cần đánh giá riêng phần dành cho iOS nếu iOS thuộc phạm vi. [Android Developers](https://developer.android.com/studio/projects/android-library) · [Apple Developer](https://developer.apple.com/documentation/xcode/creating-a-standalone-swift-package-with-xcode).
 
-## Bắt đầu từ một luồng và biết lúc nào dừng
+React Native có tài liệu gắn một màn hình hoặc một luồng vào app native. Flutter có Add-to-App cho Android/iOS, kèm giới hạn trên mobile về đóng nhiều Flutter library độc lập trong một ứng dụng. Vì vậy nếu nhận được vài app Flutter, nên đánh giá khả năng gom tính năng vào một ứng dụng hoặc module Flutter tương thích trước khi ước lượng. Tài liệu đọc ngày 01/12/2026. Chưa xác định công nghệ của app khách. [React Native](https://reactnative.dev/docs/integration-with-existing-apps) · [Flutter, gồm phần Limitations](https://docs.flutter.dev/add-to-app#limitations).
 
-1. **Với khách.** Nhờ người trực tiếp sử dụng thao tác một việc thường làm trên thiết bị họ dùng. Ghi điểm bắt đầu, kết quả họ nhìn để biết đã xong và việc chuyển ứng dụng có chấp nhận được không. Có thể gửi đoạn tin nhắn ở dưới.
-2. **Với người giữ app.** Chỉ với app ưu tiên, lấy tên, nền tảng và phiên bản hoặc link đang dùng, rồi xin đầu mối kỹ thuật và tài liệu cần cho luồng khách vừa chọn. Nếu chỉ cần mở app thì kiểm đường mở trước. Nếu phải đọc/ghi trong app tổng thì mới kiểm giao diện nhúng hay API, cách xác định người/vườn và tài khoản demo có quyền tương ứng. Không cần mã nguồn của cả bộ để bắt đầu cuộc khảo sát.
-3. **Đối chiếu kết quả trên một app.** Gợi ý chọn Nhật ký canh tác nếu khách chưa có ưu tiên. Việc đối chiếu một bản ghi trong app hiện tại có kết quả rõ và có thể thử bằng dữ liệu mẫu. Nếu công việc quan trọng nhất là điều khiển IoT, khảo sát đúng công việc đó. Với phép thử lệnh thiết bị, dùng môi trường mô phỏng hoặc thiết bị thử đã được giao quyền, phân biệt xác nhận nhận lệnh với trạng thái thiết bị thực hiện.
+## Nhận bàn giao và làm bản thử
 
-| Phạm vi khách chọn | Cách khách có thể nghiệm thu bản thử |
-|---|---|
-| Mở app con | Từ trang chính chạm Nhật ký, vào đúng app hoặc màn hình đã thống nhất trên thiết bị mục tiêu, quay lại được app tổng. Với app chưa cài hoặc không mở được, hiển thị cách xử lý đã thống nhất. |
-| Ghi ngay bên trong | Từ app tổng, dùng tài khoản thử được phép ghi một công việc cho khu A. Không chuyển app trong lúc nhập. Sau thao tác, mở app con kiểm đúng một bản ghi, đúng khu A và nội dung. Với tài khoản chỉ xem, thao tác ghi phải bị từ chối ở dịch vụ và không thêm bản ghi. |
+1. **Lấy bằng chứng cho một app.** Nhờ khách chọn công việc ưu tiên và thiết bị sẽ dùng. Với đội dev cũ, xin quyền đọc repo riêng hoặc bản source tương ứng với bản đang chạy, tag/commit nếu có, hướng dẫn build, môi trường và tài khoản demo, tài liệu API/SDK cho đúng luồng. Nếu có nhiều repo, một danh sách ngắn tên app – nền tảng – người phụ trách đủ để sàng lọc ứng viên app chủ. Source và thông tin truy cập của khách được trao đổi qua kênh riêng.
+2. **Dựng bản gốc trước khi tách.** Nhận diện project qua tệp build, chẳng hạn Gradle/AndroidManifest, Xcode project, `pubspec.yaml` hoặc phụ thuộc `react-native` trong `package.json`. Build đúng bản, làm một thao tác mẫu và lưu kết quả đối chiếu. Lần theo luồng từ điểm mở màn hình đến nơi lấy phiên, xác định vườn và lưu dữ liệu. Ghi phụ thuộc nào có thể truyền từ app chủ, phụ thuộc nào bắt buộc còn ở app cũ. Nếu build bị kẹt vì package riêng hoặc cấu hình demo, trả đúng thiếu sót đó cho đầu mối bàn giao.
+3. **Thử một luồng chạy bên trong.** Với Nhật ký, app chủ mở đúng vườn A, thêm một lần tưới và quay lại đúng chỗ. Trên thiết bị thử chỉ cài app tổng để phân biệt tích hợp nội bộ với chuyển sang app con. Với hệ thống dùng chung backend, đối chiếu đúng một bản ghi ở vườn A bằng giao diện gốc trên thiết bị khác. Tài khoản chỉ xem không ghi được, và khi máy chủ từ chối hoặc chưa xác nhận, UI thể hiện đúng trạng thái. Nếu ứng dụng gốc hỗ trợ ghi ngoại tuyến, so cả trạng thái chờ đồng bộ với bản gốc. Đây là tiêu chí đề xuất, chưa có kết quả chạy.
+4. **Chọn ca đại diện cho rủi ro làm thay đổi kiến trúc.** Nếu khách coi camera/IoT là điều kiện mua hoặc ứng viên app chủ phụ thuộc SDK thiết bị, ưu tiên kiểm SDK đó ngay. Một phép thử đọc trạng thái hoặc xem camera trên thiết bị demo có thể phân biệt SDK chạy được dưới app ID mới hay còn cần nhà cung cấp cấp quyền. Nếu khách yêu cầu xác nhận điều khiển, phép thử tiếp theo mới cần thiết bị thử được giao quyền và trạng thái thiết bị để đối chiếu.
 
-**Quyết định L01.** Đủ căn cứ để cùng khách xem một luồng, hỏi đầu mối và thiết kế phép thử tương ứng. Chưa đủ căn cứ để chọn stack, báo giá cố định cho tích hợp cả sáu nhóm hoặc cam kết thao tác mọi app bên trong. Nếu khách chấp nhận chuyển app và phép thử mở đạt, dừng khảo sát nhúng/API cho app đó. Nếu bắt buộc ở lại, chỉ khảo sát đến khi chứng minh được luồng cụ thể hoặc chỉ ra chính xác năng lực và bên cần bổ sung. Ca này chưa có bản chạy, dữ liệu thử hay xác nhận nghiệm thu của khách.
+**Điểm dừng.** Với một nền tảng và một luồng, kết quả bàn giao là bản thử chạy trong app tổng hoặc một trở ngại tái lập được, kèm ranh giới code dùng lại, phần phải tách/viết và phụ thuộc bên thứ ba. Nếu bản thử đạt thì đủ để ước lượng luồng đó. Chỉ kiểm thêm module khác khi nó có phụ thuộc có thể đổi lựa chọn app chủ hay phạm vi cam kết.
 
-## Tin nhắn anh có thể gửi khách
+**Trạng thái L01.** Đủ để phác thảo trải nghiệm, ứng viên app chủ, đường tích hợp và phép thử. Chưa được cung cấp repo app khách, chưa build thử hoặc chọn stack. Điểm cần khách quyết là công việc ưu tiên và thiết bị mục tiêu. Việc nhận diện framework, cấu trúc và khả năng dùng lại thuộc đội kỹ thuật.
 
-> Anh/chị cho em xem trên điện thoại hoặc máy tính đang dùng một việc mình làm thường xuyên nhất nhé. Khi bấm từ app tổng, mình chấp nhận chuyển sang app hiện tại để làm tiếp, hay việc nào bắt buộc phải làm xong ngay trong app tổng? Với app đó, anh/chị cho em xin tên hoặc link bản đang dùng và đầu mối phụ trách. Bên em sẽ dựa vào đúng luồng này để xác định phần nào dùng lại được và phần nào cần làm thêm.
+### Tin nhắn xin bàn giao
+
+> Anh/chị cho em biết chức năng muốn dùng ngay trong app tổng trước và điện thoại sẽ dùng để chạy thử. Nhờ anh/chị kết nối em với đội dev cũ hoặc cấp quyền đọc source của app đó qua kênh riêng. Em cần bản tương ứng với app đang chạy, cách build và môi trường demo. Em sẽ kiểm phần nào giữ được nguyên và phần nào cần tách để thao tác ngay trong app tổng.

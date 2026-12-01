@@ -2,12 +2,12 @@
 
 Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
 
-**Checkpoint trên nhánh ca khách hàng:** [L01-S67](checkpoints/L01-S67.md) — áp dụng L01 cho yêu cầu app tổng. Nhánh tách từ [L01-S66](checkpoints/L01-S66.md), baseline phương pháp v0.65.
+**Checkpoint trên nhánh ca khách hàng:** [L01-S68](checkpoints/L01-S68.md) — khảo sát cách thao tác trực tiếp trong app tổng với source do đội khác phát triển. Nhánh tách từ [L01-S66](checkpoints/L01-S66.md), baseline phương pháp v0.65.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp trên nhánh này:** [Đối chiếu một app và một việc người dùng làm](../research/l01/s67/app-tong-nong-nghiep.md). Chọn tiêu chí mở app hoặc hoàn tất tác vụ bên trong với khách, rồi kiểm đúng điểm tích hợp của bản đích.
+- **Hành động kế tiếp trên nhánh này:** [Đánh giá một luồng từ mã nguồn](../research/l01/s67/app-tong-nong-nghiep.md). Thu phiên bản app tương ứng với source, nền tảng đích và môi trường demo. Ưu tiên kiểm khả năng dùng một app hiện có làm app chủ, truy vết luồng và xác định ranh giới tích hợp. Chưa có mã nguồn của khách trong repo nghiên cứu.
 - **Hướng nghiên cứu tại điểm tách nhánh:** [S66](../research/l01/s66/README.md) đã trả lời câu hỏi tích hợp trong một phiên Work Mode. Dừng nhánh nạp chỉ dẫn tại đây. Tiếp theo, đối chiếu chuẩn chấm P1 hiện có cho hai lỗi dẫn đến hành động sai (tuyên bố đủ căn cứ quá sớm và chặn thừa khi căn cứ vẫn hợp lệ). Ghi đúng phần có thể chấm từ nguồn độc lập và phần cần quyết định của owner trước holdout.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
