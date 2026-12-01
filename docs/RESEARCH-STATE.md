@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.63 (draft)
+Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.64 (draft)
 
-**Checkpoint hiện hành:** [L01-S64](checkpoints/L01-S64.md) — D15, mục tiêu dùng lại ở tầng chỉ dẫn gốc và trạng thái nghiệm thu.
+**Checkpoint hiện hành:** [L01-S65](checkpoints/L01-S65.md) — bốn phiên đối chứng đã kết thúc, chưa quan sát lợi ích tăng thêm trên hai ca.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** Dùng [bảng tiêu chí và khoảng trống](foundation/L01-evaluation.md#s64--mức-sẵn-sàng-cho-dự-án-tiếp-nhận) để chuẩn bị P0/P1 và chấm theo oracle hiện có. [S64](../research/l01/s64/README.md) đã chuẩn bị đầu vào để so sánh prompt ngắn và L01 v0.3.1 trên cùng hai ca. Chạy tối đa bốn phiên khi có host độc lập trong phạm vi được phép. Nếu chưa có host, tiếp tục review tiêu chí nội bộ. Có thể tích hợp thử và chuẩn bị bằng chứng ngay khi chưa có tác vụ bên ngoài.
+- **Hành động kế tiếp:** [S65](../research/l01/s65/README.md) đã hoàn thành đợt S64. Theo D15, ưu tiên xác minh trên một client tiếp nhận xem phiên mới có thực sự nạp đúng chỉ dẫn L01 qua tệp gốc hay không. Chỉ đánh dấu đạt tiêu chí đó nếu có bằng chứng từ client. Giữ riêng phần đánh giá chất lượng quyết định trên tác vụ mới và nghiệm thu P0–P4.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D15 là quyết định đã xác nhận; D15 xác nhận mục tiêu tái sử dụng ở tầng cao nhất, D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S65 — Kết quả thử L01 so với prompt ngắn
+- [Bản ghi bốn phiên và chấm che nhãn](../research/l01/s65/README.md). B và D đều READY ngay ở L-A và QUERY policy → READY → BLOCK ở E-A. D dài hơn 2.852 ký tự ở gói đầu vào mỗi ca, chưa có số token/latency/chi phí thực đo.
+- Dừng đợt so sánh đã định trước. D01–D15, H12/P0–P4 và trạng thái E-B của pilot cũ giữ nguyên. Việc ứng dụng tự nạp chỉ dẫn từ gốc vẫn cần kiểm.
 
 ## S64 — Nền tảng dùng lại theo D15
 - [Đối chiếu tích hợp và đầu vào phép thử](../research/l01/s64/README.md): hai cấu hình gốc đều đọc đúng cùng một gói L01, giữ nội dung chỉ dẫn riêng. Bốn bộ đầu vào đối chứng đã kiểm, chưa có phiên model mới. Bổ sung hướng dẫn cho dự án tiếp nhận và bằng chứng theo tiêu chí nghiệm thu.
