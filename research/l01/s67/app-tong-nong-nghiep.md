@@ -1,6 +1,6 @@
 # Tích hợp các ứng dụng nông nghiệp vào một app tổng
 
-Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S70 ngày 01/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
+Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S71 ngày 02/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
 
 ## Người dùng sẽ thấy gì?
 
@@ -20,6 +20,12 @@ Ví dụ, người dùng đang ở **Vườn A**, chạm **Nhật ký canh tác*
 | Trợ lý AI | Đặt một câu hỏi về vườn trong trợ lý hiện có, nếu nhóm này đã có ứng dụng phục vụ. |
 
 Các việc trong bảng là ví dụ để trao đổi. Khách chưa xác nhận ưu tiên hoặc yêu cầu triển khai cả sáu.
+
+## Phạm vi dùng để báo giá
+
+Bản chào cho khách dùng Android làm nền tảng đích. Với phương án mở app, đơn vị bàn giao là một màn hình tối đa sáu điểm mở, bản cài và kết quả kiểm tra từng đích. Với phương án thao tác bên trong, đơn vị bàn giao là một công việc xác định từ đầu vào đến kết quả ở hệ thống gốc. Phí khảo sát một ứng dụng có sản phẩm bàn giao riêng. Sau khảo sát, khách có thể dừng hoặc phê duyệt từng luồng. Dự toán toàn bộ sáu nhóm trong bản chào chỉ bao phủ một công việc đã mô tả ở mỗi nhóm. Khi mở rộng một bản đã làm, đối chiếu phần giao diện và cấu hình có thể dùng lại trước khi tính công bổ sung.
+
+Đây là đề xuất thương mại để chủ dự án duyệt và gửi. Chưa có xác nhận của khách hoặc kết quả kiểm tra mã nguồn. Báo giá chi tiết được bàn giao riêng cho chủ dự án.
 
 ## Nếu giai đoạn đầu chỉ cần mở các app Android
 
