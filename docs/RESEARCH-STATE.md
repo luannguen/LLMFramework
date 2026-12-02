@@ -2,7 +2,7 @@
 
 Ngày: 2026-12-02 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
 
-**Checkpoint trên nhánh ca khách hàng:** [L01-S71](checkpoints/L01-S71.md) — so sánh phạm vi thương mại cho bản mở app và bản tích hợp theo công việc. Nhánh tách từ [L01-S66](checkpoints/L01-S66.md), baseline phương pháp v0.65.
+**Checkpoint trên nhánh ca khách hàng:** [L01-S72](checkpoints/L01-S72.md) — điều chỉnh báo giá theo phần giao diện có thể dùng Base44 và các phụ thuộc vẫn cần kiểm trên thiết bị.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
