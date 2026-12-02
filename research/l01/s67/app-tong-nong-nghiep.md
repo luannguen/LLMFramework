@@ -1,6 +1,6 @@
 # Tích hợp các ứng dụng nông nghiệp vào một app tổng
 
-Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S72 ngày 02/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
+Ca khách hàng · [L01 v0.3.1](../../../.agents/skills/l01/SKILL.md) · cập nhật S73 ngày 02/12/2026 · [bản phân tích ban đầu S67](https://github.com/luannguen/LLMFramework/blob/9fa6f0fcc2a9f61c7268f98434ddb547f8467784/research/l01/s67/app-tong-nong-nghiep.md)
 
 ## Người dùng sẽ thấy gì?
 
@@ -32,6 +32,10 @@ Bản chào cho khách dùng Android làm nền tảng đích. Với phương á
 Đội triển khai có thể dùng Base44 cho giao diện và biểu mẫu. Khi ước lượng lại, gói cơ bản chỉ gồm một trang có thương hiệu và tối đa sáu nút cố định. Phải kiểm một đích Android thật trong bản cài, với thao tác mở và quay lại, trước khi nhân rộng. Tài liệu Base44 mô tả bản mobile hiển thị app web đã publish trong một WebView. Tài liệu này chưa xác nhận khả năng mở các gói Android cụ thể của khách. Nếu cần, có thể dùng một lớp Android nhỏ cho thao tác mở ứng dụng. [Base44, tài liệu mobile đọc ngày 02/12/2026](https://docs.base44.com/documentation/building-your-app/uploading-to-app-stores).
 
 Dự toán luồng Nhật ký giả định dịch vụ ghi của hệ thống cũ còn dùng được và có tài khoản thử. Phí khảo sát tính một lần vào tổng của luồng. Giữ công kiểm thiết bị và SDK cho IoT/camera. Phân biệt công cụ phát triển với phí dịch vụ vận hành cần khách đồng ý. Tài liệu chào giá đã cập nhật riêng ở hai định dạng.
+
+### Trình bày để khách tự chọn
+
+Dùng cùng tình huống sau một lần tưới để khách thấy sự khác nhau giữa mở công cụ hiện có và lưu nhật ký trực tiếp trong ứng dụng tổng. Đặt giá, sản phẩm bàn giao, lợi ích và thời gian của từng gói cạnh nhau. Nêu phí khảo sát bên trong gói liên quan và giải thích khoản khách trả nếu dừng. Các chức năng mở rộng ghi theo việc người dùng làm được. Mức ước tính của cả danh mục chỉ áp dụng khi khách chọn toàn bộ. Lịch sử điều chỉnh giá thuộc hồ sơ làm việc nội bộ.
 
 ## Nếu giai đoạn đầu chỉ cần mở các app Android
 

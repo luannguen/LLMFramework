@@ -2,7 +2,7 @@
 
 Ngày: 2026-12-02 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
 
-**Checkpoint trên nhánh ca khách hàng:** [L01-S72](checkpoints/L01-S72.md) — điều chỉnh báo giá theo phần giao diện có thể dùng Base44 và các phụ thuộc vẫn cần kiểm trên thiết bị.
+**Checkpoint trên nhánh ca khách hàng:** [L01-S73](checkpoints/L01-S73.md) — trình bày báo giá theo quyết định mua của nhà vườn.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
