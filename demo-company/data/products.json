@@ -9,7 +9,18 @@
     "opening_qty": 85,
     "specs": "104 phím màng; USB-A có dây 1,5 m; bố cục US; Windows/macOS (phím chức năng có thể khác)",
     "use": "Gõ văn bản, kế toán, máy bàn; không có Bluetooth hay đèn nền.",
-    "supplier_id": "SUP-001"
+    "supplier_id": "SUP-001",
+    "physical": "Đen; 440×135×25 mm; 520 g",
+    "box": "Bàn phím, hướng dẫn nhanh",
+    "compatibility": "Windows 10/11, macOS qua USB-A",
+    "setup": "Cắm USB-A, kiểm tra bố cục US trong hệ điều hành",
+    "troubleshooting": "Thử cổng khác, kiểm bố cục; không tháo phím bằng vật sắc",
+    "care": "Không chống nước; rút USB trước khi lau",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-001",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-K02",
@@ -21,7 +32,18 @@
     "opening_qty": 58,
     "specs": "84 phím; Bluetooth 5.0 và USB receiver 2,4 GHz; 2 pin AAA; tối đa 2 thiết bị Bluetooth",
     "use": "Laptop và bàn nhỏ; không có cổng USB có dây để truyền dữ liệu.",
-    "supplier_id": "SUP-002"
+    "supplier_id": "SUP-002",
+    "physical": "Xám đậm; 315×125×24 mm; 420 g",
+    "box": "Bàn phím, receiver USB-A, hướng dẫn; không kèm pin",
+    "compatibility": "Bluetooth HID hoặc USB-A; Windows 10/11, macOS",
+    "setup": "Lắp 2 AAA đúng cực; chọn Bluetooth hoặc 2,4 GHz; ghép qua cài đặt Bluetooth",
+    "troubleshooting": "Mất kết nối: thử pin mới, ghép lại; thử receiver để phân biệt lỗi Bluetooth",
+    "care": "Không sạc qua USB; không dùng pin rò rỉ",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-002",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-M01",
@@ -33,7 +55,18 @@
     "opening_qty": 110,
     "specs": "USB-A có dây; 1000 DPI; 3 nút; 1,5 m",
     "use": "Máy bàn và trường học; không cần pin.",
-    "supplier_id": "SUP-003"
+    "supplier_id": "SUP-003",
+    "physical": "Đen; 112×63×38 mm; 82 g",
+    "box": "Chuột có dây, hướng dẫn",
+    "compatibility": "USB-A host; Windows/macOS",
+    "setup": "Cắm USB, đặt trên bề mặt phẳng",
+    "troubleshooting": "Thử cổng khác, bàn di chuột, kiểm dây",
+    "care": "Rút USB khi vệ sinh; không kéo dây",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-003",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-M02",
@@ -45,7 +78,18 @@
     "opening_qty": 75,
     "specs": "USB receiver 2,4 GHz; 800/1200/1600 DPI; 1 pin AA; nút nhấn giảm tiếng",
     "use": "Văn phòng yên tĩnh; không hỗ trợ Bluetooth.",
-    "supplier_id": "SUP-001"
+    "supplier_id": "SUP-001",
+    "physical": "Xám; 105×62×37 mm; 70 g chưa pin",
+    "box": "Chuột, receiver USB-A; không kèm pin AA",
+    "compatibility": "USB-A host; không Bluetooth",
+    "setup": "Lắp 1 AA, bật chuột, cắm receiver; chọn DPI",
+    "troubleshooting": "Kiểm công tắc, pin, receiver đúng bộ, thử cổng khác",
+    "care": "Tháo pin nếu không dùng dài ngày",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-004",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-H01",
@@ -57,7 +101,18 @@
     "opening_qty": 45,
     "specs": "USB-C host; HDMI 4K 30 Hz; 2 USB-A 5 Gbps; USB-C PD input tối đa 100 W, tối đa 85 W tới host; không kèm sạc",
     "use": "Laptop có USB-C hỗ trợ DisplayPort Alt Mode để xuất hình; cổng PD không truyền dữ liệu.",
-    "supplier_id": "SUP-002"
+    "supplier_id": "SUP-002",
+    "physical": "Xám bạc; 95×30×12 mm; cáp host 15 cm; 48 g",
+    "box": "Hub, hướng dẫn; không kèm sạc hoặc HDMI",
+    "compatibility": "USB-C host; HDMI cần DP Alt Mode; sạc cần host nhận PD",
+    "setup": "Gắn hub, HDMI, chọn nguồn màn hình, gắn sạc PD khi cần",
+    "troubleshooting": "Kiểm DP Alt Mode, cáp/màn, chọn 4K30; sạc không đủ: kiểm sạc/cáp/host, tối đa 85 W",
+    "care": "Không dùng C01 xuất hình; 100 W input không đồng nghĩa 100 W tới host",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-005",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-H02",
@@ -69,7 +124,18 @@
     "opening_qty": 26,
     "specs": "HDMI 4K 60 Hz đơn màn hình; Ethernet 1 Gbps; 3 USB-A 5 Gbps; USB-C PD input tối đa 100 W, tối đa 85 W tới host; không kèm sạc",
     "use": "Cần host hỗ trợ DP Alt Mode; không cam kết hai màn hình độc lập, chỉ một HDMI.",
-    "supplier_id": "SUP-003"
+    "supplier_id": "SUP-003",
+    "physical": "Xám bạc; 125×48×16 mm; 105 g; cáp host 20 cm",
+    "box": "Dock, hướng dẫn; không kèm nguồn, HDMI, Ethernet cable",
+    "compatibility": "USB-C DP Alt Mode; 4K60 cần host, màn, cáp phù hợp",
+    "setup": "Gắn dock, HDMI và LAN; cấp PD nếu cần",
+    "troubleshooting": "Thử 1080p rồi 4K60, kiểm cáp và mạng nếu LAN không nhận",
+    "care": "Ngừng dùng nếu nóng bất thường; tối đa 85 W tới host",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-006",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-C01",
@@ -81,7 +147,18 @@
     "opening_qty": 100,
     "specs": "USB-C hai đầu; 1 m; PD tối đa 60 W; USB 2.0 480 Mbps",
     "use": "Sạc và đồng bộ cơ bản; không xuất hình, không dùng cho nhu cầu 100 W.",
-    "supplier_id": "SUP-001"
+    "supplier_id": "SUP-001",
+    "physical": "Đen; 1 m; 28 g",
+    "box": "Một cáp USB-C hai đầu",
+    "compatibility": "USB-C tương thích; USB 2.0; tối đa 60 W",
+    "setup": "Cắm hai đầu, dùng nguồn phù hợp",
+    "troubleshooting": "Kiểm sạc, thiết bị, cổng và giới hạn 60 W",
+    "care": "Không dùng nếu vỏ rách; không dùng xuất hình",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-007",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-W01",
@@ -93,7 +170,18 @@
     "opening_qty": 36,
     "specs": "1080p 30 fps; USB-A; mic đơn; nắp che cơ học; UVC",
     "use": "Họp online; không có autofocus, khoảng cách khuyến nghị 0,6–1,5 m.",
-    "supplier_id": "SUP-002"
+    "supplier_id": "SUP-002",
+    "physical": "Đen; 82×32×45 mm; 95 g; dây 1,5 m",
+    "box": "Webcam, nắp che, hướng dẫn",
+    "compatibility": "USB-A UVC; ứng dụng cần quyền camera/mic",
+    "setup": "Mở nắp, chọn camera, đặt cách 0,6–1,5 m",
+    "troubleshooting": "Kiểm quyền, nắp, ứng dụng đang giữ camera; ánh sáng/khoảng cách",
+    "care": "Lau thấu kính bằng khăn mềm",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-008",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-A01",
@@ -105,7 +193,18 @@
     "opening_qty": 55,
     "specs": "USB-A; stereo; mic cần gạt; nút mute và âm lượng trên dây",
     "use": "CSKH và họp; không Bluetooth, không chống ồn chủ động ANC.",
-    "supplier_id": "SUP-003"
+    "supplier_id": "SUP-003",
+    "physical": "Đen; 160×180×60 mm; 145 g; dây 1,8 m",
+    "box": "Tai nghe, hướng dẫn",
+    "compatibility": "USB-A, USB audio",
+    "setup": "Chọn input/output USB headset; bỏ mute",
+    "troubleshooting": "Kiểm mute, quyền mic, chọn thiết bị, thử cổng",
+    "care": "Vệ sinh đệm khô; không uốn cần mic quá giới hạn",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-009",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-S01",
@@ -117,7 +216,18 @@
     "opening_qty": 40,
     "specs": "Nhôm; laptop 11–15,6 inch; tải tối đa 5 kg; điều chỉnh 6 nấc",
     "use": "Dùng cùng bàn phím/chuột rời; không dành cho máy trên 15,6 inch.",
-    "supplier_id": "SUP-001"
+    "supplier_id": "SUP-001",
+    "physical": "Bạc; gập 240×45×15 mm; 300 g",
+    "box": "Giá đỡ, túi đựng",
+    "compatibility": "Laptop 11–15,6 inch, tối đa 5 kg",
+    "setup": "Chọn nấc đối xứng, mặt phẳng, kiểm chốt",
+    "troubleshooting": "Hạ máy nếu chao; kiểm hai bên cùng nấc",
+    "care": "Không chỉnh nấc khi máy trên giá",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-010",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-P01",
@@ -127,9 +237,20 @@
     "cost_vnd": 220000,
     "warranty_months": 12,
     "opening_qty": 50,
-    "specs": "4 ổ AC; dây 2 m; tải tổng định mức demo 2500 W ở 250 V; công tắc; không có USB",
+    "specs": "4 ổ AC; dây 2 m; tải tổng định mức 2500 W ở 250 V; công tắc; không có USB",
     "use": "Dùng thiết bị văn phòng trong giới hạn tải; không nối tiếp ổ cắm, không tuyên bố chống sét.",
-    "supplier_id": "SUP-002"
+    "supplier_id": "SUP-002",
+    "physical": "Trắng; 250×55×32 mm; dây 2 m",
+    "box": "Ổ cắm 4 AC, hướng dẫn",
+    "compatibility": "Thiết bị phù hợp nhãn tải; nơi khô ráo",
+    "setup": "Đặt thoáng, không nối tiếp ổ",
+    "troubleshooting": "Nóng, khói, mùi khét: ngừng dùng, ngắt nguồn nếu an toàn; chuyển kỹ thuật",
+    "care": "Không dùng khi ẩm/dây hỏng; không tuyên bố chống sét",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-011",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-L01",
@@ -141,7 +262,18 @@
     "opening_qty": 32,
     "specs": "LED 8 W; 3 mức nhiệt màu; điều chỉnh độ sáng; adapter đi kèm",
     "use": "Bàn học và văn phòng; không phải thiết bị y tế.",
-    "supplier_id": "SUP-003"
+    "supplier_id": "SUP-003",
+    "physical": "Trắng; đế 160×110 mm; cao tối đa 380 mm",
+    "box": "Đèn, adapter, hướng dẫn",
+    "compatibility": "Adapter đi kèm, mặt phẳng khô",
+    "setup": "Gắn adapter, bật, chọn độ sáng/nhiệt màu",
+    "troubleshooting": "Kiểm nguồn, công tắc; ngừng dùng nếu nóng/mùi khét",
+    "care": "Không tự sửa, không dùng adapter không rõ tương thích",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-012",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-B01",
@@ -153,7 +285,18 @@
     "opening_qty": 46,
     "specs": "Máy 13–14 inch; vải polyester; ngăn phụ; kích thước trong 34×25×2,5 cm",
     "use": "Chống bám bụi, hạn chế nước bắn; không chống nước ngâm.",
-    "supplier_id": "SUP-001"
+    "supplier_id": "SUP-001",
+    "physical": "Xám; trong 34×25×2,5 cm; 220 g",
+    "box": "Túi laptop",
+    "compatibility": "Đo cả chiều dài, rộng, dày máy; 13–14 inch định hướng",
+    "setup": "Đặt máy đã tắt/ngủ đúng cỡ; đóng khóa nhẹ",
+    "troubleshooting": "Không ép khóa; kiểm kích thước máy và phụ kiện",
+    "care": "Không ngâm nước có máy",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-013",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   },
   {
     "sku": "ND-T01",
@@ -165,6 +308,17 @@
     "opening_qty": 100,
     "specs": "600×300×3 mm; vải và cao su; màu xám",
     "use": "Dùng bàn phẳng; vệ sinh bằng khăn ẩm.",
-    "supplier_id": "SUP-002"
+    "supplier_id": "SUP-002",
+    "physical": "Xám; 600×300×3 mm; 260 g",
+    "box": "Bàn di chuột",
+    "compatibility": "Bàn phẳng có vùng trống 600×300 mm",
+    "setup": "Trải phẳng trên bàn sạch",
+    "troubleshooting": "Vệ sinh mặt, kiểm cảm biến, thử mặt khác",
+    "care": "Lau ẩm, phơi phẳng, không sấy nóng",
+    "product_revision": "1.1",
+    "status": "active",
+    "internal_code": "ND-014",
+    "origin": "Chưa xác minh",
+    "certifications": "Chưa có hồ sơ chứng nhận"
   }
 ]

@@ -3,8 +3,13 @@ doc_id: POL-SHIP-v1
 visibility: public
 revision: "1.0"
 as_of: 2026-12-02
-synthetic: true
+status: published
+owner: EMP-006
+reviewer: EMP-001
+access_policy: public
 ---
 # Giao hàng và thanh toán
 
-Phí giao demo toàn quốc: 35.000 đ/đơn; miễn phí nếu tổng hàng trước giảm B2C từ 1.000.000 đ, B2B từ 5.000.000 đ. Không tính thêm phí vùng xa trong dataset. Dự kiến 2–4 ngày lịch sau đặt hàng khi tồn sẵn; từng vận đơn có ETA riêng, không phải cam kết. Không có vận đơn khi chưa xuất kho. B2C thanh toán đủ trước xuất; B2B được công nợ 15 ngày lịch kể từ ngày xuất chứng từ theo hồ sơ demo. Thanh toán chỉ là bản ghi giả lập, không nhận tiền thật. Hủy đơn confirmed cần nhân viên xử lý; đã xuất cần quy trình đổi trả. Không tự tạo tracking hoặc báo đã giao khi chưa có xác nhận.
+Phí giao 35.000 đ/đơn toàn quốc; miễn phí nếu tổng hàng trước giảm B2C từ 1.000.000 đ, B2B từ 5.000.000 đ. Dự kiến 2–4 ngày lịch khi tồn sẵn. ETA từng vận đơn ưu tiên hơn thời gian chung, không phải cam kết. Không có tracking khi chưa xuất.
+
+B2C trả đủ trước xuất; B2B công nợ 15 ngày lịch từ ngày chứng từ. Chưa có tài khoản nhận tiền được công bố; không tự suy ra. Hủy confirmed cần nhân viên xử lý; đã xuất chuyển đổi trả. Khách xác thực mới được tra đơn của mình.

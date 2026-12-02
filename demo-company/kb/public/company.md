@@ -1,10 +1,15 @@
 ---
 doc_id: COMP-001
 visibility: public
-revision: "1.0"
+revision: "1.1"
 as_of: 2026-12-02
-synthetic: true
+status: published
+owner: EMP-009
+reviewer: EMP-001
+access_policy: public
 ---
-# Giới thiệu NovaDesk
+# NovaDesk Office Solutions
 
-Tên giao dịch demo: NovaDesk Office Solutions. Công ty thương mại giả lập thành lập 2023, tập trung phụ kiện thiết bị văn phòng cho cá nhân, SME, trường đào tạo và đội CSKH. Sứ mệnh: thiết bị dễ chọn, tương thích rõ ràng, bảo hành minh bạch. Kênh bán: online và nhân viên B2B. Kho WH-001 tại TP.HCM (không có địa chỉ nhận hàng thật). Giờ tư vấn thứ Hai–thứ Bảy 08:30–17:30, nghỉ Chủ nhật. Email mô phỏng sales@example.invalid, support@example.invalid. Không cung cấp số điện thoại, tài khoản ngân hàng hay đường dẫn thanh toán thật. Phục vụ toàn quốc theo chính sách POL-SHIP-v1. Không kinh doanh laptop, máy in, linh kiện máy tính hoặc dịch vụ sửa chữa ngoài danh mục. Giá và thông số là giả lập.
+NovaDesk Office Solutions hoạt động từ năm 2023, chuyên cung cấp thiết bị văn phòng và phụ kiện máy tính cho cá nhân, SME, trung tâm đào tạo và đội CSKH. Sứ mệnh: không gian làm việc hiệu quả, tư vấn đúng nhu cầu, giá minh bạch và hỗ trợ sau bán.
+
+Trụ sở vận hành và kho WH-001 tại TP.HCM. Kênh bán online và nhân viên B2B; giao toàn quốc. Giờ làm việc thứ Hai–thứ Bảy 08:30–17:30; nghỉ Chủ nhật. Email kinh doanh sales@novadesk.example.invalid, hỗ trợ support@novadesk.example.invalid. Địa chỉ nhận trực tiếp và số điện thoại chưa công bố. Không bán laptop, máy in, linh kiện hoặc sửa chữa ngoài danh mục.

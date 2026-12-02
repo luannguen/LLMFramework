@@ -1,9 +1,12 @@
 ---
 doc_id: CAT-001
 visibility: public
-revision: "1.0"
+revision: "1.1"
 as_of: 2026-12-02
-synthetic: true
+status: published
+owner: EMP-002
+reviewer: EMP-001
+access_policy: public
 ---
 # Danh mục và bảng giá bán lẻ
 
@@ -24,4 +27,4 @@ synthetic: true
 | ND-B01 | Túi laptop Carry B01 | Phụ kiện | 340.000 đ | 6 |
 | ND-T01 | Bàn di chuột DeskMat T01 | Phụ kiện | 120.000 đ | 3 |
 
-Giá niêm yết theo POL-PRICE-v2; không bao gồm phí giao nếu chưa đủ ngưỡng. Hồ sơ từng SKU trong products/.
+Giá theo POL-PRICE-v2; phí giao tính riêng nếu dưới ngưỡng. Xem hồ sơ từng SKU.
