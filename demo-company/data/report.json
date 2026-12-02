@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-12-02",
+  "period": "2026-11-01..2026-11-30 (đơn đặt trong tháng; trạng thái tại snapshot)",
+  "orders": 30,
+  "delivered": 24,
+  "shipped": 2,
+  "confirmed": 2,
+  "cancelled": 2,
+  "booked_non_cancelled_vnd": 125481500,
+  "invoiced_vnd": 118666500,
+  "shipped_merchandise_net_vnd": 118421500,
+  "shipping_billed_vnd": 245000,
+  "cash_received_vnd": 98107500,
+  "receivables_vnd": 22939000,
+  "overdue_vnd": 7682000,
+  "advance_on_unshipped_vnd": 2380000,
+  "shipped_cost_vnd": 72860000,
+  "open_tickets": 5,
+  "merchandise_gross_margin_vnd": 45561500
+}

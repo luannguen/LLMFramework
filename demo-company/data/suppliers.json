@@ -1,0 +1,20 @@
+[
+  {
+    "supplier_id": "SUP-001",
+    "name": "Nguồn hàng A (giả lập)",
+    "lead_days": 7,
+    "terms": "Thanh toán 30 ngày sau nhận hàng"
+  },
+  {
+    "supplier_id": "SUP-002",
+    "name": "Nguồn hàng B (giả lập)",
+    "lead_days": 10,
+    "terms": "Thanh toán 15 ngày sau nhận hàng"
+  },
+  {
+    "supplier_id": "SUP-003",
+    "name": "Nguồn hàng C (giả lập)",
+    "lead_days": 5,
+    "terms": "Thanh toán khi nhận hàng"
+  }
+]

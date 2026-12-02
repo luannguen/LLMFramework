@@ -1,0 +1,30 @@
+[
+  {
+    "lead_id": "LEAD-001",
+    "customer_id": "CUS-004",
+    "stage": "quoted",
+    "quote_id": "QT-032",
+    "next_action": "Theo dõi phản hồi ngày 2026-12-03"
+  },
+  {
+    "lead_id": "LEAD-002",
+    "customer_id": "CUS-002",
+    "stage": "quoted",
+    "quote_id": "QT-034",
+    "next_action": "Xác nhận nhu cầu ngày 2026-12-04"
+  },
+  {
+    "lead_id": "LEAD-003",
+    "customer_id": "CUS-005",
+    "stage": "lost",
+    "quote_id": "QT-033",
+    "next_action": "Không tự gửi lại báo giá; ghi nhận khách chưa có ngân sách"
+  },
+  {
+    "lead_id": "LEAD-004",
+    "customer_id": "CUS-001",
+    "stage": "expired",
+    "quote_id": "QT-031",
+    "next_action": "Nếu khách còn nhu cầu, lập báo giá mới"
+  }
+]

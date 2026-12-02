@@ -1,0 +1,65 @@
+[
+  {
+    "employee_id": "EMP-001",
+    "role": "Giám đốc",
+    "department": "Ban điều hành",
+    "responsibility": "Duyệt ngoại lệ, chiến lược",
+    "email": "emp-001@example.invalid"
+  },
+  {
+    "employee_id": "EMP-002",
+    "role": "Trưởng kinh doanh",
+    "department": "Kinh doanh",
+    "responsibility": "Duyệt báo giá ngoại lệ, dự báo",
+    "email": "emp-002@example.invalid"
+  },
+  {
+    "employee_id": "EMP-003",
+    "role": "Chuyên viên B2B A",
+    "department": "Kinh doanh",
+    "responsibility": "Doanh nghiệp miền Nam",
+    "email": "emp-003@example.invalid"
+  },
+  {
+    "employee_id": "EMP-004",
+    "role": "Chuyên viên B2B B",
+    "department": "Kinh doanh",
+    "responsibility": "Doanh nghiệp miền Bắc và Trung",
+    "email": "emp-004@example.invalid"
+  },
+  {
+    "employee_id": "EMP-005",
+    "role": "Chuyên viên bán lẻ",
+    "department": "Kinh doanh",
+    "responsibility": "Bán lẻ online",
+    "email": "emp-005@example.invalid"
+  },
+  {
+    "employee_id": "EMP-006",
+    "role": "Điều phối kho",
+    "department": "Vận hành",
+    "responsibility": "Nhập, giữ, xuất kho",
+    "email": "emp-006@example.invalid"
+  },
+  {
+    "employee_id": "EMP-007",
+    "role": "Chuyên viên CSKH",
+    "department": "Dịch vụ",
+    "responsibility": "Ticket, bảo hành",
+    "email": "emp-007@example.invalid"
+  },
+  {
+    "employee_id": "EMP-008",
+    "role": "Kế toán",
+    "department": "Tài chính",
+    "responsibility": "Đối soát, công nợ",
+    "email": "emp-008@example.invalid"
+  },
+  {
+    "employee_id": "EMP-009",
+    "role": "Marketing",
+    "department": "Marketing",
+    "responsibility": "Chiến dịch và nội dung",
+    "email": "emp-009@example.invalid"
+  }
+]

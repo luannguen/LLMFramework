@@ -1,0 +1,99 @@
+[
+  {
+    "po_id": "PO-001",
+    "supplier_id": "SUP-001",
+    "ordered_on": "2026-11-01",
+    "received_on": "2026-11-08",
+    "status": "received",
+    "lines": [
+      {
+        "sku": "ND-K01",
+        "qty": 20,
+        "unit_cost_vnd": 170000
+      },
+      {
+        "sku": "ND-M02",
+        "qty": 20,
+        "unit_cost_vnd": 180000
+      },
+      {
+        "sku": "ND-C01",
+        "qty": 20,
+        "unit_cost_vnd": 95000
+      },
+      {
+        "sku": "ND-S01",
+        "qty": 20,
+        "unit_cost_vnd": 230000
+      },
+      {
+        "sku": "ND-B01",
+        "qty": 20,
+        "unit_cost_vnd": 180000
+      }
+    ]
+  },
+  {
+    "po_id": "PO-002",
+    "supplier_id": "SUP-002",
+    "ordered_on": "2026-11-01",
+    "received_on": "2026-11-10",
+    "status": "received",
+    "lines": [
+      {
+        "sku": "ND-K02",
+        "qty": 15,
+        "unit_cost_vnd": 350000
+      },
+      {
+        "sku": "ND-H01",
+        "qty": 15,
+        "unit_cost_vnd": 410000
+      },
+      {
+        "sku": "ND-W01",
+        "qty": 15,
+        "unit_cost_vnd": 470000
+      },
+      {
+        "sku": "ND-P01",
+        "qty": 15,
+        "unit_cost_vnd": 220000
+      },
+      {
+        "sku": "ND-T01",
+        "qty": 15,
+        "unit_cost_vnd": 55000
+      }
+    ]
+  },
+  {
+    "po_id": "PO-003",
+    "supplier_id": "SUP-003",
+    "ordered_on": "2026-11-01",
+    "received_on": "2026-11-12",
+    "status": "received",
+    "lines": [
+      {
+        "sku": "ND-M01",
+        "qty": 18,
+        "unit_cost_vnd": 80000
+      },
+      {
+        "sku": "ND-H02",
+        "qty": 18,
+        "unit_cost_vnd": 980000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 18,
+        "unit_cost_vnd": 280000
+      },
+      {
+        "sku": "ND-L01",
+        "qty": 18,
+        "unit_cost_vnd": 370000
+      }
+    ]
+  }
+]

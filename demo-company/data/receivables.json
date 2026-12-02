@@ -1,0 +1,46 @@
+[
+  {
+    "invoice_id": "INV-005",
+    "order_id": "ORD-005",
+    "issued_on": "2026-11-07",
+    "due_on": "2026-11-22",
+    "amount_vnd": 15364000,
+    "kind": "demo_commercial_invoice_not_tax_invoice",
+    "paid_vnd": 7682000,
+    "outstanding_vnd": 7682000,
+    "overdue": true
+  },
+  {
+    "invoice_id": "INV-015",
+    "order_id": "ORD-015",
+    "issued_on": "2026-11-17",
+    "due_on": "2026-12-02",
+    "amount_vnd": 6916000,
+    "kind": "demo_commercial_invoice_not_tax_invoice",
+    "paid_vnd": 0,
+    "outstanding_vnd": 6916000,
+    "overdue": false
+  },
+  {
+    "invoice_id": "INV-017",
+    "order_id": "ORD-017",
+    "issued_on": "2026-11-19",
+    "due_on": "2026-12-04",
+    "amount_vnd": 9386000,
+    "kind": "demo_commercial_invoice_not_tax_invoice",
+    "paid_vnd": 4693000,
+    "outstanding_vnd": 4693000,
+    "overdue": false
+  },
+  {
+    "invoice_id": "INV-027",
+    "order_id": "ORD-027",
+    "issued_on": "2026-11-29",
+    "due_on": "2026-12-14",
+    "amount_vnd": 7296000,
+    "kind": "demo_commercial_invoice_not_tax_invoice",
+    "paid_vnd": 3648000,
+    "outstanding_vnd": 3648000,
+    "overdue": false
+  }
+]

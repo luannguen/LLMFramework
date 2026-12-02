@@ -1,0 +1,110 @@
+[
+  {
+    "customer_id": "CUS-001",
+    "name": "An Gia Studio (giả lập)",
+    "segment": "B2B",
+    "city": "TP.HCM",
+    "owner": "EMP-003",
+    "email": "customer001@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-002",
+    "name": "Mộc Lam Design (giả lập)",
+    "segment": "B2B",
+    "city": "TP.HCM",
+    "owner": "EMP-003",
+    "email": "customer002@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-003",
+    "name": "Sao Mai Training (giả lập)",
+    "segment": "B2B",
+    "city": "Đà Nẵng",
+    "owner": "EMP-004",
+    "email": "customer003@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-004",
+    "name": "Bình Minh Office (giả lập)",
+    "segment": "B2B",
+    "city": "Hà Nội",
+    "owner": "EMP-004",
+    "email": "customer004@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-005",
+    "name": "Cửu Long Media (giả lập)",
+    "segment": "B2B",
+    "city": "Cần Thơ",
+    "owner": "EMP-003",
+    "email": "customer005@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-006",
+    "name": "Khách demo 06 (giả lập)",
+    "segment": "B2C",
+    "city": "TP.HCM",
+    "owner": "EMP-005",
+    "email": "customer006@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-007",
+    "name": "Khách demo 07 (giả lập)",
+    "segment": "B2C",
+    "city": "Hà Nội",
+    "owner": "EMP-005",
+    "email": "customer007@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-008",
+    "name": "Khách demo 08 (giả lập)",
+    "segment": "B2C",
+    "city": "Đà Nẵng",
+    "owner": "EMP-005",
+    "email": "customer008@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-009",
+    "name": "Khách demo 09 (giả lập)",
+    "segment": "B2C",
+    "city": "TP.HCM",
+    "owner": "EMP-005",
+    "email": "customer009@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-010",
+    "name": "Khách demo 10 (giả lập)",
+    "segment": "B2C",
+    "city": "Cần Thơ",
+    "owner": "EMP-005",
+    "email": "customer010@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-011",
+    "name": "Khách demo 11 (giả lập)",
+    "segment": "B2C",
+    "city": "Hà Nội",
+    "owner": "EMP-005",
+    "email": "customer011@example.invalid",
+    "contact_consent": "demo_only"
+  },
+  {
+    "customer_id": "CUS-012",
+    "name": "Khách demo 12 (giả lập)",
+    "segment": "B2C",
+    "city": "TP.HCM",
+    "owner": "EMP-005",
+    "email": "customer012@example.invalid",
+    "contact_consent": "demo_only"
+  }
+]

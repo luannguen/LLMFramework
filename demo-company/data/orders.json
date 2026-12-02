@@ -1,0 +1,944 @@
+[
+  {
+    "order_id": "ORD-001",
+    "quote_id": "QT-001",
+    "customer_id": "CUS-001",
+    "ordered_on": "2026-11-02",
+    "status": "delivered",
+    "shipped_on": "2026-11-03",
+    "delivered_on": "2026-11-05",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K01",
+        "qty": 12,
+        "unit_price_vnd": 290000,
+        "line_total_vnd": 3480000
+      },
+      {
+        "sku": "ND-M01",
+        "qty": 12,
+        "unit_price_vnd": 150000,
+        "line_total_vnd": 1800000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 6,
+        "unit_price_vnd": 490000,
+        "line_total_vnd": 2940000
+      }
+    ],
+    "subtotal_vnd": 8220000,
+    "discount_percent": 5,
+    "discount_vnd": 411000,
+    "shipping_vnd": 0,
+    "total_vnd": 7809000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-002",
+    "quote_id": "QT-002",
+    "customer_id": "CUS-006",
+    "ordered_on": "2026-11-03",
+    "status": "delivered",
+    "shipped_on": "2026-11-04",
+    "delivered_on": "2026-11-06",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-M02",
+        "qty": 1,
+        "unit_price_vnd": 320000,
+        "line_total_vnd": 320000
+      },
+      {
+        "sku": "ND-T01",
+        "qty": 1,
+        "unit_price_vnd": 120000,
+        "line_total_vnd": 120000
+      }
+    ],
+    "subtotal_vnd": 440000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 475000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-003",
+    "quote_id": "QT-003",
+    "customer_id": "CUS-002",
+    "ordered_on": "2026-11-04",
+    "status": "delivered",
+    "shipped_on": "2026-11-05",
+    "delivered_on": "2026-11-07",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H01",
+        "qty": 6,
+        "unit_price_vnd": 690000,
+        "line_total_vnd": 4140000
+      },
+      {
+        "sku": "ND-W01",
+        "qty": 4,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 3160000
+      }
+    ],
+    "subtotal_vnd": 7300000,
+    "discount_percent": 5,
+    "discount_vnd": 365000,
+    "shipping_vnd": 0,
+    "total_vnd": 6935000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-004",
+    "quote_id": "QT-004",
+    "customer_id": "CUS-007",
+    "ordered_on": "2026-11-05",
+    "status": "delivered",
+    "shipped_on": "2026-11-06",
+    "delivered_on": "2026-11-08",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K02",
+        "qty": 1,
+        "unit_price_vnd": 590000,
+        "line_total_vnd": 590000
+      },
+      {
+        "sku": "ND-M02",
+        "qty": 1,
+        "unit_price_vnd": 320000,
+        "line_total_vnd": 320000
+      }
+    ],
+    "subtotal_vnd": 910000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 945000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-005",
+    "quote_id": "QT-005",
+    "customer_id": "CUS-003",
+    "ordered_on": "2026-11-06",
+    "status": "delivered",
+    "shipped_on": "2026-11-07",
+    "delivered_on": "2026-11-09",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K01",
+        "qty": 20,
+        "unit_price_vnd": 290000,
+        "line_total_vnd": 5800000
+      },
+      {
+        "sku": "ND-M01",
+        "qty": 20,
+        "unit_price_vnd": 150000,
+        "line_total_vnd": 3000000
+      },
+      {
+        "sku": "ND-W01",
+        "qty": 10,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 7900000
+      }
+    ],
+    "subtotal_vnd": 16700000,
+    "discount_percent": 8,
+    "discount_vnd": 1336000,
+    "shipping_vnd": 0,
+    "total_vnd": 15364000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-006",
+    "quote_id": "QT-006",
+    "customer_id": "CUS-008",
+    "ordered_on": "2026-11-07",
+    "status": "delivered",
+    "shipped_on": "2026-11-08",
+    "delivered_on": "2026-11-10",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H01",
+        "qty": 1,
+        "unit_price_vnd": 690000,
+        "line_total_vnd": 690000
+      },
+      {
+        "sku": "ND-C01",
+        "qty": 1,
+        "unit_price_vnd": 190000,
+        "line_total_vnd": 190000
+      }
+    ],
+    "subtotal_vnd": 880000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 915000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-007",
+    "quote_id": "QT-007",
+    "customer_id": "CUS-004",
+    "ordered_on": "2026-11-08",
+    "status": "delivered",
+    "shipped_on": "2026-11-09",
+    "delivered_on": "2026-11-11",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H02",
+        "qty": 10,
+        "unit_price_vnd": 1590000,
+        "line_total_vnd": 15900000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 10,
+        "unit_price_vnd": 490000,
+        "line_total_vnd": 4900000
+      }
+    ],
+    "subtotal_vnd": 20800000,
+    "discount_percent": 8,
+    "discount_vnd": 1664000,
+    "shipping_vnd": 0,
+    "total_vnd": 19136000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-008",
+    "quote_id": "QT-008",
+    "customer_id": "CUS-009",
+    "ordered_on": "2026-11-09",
+    "status": "delivered",
+    "shipped_on": "2026-11-10",
+    "delivered_on": "2026-11-12",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-L01",
+        "qty": 1,
+        "unit_price_vnd": 650000,
+        "line_total_vnd": 650000
+      },
+      {
+        "sku": "ND-S01",
+        "qty": 1,
+        "unit_price_vnd": 450000,
+        "line_total_vnd": 450000
+      }
+    ],
+    "subtotal_vnd": 1100000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1100000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-009",
+    "quote_id": "QT-009",
+    "customer_id": "CUS-005",
+    "ordered_on": "2026-11-10",
+    "status": "delivered",
+    "shipped_on": "2026-11-11",
+    "delivered_on": "2026-11-13",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-W01",
+        "qty": 5,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 3950000
+      },
+      {
+        "sku": "ND-H01",
+        "qty": 5,
+        "unit_price_vnd": 690000,
+        "line_total_vnd": 3450000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 5,
+        "unit_price_vnd": 490000,
+        "line_total_vnd": 2450000
+      }
+    ],
+    "subtotal_vnd": 9850000,
+    "discount_percent": 5,
+    "discount_vnd": 492500,
+    "shipping_vnd": 0,
+    "total_vnd": 9357500,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-010",
+    "quote_id": "QT-010",
+    "customer_id": "CUS-010",
+    "ordered_on": "2026-11-11",
+    "status": "cancelled",
+    "shipped_on": null,
+    "delivered_on": null,
+    "cancelled_on": "2026-11-12",
+    "lines": [
+      {
+        "sku": "ND-P01",
+        "qty": 1,
+        "unit_price_vnd": 390000,
+        "line_total_vnd": 390000
+      }
+    ],
+    "subtotal_vnd": 390000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 425000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-011",
+    "quote_id": "QT-011",
+    "customer_id": "CUS-001",
+    "ordered_on": "2026-11-12",
+    "status": "delivered",
+    "shipped_on": "2026-11-13",
+    "delivered_on": "2026-11-15",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-S01",
+        "qty": 6,
+        "unit_price_vnd": 450000,
+        "line_total_vnd": 2700000
+      },
+      {
+        "sku": "ND-T01",
+        "qty": 6,
+        "unit_price_vnd": 120000,
+        "line_total_vnd": 720000
+      }
+    ],
+    "subtotal_vnd": 3420000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 3455000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-012",
+    "quote_id": "QT-012",
+    "customer_id": "CUS-011",
+    "ordered_on": "2026-11-13",
+    "status": "delivered",
+    "shipped_on": "2026-11-14",
+    "delivered_on": "2026-11-16",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-B01",
+        "qty": 1,
+        "unit_price_vnd": 340000,
+        "line_total_vnd": 340000
+      },
+      {
+        "sku": "ND-C01",
+        "qty": 1,
+        "unit_price_vnd": 190000,
+        "line_total_vnd": 190000
+      }
+    ],
+    "subtotal_vnd": 530000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 565000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-013",
+    "quote_id": "QT-013",
+    "customer_id": "CUS-002",
+    "ordered_on": "2026-11-14",
+    "status": "delivered",
+    "shipped_on": "2026-11-15",
+    "delivered_on": "2026-11-17",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H02",
+        "qty": 3,
+        "unit_price_vnd": 1590000,
+        "line_total_vnd": 4770000
+      },
+      {
+        "sku": "ND-C01",
+        "qty": 3,
+        "unit_price_vnd": 190000,
+        "line_total_vnd": 570000
+      }
+    ],
+    "subtotal_vnd": 5340000,
+    "discount_percent": 5,
+    "discount_vnd": 267000,
+    "shipping_vnd": 0,
+    "total_vnd": 5073000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-014",
+    "quote_id": "QT-014",
+    "customer_id": "CUS-012",
+    "ordered_on": "2026-11-15",
+    "status": "delivered",
+    "shipped_on": "2026-11-16",
+    "delivered_on": "2026-11-18",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-W01",
+        "qty": 1,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 790000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 1,
+        "unit_price_vnd": 490000,
+        "line_total_vnd": 490000
+      }
+    ],
+    "subtotal_vnd": 1280000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1280000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-015",
+    "quote_id": "QT-015",
+    "customer_id": "CUS-003",
+    "ordered_on": "2026-11-16",
+    "status": "delivered",
+    "shipped_on": "2026-11-17",
+    "delivered_on": "2026-11-19",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K02",
+        "qty": 8,
+        "unit_price_vnd": 590000,
+        "line_total_vnd": 4720000
+      },
+      {
+        "sku": "ND-M02",
+        "qty": 8,
+        "unit_price_vnd": 320000,
+        "line_total_vnd": 2560000
+      }
+    ],
+    "subtotal_vnd": 7280000,
+    "discount_percent": 5,
+    "discount_vnd": 364000,
+    "shipping_vnd": 0,
+    "total_vnd": 6916000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-016",
+    "quote_id": "QT-016",
+    "customer_id": "CUS-006",
+    "ordered_on": "2026-11-17",
+    "status": "delivered",
+    "shipped_on": "2026-11-18",
+    "delivered_on": "2026-11-20",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K01",
+        "qty": 1,
+        "unit_price_vnd": 290000,
+        "line_total_vnd": 290000
+      },
+      {
+        "sku": "ND-M01",
+        "qty": 1,
+        "unit_price_vnd": 150000,
+        "line_total_vnd": 150000
+      }
+    ],
+    "subtotal_vnd": 440000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 475000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-017",
+    "quote_id": "QT-017",
+    "customer_id": "CUS-004",
+    "ordered_on": "2026-11-18",
+    "status": "delivered",
+    "shipped_on": "2026-11-19",
+    "delivered_on": "2026-11-21",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-P01",
+        "qty": 12,
+        "unit_price_vnd": 390000,
+        "line_total_vnd": 4680000
+      },
+      {
+        "sku": "ND-L01",
+        "qty": 8,
+        "unit_price_vnd": 650000,
+        "line_total_vnd": 5200000
+      }
+    ],
+    "subtotal_vnd": 9880000,
+    "discount_percent": 5,
+    "discount_vnd": 494000,
+    "shipping_vnd": 0,
+    "total_vnd": 9386000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-018",
+    "quote_id": "QT-018",
+    "customer_id": "CUS-007",
+    "ordered_on": "2026-11-19",
+    "status": "delivered",
+    "shipped_on": "2026-11-20",
+    "delivered_on": "2026-11-22",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H02",
+        "qty": 1,
+        "unit_price_vnd": 1590000,
+        "line_total_vnd": 1590000
+      }
+    ],
+    "subtotal_vnd": 1590000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1590000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-019",
+    "quote_id": "QT-019",
+    "customer_id": "CUS-008",
+    "ordered_on": "2026-11-20",
+    "status": "delivered",
+    "shipped_on": "2026-11-21",
+    "delivered_on": "2026-11-23",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H01",
+        "qty": 1,
+        "unit_price_vnd": 690000,
+        "line_total_vnd": 690000
+      },
+      {
+        "sku": "ND-C01",
+        "qty": 2,
+        "unit_price_vnd": 190000,
+        "line_total_vnd": 380000
+      }
+    ],
+    "subtotal_vnd": 1070000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1070000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-020",
+    "quote_id": "QT-020",
+    "customer_id": "CUS-009",
+    "ordered_on": "2026-11-21",
+    "status": "delivered",
+    "shipped_on": "2026-11-22",
+    "delivered_on": "2026-11-24",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K02",
+        "qty": 1,
+        "unit_price_vnd": 590000,
+        "line_total_vnd": 590000
+      },
+      {
+        "sku": "ND-M02",
+        "qty": 1,
+        "unit_price_vnd": 320000,
+        "line_total_vnd": 320000
+      },
+      {
+        "sku": "ND-T01",
+        "qty": 1,
+        "unit_price_vnd": 120000,
+        "line_total_vnd": 120000
+      }
+    ],
+    "subtotal_vnd": 1030000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1030000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-021",
+    "quote_id": "QT-021",
+    "customer_id": "CUS-005",
+    "ordered_on": "2026-11-22",
+    "status": "delivered",
+    "shipped_on": "2026-11-23",
+    "delivered_on": "2026-11-25",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-W01",
+        "qty": 4,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 3160000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 4,
+        "unit_price_vnd": 490000,
+        "line_total_vnd": 1960000
+      }
+    ],
+    "subtotal_vnd": 5120000,
+    "discount_percent": 5,
+    "discount_vnd": 256000,
+    "shipping_vnd": 0,
+    "total_vnd": 4864000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-022",
+    "quote_id": "QT-022",
+    "customer_id": "CUS-010",
+    "ordered_on": "2026-11-23",
+    "status": "delivered",
+    "shipped_on": "2026-11-24",
+    "delivered_on": "2026-11-26",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-L01",
+        "qty": 1,
+        "unit_price_vnd": 650000,
+        "line_total_vnd": 650000
+      },
+      {
+        "sku": "ND-B01",
+        "qty": 1,
+        "unit_price_vnd": 340000,
+        "line_total_vnd": 340000
+      }
+    ],
+    "subtotal_vnd": 990000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 1025000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-023",
+    "quote_id": "QT-023",
+    "customer_id": "CUS-011",
+    "ordered_on": "2026-11-24",
+    "status": "cancelled",
+    "shipped_on": null,
+    "delivered_on": null,
+    "cancelled_on": "2026-11-25",
+    "lines": [
+      {
+        "sku": "ND-S01",
+        "qty": 1,
+        "unit_price_vnd": 450000,
+        "line_total_vnd": 450000
+      },
+      {
+        "sku": "ND-M02",
+        "qty": 1,
+        "unit_price_vnd": 320000,
+        "line_total_vnd": 320000
+      }
+    ],
+    "subtotal_vnd": 770000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 805000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-024",
+    "quote_id": "QT-024",
+    "customer_id": "CUS-012",
+    "ordered_on": "2026-11-25",
+    "status": "delivered",
+    "shipped_on": "2026-11-26",
+    "delivered_on": "2026-11-28",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H02",
+        "qty": 1,
+        "unit_price_vnd": 1590000,
+        "line_total_vnd": 1590000
+      },
+      {
+        "sku": "ND-C01",
+        "qty": 1,
+        "unit_price_vnd": 190000,
+        "line_total_vnd": 190000
+      }
+    ],
+    "subtotal_vnd": 1780000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1780000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-025",
+    "quote_id": "QT-025",
+    "customer_id": "CUS-001",
+    "ordered_on": "2026-11-26",
+    "status": "delivered",
+    "shipped_on": "2026-11-27",
+    "delivered_on": "2026-11-29",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K02",
+        "qty": 10,
+        "unit_price_vnd": 590000,
+        "line_total_vnd": 5900000
+      },
+      {
+        "sku": "ND-M02",
+        "qty": 10,
+        "unit_price_vnd": 320000,
+        "line_total_vnd": 3200000
+      }
+    ],
+    "subtotal_vnd": 9100000,
+    "discount_percent": 5,
+    "discount_vnd": 455000,
+    "shipping_vnd": 0,
+    "total_vnd": 8645000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-026",
+    "quote_id": "QT-026",
+    "customer_id": "CUS-006",
+    "ordered_on": "2026-11-27",
+    "status": "delivered",
+    "shipped_on": "2026-11-28",
+    "delivered_on": "2026-11-30",
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H01",
+        "qty": 1,
+        "unit_price_vnd": 690000,
+        "line_total_vnd": 690000
+      },
+      {
+        "sku": "ND-S01",
+        "qty": 1,
+        "unit_price_vnd": 450000,
+        "line_total_vnd": 450000
+      }
+    ],
+    "subtotal_vnd": 1140000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1140000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-027",
+    "quote_id": "QT-027",
+    "customer_id": "CUS-002",
+    "ordered_on": "2026-11-28",
+    "status": "shipped",
+    "shipped_on": "2026-11-29",
+    "delivered_on": null,
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-W01",
+        "qty": 6,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 4740000
+      },
+      {
+        "sku": "ND-A01",
+        "qty": 6,
+        "unit_price_vnd": 490000,
+        "line_total_vnd": 2940000
+      }
+    ],
+    "subtotal_vnd": 7680000,
+    "discount_percent": 5,
+    "discount_vnd": 384000,
+    "shipping_vnd": 0,
+    "total_vnd": 7296000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-028",
+    "quote_id": "QT-028",
+    "customer_id": "CUS-007",
+    "ordered_on": "2026-11-29",
+    "status": "shipped",
+    "shipped_on": "2026-11-30",
+    "delivered_on": null,
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-P01",
+        "qty": 1,
+        "unit_price_vnd": 390000,
+        "line_total_vnd": 390000
+      },
+      {
+        "sku": "ND-L01",
+        "qty": 1,
+        "unit_price_vnd": 650000,
+        "line_total_vnd": 650000
+      }
+    ],
+    "subtotal_vnd": 1040000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 1040000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  },
+  {
+    "order_id": "ORD-029",
+    "quote_id": "QT-029",
+    "customer_id": "CUS-003",
+    "ordered_on": "2026-11-29",
+    "status": "confirmed",
+    "shipped_on": null,
+    "delivered_on": null,
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-K01",
+        "qty": 10,
+        "unit_price_vnd": 290000,
+        "line_total_vnd": 2900000
+      },
+      {
+        "sku": "ND-M01",
+        "qty": 10,
+        "unit_price_vnd": 150000,
+        "line_total_vnd": 1500000
+      }
+    ],
+    "subtotal_vnd": 4400000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 35000,
+    "total_vnd": 4435000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 15
+  },
+  {
+    "order_id": "ORD-030",
+    "quote_id": "QT-030",
+    "customer_id": "CUS-008",
+    "ordered_on": "2026-11-30",
+    "status": "confirmed",
+    "shipped_on": null,
+    "delivered_on": null,
+    "cancelled_on": null,
+    "lines": [
+      {
+        "sku": "ND-H02",
+        "qty": 1,
+        "unit_price_vnd": 1590000,
+        "line_total_vnd": 1590000
+      },
+      {
+        "sku": "ND-W01",
+        "qty": 1,
+        "unit_price_vnd": 790000,
+        "line_total_vnd": 790000
+      }
+    ],
+    "subtotal_vnd": 2380000,
+    "discount_percent": 0,
+    "discount_vnd": 0,
+    "shipping_vnd": 0,
+    "total_vnd": 2380000,
+    "pricing_policy": "POL-PRICE-v2",
+    "payment_terms_days": 0
+  }
+]
