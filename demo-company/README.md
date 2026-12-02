@@ -1,33 +1,14 @@
-# NovaDesk — Công ty thương mại thiết bị văn phòng giả lập
+# NovaDesk Office Solutions — Knowledge Base v2.0
 
-**DEMO ONLY · Snapshot 2026-12-02 · v1.0**. NovaDesk là tên dùng trong tình huống giả lập, không xác nhận pháp nhân, thương hiệu, địa chỉ hay thông số của sản phẩm thật. Không giao dịch, không thu tiền, không có dữ liệu cá nhân thật. Mọi số tiền VND là giá thanh toán mô phỏng, không dùng làm hóa đơn thuế.
+**Phạm vi sử dụng:** dữ liệu tổng hợp hư cấu cho kiểm thử và trình diễn; không xác nhận pháp nhân, thông tin cá nhân, chứng nhận hay giao dịch thật. Hồ sơ nghiệp vụ trình bày tự nhiên, email dùng miền không phân giải `.invalid`, số điện thoại che, không có mã số thuế, địa chỉ nhận hàng đầy đủ hoặc tài khoản ngân hàng thật. Không sử dụng để giao dịch thực tế. Giữ thông báo này ngoài corpus nghiệp vụ.
 
-## Nạp chatbot
-- Nạp toàn bộ **kb/public/** cho chatbot tư vấn khách hàng: hồ sơ, sản phẩm, giá, giao hàng, đổi trả, bảo hành, FAQ, chiến dịch.
-- Với demo nhân viên đã được cấp quyền: thêm **kb/internal/** và **data/** (JSON nguồn chuẩn). Chỉ lọc dữ liệu theo role và customer_id được ứng dụng xác thực; không dựa vào prompt để bảo mật. Không index toàn repo hoặc đưa evaluation vào retrieval. Không đưa giá vốn, công nợ, ticket hay khách hàng khác vào chatbot công khai.
-- **kb/history/** chứa chính sách cũ, chỉ nạp khi cần demo thời gian; khi hỏi hiện tại ưu tiên v2 hiệu lực. Mỗi tài liệu có ID/visibility/revision; trích dẫn mã và nguồn file. Không biết thì nêu thiếu dữ liệu; không tự bịa giá, tồn, ETA hay quyền duyệt.
-- **evaluation/** gồm câu hỏi và đáp án kiểm thử, giữ riêng. **tools/validate.mjs** dùng Node.js, không cần npm: `node demo-company/tools/validate.mjs` từ repo root.
+Chốt dữ liệu 02/12/2026; không phải dữ liệu live. Git quản lý phiên bản. 14 sản phẩm, 12 khách, 9 nhân viên, 35 báo giá, 30 đơn, 12 ticket, 47 tương tác CRM, 29 sự kiện ticket, 6 đề nghị phê duyệt và 12 sự kiện phê duyệt. 209 tài liệu nghiệp vụ và projection được phân loại trong access/document-index.json.
 
-## Mô hình công ty
-Kinh doanh bán lẻ và B2B: bàn phím, chuột, hub/dock, webcam, tai nghe, phụ kiện bàn làm việc. 1 kho demo tại TP.HCM; khách toàn quốc; mua hàng từ 3 nhà cung cấp giả lập. Vận hành theo chuỗi lead → báo giá → đơn → giữ hàng → xuất kho → chứng từ → thanh toán → hỗ trợ. Đơn confirmed đã giữ hàng; shipped/delivered đã xuất; cancelled không giữ hàng. Các báo giá open chưa giữ hàng.
+## Tích hợp chatbot
+- Public: `kb/public/`; lịch sử `kb/history/` chỉ nạp khi hỏi rõ thời gian quá khứ.
+- Nội bộ: lọc theo `access/document-index.json` và `access/policies.json` **trước retrieval**, kiểm lại trước trả lời/citation. Customer dùng `projections/customers/<customer_id>.md`; kho/CSKH dùng projection theo nghiệp vụ. View không phải edit/approve. `access/principals.json` là danh tính kiểm thử, không phải cơ chế xác thực.
+- `data/` là nguồn chuẩn backend, chứa nhiều khách và giá vốn: không index trực tiếp, không trả nguyên bảng. `evaluation/`, README, L01-APPLICATION, access và tools chỉ dùng tích hợp/kiểm thử, không đưa vào corpus câu trả lời nghiệp vụ.
+- Trạng thái draft/pending/rejected không là chính sách hiện hành. Approval khác execute. Repo chưa cung cấp runtime RBAC/ABAC hoặc công cụ thực hiện ghi; ứng dụng phải xác thực và áp dụng chính sách độc lập.
 
-## Nguồn dữ liệu
-| Tệp | Nội dung | Số bản ghi |
-|---|---|---:|
-| [products](data/products.json) | JSON canonical | 14 |
-| [customers](data/customers.json) | JSON canonical | 12 |
-| [employees](data/employees.json) | JSON canonical | 9 |
-| [suppliers](data/suppliers.json) | JSON canonical | 3 |
-| [purchase_orders](data/purchase_orders.json) | JSON canonical | 3 |
-| [quotes](data/quotes.json) | JSON canonical | 35 |
-| [orders](data/orders.json) | JSON canonical | 30 |
-| [payments](data/payments.json) | JSON canonical | 26 |
-| [invoices](data/invoices.json) | JSON canonical | 26 |
-| [shipments](data/shipments.json) | JSON canonical | 26 |
-| [inventory](data/inventory.json) | JSON canonical | 14 |
-| [tickets](data/tickets.json) | JSON canonical | 12 |
-| [leads](data/leads.json) | JSON canonical | 4 |
-| [receivables](data/receivables.json) | JSON canonical | 4 |
-| [report](data/report.json) | JSON canonical | 1 |
-
-Tài liệu Markdown là biểu diễn đọc cho RAG của cùng snapshot, không phải cơ sở giao dịch live. Nếu thay đổi JSON cần tái tạo tài liệu liên quan, chạy validator và cập nhật oracle. Công ty không có hệ thống ERP hay chatbot chạy sẵn. [Hướng dẫn nghiệp vụ và truy cập](kb/internal/operations.md) · [Bộ câu hỏi](evaluation/questions.json) · [Hồ sơ L01](L01-APPLICATION.md).
+## Kiểm tra
+`node demo-company/tools/validate.mjs` kiểm các giao dịch gốc; `node demo-company/tools/validate-v2.mjs` kiểm tham chiếu, ACL mẫu và đồng bộ frontmatter. [Kết quả kiểm](evaluation/validation-v2.json) · [Câu hỏi](evaluation/questions.json) · [Hồ sơ L01](L01-APPLICATION.md).

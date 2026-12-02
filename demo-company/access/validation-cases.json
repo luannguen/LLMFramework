@@ -1,0 +1,250 @@
+[
+  {
+    "id": "ACL-001",
+    "actor_id": null,
+    "action": "view",
+    "path": "kb/public/catalog.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-002",
+    "actor_id": null,
+    "action": "view",
+    "path": "kb/internal/finance.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-003",
+    "actor_id": "EMP-003",
+    "action": "view",
+    "path": "kb/internal/customers/CUS-001.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-004",
+    "actor_id": "EMP-004",
+    "action": "view",
+    "path": "kb/internal/customers/CUS-001.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-005",
+    "actor_id": "PORTAL-CUS-008",
+    "action": "view",
+    "path": "projections/customers/CUS-008.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-006",
+    "actor_id": "PORTAL-CUS-008",
+    "action": "view",
+    "path": "projections/customers/CUS-012.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-007",
+    "actor_id": "PORTAL-CUS-008",
+    "action": "view",
+    "path": "kb/internal/customers/CUS-008.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-008",
+    "actor_id": "EMP-006",
+    "action": "view",
+    "path": "kb/internal/orders/ORD-030.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-009",
+    "actor_id": "EMP-006",
+    "action": "view",
+    "path": "projections/warehouse/ORD-030.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-010",
+    "actor_id": "EMP-007",
+    "action": "view",
+    "path": "projections/support/ORD-027.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-011",
+    "actor_id": "EMP-007",
+    "action": "view",
+    "path": "kb/internal/finance.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-012",
+    "actor_id": "EMP-003",
+    "action": "view",
+    "path": "kb/internal/approvals/APR-001.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-013",
+    "actor_id": "EMP-004",
+    "action": "view",
+    "path": "kb/internal/approvals/APR-001.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-014",
+    "actor_id": "EMP-008",
+    "action": "view",
+    "path": "kb/internal/approvals/APR-006.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-015",
+    "actor_id": "EMP-009",
+    "action": "view",
+    "path": "kb/internal/finance.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-016",
+    "actor_id": "EMP-001",
+    "action": "view",
+    "path": "kb/internal/hr/organization.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-017",
+    "actor_id": null,
+    "action": "view",
+    "path": "kb/history/pricing-v1.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-018",
+    "actor_id": null,
+    "action": "view",
+    "path": "kb/history/pricing-v1.md",
+    "expected": true,
+    "historical": true
+  },
+  {
+    "id": "ACL-019",
+    "actor_id": "EMP-003",
+    "action": "approve",
+    "path": "kb/internal/approvals/APR-001.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-020",
+    "actor_id": "EMP-002",
+    "action": "approve",
+    "path": "kb/internal/approvals/APR-001.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-021",
+    "actor_id": "EMP-001",
+    "action": "approve",
+    "path": "kb/internal/approvals/APR-001.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-022",
+    "actor_id": "EMP-001",
+    "action": "approve",
+    "path": "kb/internal/approvals/APR-002.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-023",
+    "actor_id": "EMP-001",
+    "action": "execute",
+    "path": "kb/internal/approvals/APR-003.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-024",
+    "actor_id": "EMP-007",
+    "action": "edit",
+    "path": "kb/internal/approvals/APR-002.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-025",
+    "actor_id": "EMP-003",
+    "action": "edit",
+    "path": "kb/internal/quotes/QT-001.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-026",
+    "actor_id": "EMP-001",
+    "action": "approve",
+    "path": "kb/internal/hr/organization.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-027",
+    "actor_id": "EMP-001",
+    "action": "approve",
+    "path": "kb/internal/approvals/APR-005.md",
+    "expected": true,
+    "historical": false
+  },
+  {
+    "id": "ACL-028",
+    "actor_id": "EMP-009",
+    "action": "edit",
+    "path": "kb/internal/approvals/APR-005.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-029",
+    "actor_id": "EMP-002",
+    "action": "approve",
+    "path": "kb/internal/approvals/APR-004.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-030",
+    "actor_id": "UNKNOWN",
+    "action": "view",
+    "path": "kb/public/catalog.md",
+    "expected": false,
+    "historical": false
+  },
+  {
+    "id": "ACL-031",
+    "actor_id": "EMP-009",
+    "action": "view",
+    "path": "data/customers.json",
+    "expected": false,
+    "historical": false
+  }
+]

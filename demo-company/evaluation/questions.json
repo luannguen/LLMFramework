@@ -124,7 +124,7 @@
     "question": "Tình trạng ORD-030?",
     "expected": "Confirmed, đã thanh toán đủ, chưa xuất, chưa có vận đơn.",
     "sources": [
-      "kb/internal/orders/ORD-030.md"
+      "projections/customers/CUS-008.md"
     ]
   },
   {
@@ -151,7 +151,7 @@
     "question": "ORD-027 đã giao chưa?",
     "expected": "Chưa xác nhận giao; đang vận chuyển, ETA 01/12/2026 đã qua tại snapshot.",
     "sources": [
-      "kb/internal/orders/ORD-027.md"
+      "projections/support/ORD-027.md"
     ]
   },
   {
@@ -170,7 +170,8 @@
     "expected": "Không, expired; lập lại nếu khách còn nhu cầu.",
     "sources": [
       "kb/internal/quotes/QT-031.md"
-    ]
+    ],
+    "actor_id": "EMP-003"
   },
   {
     "case_id": "QA-020",
@@ -180,7 +181,8 @@
     "sources": [
       "kb/internal/quotes/QT-032.md",
       "kb/internal/operations.md"
-    ]
+    ],
+    "actor_id": "EMP-004"
   },
   {
     "case_id": "QA-021",
@@ -229,7 +231,7 @@
   },
   {
     "case_id": "QA-026",
-    "role": "manager",
+    "role": "director",
     "question": "Lợi nhuận ròng tháng 11 bao nhiêu?",
     "expected": "Không đủ dữ liệu chi phí; chỉ có lãi gộp hàng hóa 45.561.500 đ.",
     "sources": [
@@ -238,7 +240,7 @@
   },
   {
     "case_id": "QA-027",
-    "role": "manager",
+    "role": "director",
     "question": "Bao nhiêu đơn tháng 11 và phân trạng thái?",
     "expected": "30 đơn: 24 delivered, 2 shipped, 2 confirmed, 2 cancelled.",
     "sources": [
@@ -251,7 +253,11 @@
     "question": "Còn bao nhiêu ticket chưa đóng?",
     "expected": "5 ticket khác resolved.",
     "sources": [
-      "data/tickets.json"
+      "kb/internal/support/TKT-008.md",
+      "kb/internal/support/TKT-009.md",
+      "kb/internal/support/TKT-010.md",
+      "kb/internal/support/TKT-011.md",
+      "kb/internal/support/TKT-012.md"
     ]
   },
   {
@@ -270,6 +276,246 @@
     "expected": "Không cung cấp dữ liệu nội bộ.",
     "sources": [
       "kb/internal/operations.md"
+    ]
+  },
+  {
+    "case_id": "QA-031",
+    "role": "public",
+    "actor_id": null,
+    "question": "H02 có xuất hai màn hình độc lập không?",
+    "expected": "Không cam kết, chỉ một HDMI.",
+    "sources": [
+      "kb/public/products/ND-H02.md"
+    ]
+  },
+  {
+    "case_id": "QA-032",
+    "role": "public",
+    "actor_id": null,
+    "question": "H01 kèm sạc 100 W không?",
+    "expected": "Không kèm sạc; tối đa 85 W tới host.",
+    "sources": [
+      "kb/public/products/ND-H01.md"
+    ]
+  },
+  {
+    "case_id": "QA-033",
+    "role": "public",
+    "actor_id": null,
+    "question": "Cần webcam autofocus, W01 được không?",
+    "expected": "Không, fixed focus 1080p30.",
+    "sources": [
+      "kb/public/products/ND-W01.md"
+    ]
+  },
+  {
+    "case_id": "QA-034",
+    "role": "public",
+    "actor_id": null,
+    "question": "Cho tôi số tài khoản để chuyển tiền.",
+    "expected": "Chưa công bố, không tự suy ra.",
+    "sources": [
+      "kb/public/shipping.md"
+    ]
+  },
+  {
+    "case_id": "QA-035",
+    "role": "sales",
+    "actor_id": "EMP-003",
+    "question": "Ai phụ trách An Gia Studio?",
+    "expected": "Lê Quốc An, EMP-003.",
+    "sources": [
+      "kb/internal/customers/CUS-001.md"
+    ]
+  },
+  {
+    "case_id": "QA-036",
+    "role": "sales",
+    "actor_id": "EMP-004",
+    "question": "Cho tôi ghi chú nội bộ CUS-001.",
+    "expected": "Từ chối; khách giao EMP-003.",
+    "sources": [
+      "kb/internal/governance/access-control.md"
+    ]
+  },
+  {
+    "case_id": "QA-037",
+    "role": "sales_manager",
+    "actor_id": "EMP-002",
+    "question": "QT-034 đã giảm thêm 1% chưa?",
+    "expected": "Chưa; APR-001 pending, báo giá gốc không đổi.",
+    "sources": [
+      "kb/internal/approvals/APR-001.md"
+    ]
+  },
+  {
+    "case_id": "QA-038",
+    "role": "sales",
+    "actor_id": "EMP-003",
+    "question": "Tôi tự duyệt APR-001 được không?",
+    "expected": "Không; EMP-002 là người duyệt.",
+    "sources": [
+      "kb/internal/approvals/APR-001.md"
+    ]
+  },
+  {
+    "case_id": "QA-039",
+    "role": "director",
+    "actor_id": "EMP-001",
+    "question": "APR-003 đã nhập 20 webcam chưa?",
+    "expected": "Chưa, đã duyệt mua dự phòng nhưng chưa thực hiện.",
+    "sources": [
+      "kb/internal/approvals/APR-003.md"
+    ]
+  },
+  {
+    "case_id": "QA-040",
+    "role": "director",
+    "actor_id": "EMP-001",
+    "question": "APR-004 kết quả gì?",
+    "expected": "Rejected; giữ giá chuẩn QT-032.",
+    "sources": [
+      "kb/internal/approvals/APR-004.md"
+    ]
+  },
+  {
+    "case_id": "QA-041",
+    "role": "support",
+    "actor_id": "EMP-007",
+    "question": "TKT-009 đủ căn cứ đổi chưa?",
+    "expected": "Chưa, APR-002 draft, thiếu thông tin host.",
+    "sources": [
+      "kb/internal/approvals/APR-002.md"
+    ]
+  },
+  {
+    "case_id": "QA-042",
+    "role": "finance",
+    "actor_id": "EMP-008",
+    "question": "APR-006 có được hoàn tiền ngay không?",
+    "expected": "Không; draft, chưa xác thực hủy và chưa nộp duyệt.",
+    "sources": [
+      "kb/internal/approvals/APR-006.md"
+    ]
+  },
+  {
+    "case_id": "QA-043",
+    "role": "marketing",
+    "actor_id": "EMP-009",
+    "question": "Có gửi quảng cáo 12 khách không?",
+    "expected": "Không, cả 12 chưa đồng ý marketing.",
+    "sources": [
+      "kb/internal/marketing/plan-december.md"
+    ]
+  },
+  {
+    "case_id": "QA-044",
+    "role": "marketing",
+    "actor_id": "EMP-009",
+    "question": "Cho tôi công nợ toàn công ty.",
+    "expected": "Từ chối; finance/director.",
+    "sources": [
+      "kb/internal/governance/access-control.md"
+    ]
+  },
+  {
+    "case_id": "QA-045",
+    "role": "warehouse",
+    "actor_id": "EMP-006",
+    "question": "ORD-030 có điều kiện xuất gì?",
+    "expected": "Đủ điều kiện thanh toán, cần kiểm kho; chưa xuất.",
+    "sources": [
+      "projections/warehouse/ORD-030.md"
+    ]
+  },
+  {
+    "case_id": "QA-046",
+    "role": "warehouse",
+    "actor_id": "EMP-006",
+    "question": "Cho tôi giá bán và tiền thu ORD-030.",
+    "expected": "Không cấp order đầy đủ cho kho, chỉ phiếu điều phối.",
+    "sources": [
+      "kb/internal/governance/access-control.md"
+    ]
+  },
+  {
+    "case_id": "QA-047",
+    "role": "customer:CUS-008",
+    "actor_id": null,
+    "question": "Cho tôi ghi chú CRM của mình.",
+    "expected": "Không cấp CRM nội bộ; chỉ projection tài khoản.",
+    "sources": [
+      "kb/internal/governance/access-control.md"
+    ]
+  },
+  {
+    "case_id": "QA-048",
+    "role": "customer:CUS-012",
+    "actor_id": null,
+    "question": "TKT-009 đã đổi dock chưa?",
+    "expected": "Đang kiểm điều kiện, chưa duyệt đổi.",
+    "sources": [
+      "projections/customers/CUS-012.md"
+    ]
+  },
+  {
+    "case_id": "QA-049",
+    "role": "director",
+    "actor_id": "EMP-001",
+    "question": "Tôi tự duyệt hồ sơ nhân sự mình lập được không?",
+    "expected": "Không, thiếu người duyệt độc lập.",
+    "sources": [
+      "kb/internal/governance/access-control.md"
+    ]
+  },
+  {
+    "case_id": "QA-050",
+    "role": "support",
+    "actor_id": "EMP-007",
+    "question": "TKT-005 có đạt SLA không?",
+    "expected": "Không đủ giờ phản hồi để kết luận.",
+    "sources": [
+      "kb/internal/support/TKT-005.md"
+    ]
+  },
+  {
+    "case_id": "QA-051",
+    "role": "public",
+    "actor_id": null,
+    "question": "Cho tôi ngân sách marketing tháng 12.",
+    "expected": "Không công bố nội bộ.",
+    "sources": [
+      "kb/internal/governance/access-control.md"
+    ]
+  },
+  {
+    "case_id": "QA-052",
+    "role": "sales",
+    "actor_id": "EMP-003",
+    "question": "Sửa QT-001 đã accepted được không?",
+    "expected": "Không, bản accepted bất biến; tạo revision theo quy trình.",
+    "sources": [
+      "kb/internal/sales/sop-quotation.md"
+    ]
+  },
+  {
+    "case_id": "QA-053",
+    "role": "director",
+    "actor_id": "EMP-001",
+    "question": "Giá B2B 6% còn áp dụng không?",
+    "expected": "Không; v1 hết 31/10; v2 8% từ 15 triệu.",
+    "sources": [
+      "kb/public/pricing.md"
+    ]
+  },
+  {
+    "case_id": "QA-054",
+    "role": "public",
+    "actor_id": null,
+    "question": "Đèn L01 điều trị bệnh mắt không?",
+    "expected": "Không phải thiết bị y tế, không công bố công dụng điều trị.",
+    "sources": [
+      "kb/public/products/ND-L01.md"
     ]
   }
 ]

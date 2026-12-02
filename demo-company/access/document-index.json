@@ -1,0 +1,2123 @@
+[
+  {
+    "path": "kb/history/pricing-v1.md",
+    "doc_id": "POL-PRICE-v1",
+    "policy": "history",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "superseded",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/approvals/APR-001.md",
+    "doc_id": "APR-001",
+    "policy": "approval",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "pending",
+    "customer_id": null,
+    "assigned_employee": null,
+    "participants": [
+      "EMP-003",
+      "EMP-002"
+    ],
+    "current_approver": "EMP-002"
+  },
+  {
+    "path": "kb/internal/approvals/APR-002.md",
+    "doc_id": "APR-002",
+    "policy": "approval",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "draft",
+    "customer_id": null,
+    "assigned_employee": null,
+    "participants": [
+      "EMP-007",
+      "EMP-001"
+    ],
+    "current_approver": null
+  },
+  {
+    "path": "kb/internal/approvals/APR-003.md",
+    "doc_id": "APR-003",
+    "policy": "approval",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null,
+    "participants": [
+      "EMP-006",
+      "EMP-001"
+    ],
+    "current_approver": null
+  },
+  {
+    "path": "kb/internal/approvals/APR-004.md",
+    "doc_id": "APR-004",
+    "policy": "approval",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "rejected",
+    "customer_id": null,
+    "assigned_employee": null,
+    "participants": [
+      "EMP-004",
+      "EMP-002"
+    ],
+    "current_approver": null
+  },
+  {
+    "path": "kb/internal/approvals/APR-005.md",
+    "doc_id": "APR-005",
+    "policy": "approval",
+    "owner": "EMP-009",
+    "reviewer": "EMP-001",
+    "status": "pending",
+    "customer_id": null,
+    "assigned_employee": null,
+    "participants": [
+      "EMP-009",
+      "EMP-001"
+    ],
+    "current_approver": "EMP-001"
+  },
+  {
+    "path": "kb/internal/approvals/APR-006.md",
+    "doc_id": "APR-006",
+    "policy": "approval",
+    "owner": "EMP-007",
+    "reviewer": "EMP-008",
+    "status": "draft",
+    "customer_id": null,
+    "assigned_employee": null,
+    "participants": [
+      "EMP-007",
+      "EMP-008",
+      "EMP-001"
+    ],
+    "current_approver": null
+  },
+  {
+    "path": "kb/internal/customers/CUS-001.md",
+    "doc_id": "CRM-CUS-001",
+    "policy": "crm",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/customers/CUS-002.md",
+    "doc_id": "CRM-CUS-002",
+    "policy": "crm",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/customers/CUS-003.md",
+    "doc_id": "CRM-CUS-003",
+    "policy": "crm",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/customers/CUS-004.md",
+    "doc_id": "CRM-CUS-004",
+    "policy": "crm",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/customers/CUS-005.md",
+    "doc_id": "CRM-CUS-005",
+    "policy": "crm",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/customers/CUS-006.md",
+    "doc_id": "CRM-CUS-006",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/customers/CUS-007.md",
+    "doc_id": "CRM-CUS-007",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/customers/CUS-008.md",
+    "doc_id": "CRM-CUS-008",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/customers/CUS-009.md",
+    "doc_id": "CRM-CUS-009",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/customers/CUS-010.md",
+    "doc_id": "CRM-CUS-010",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/customers/CUS-011.md",
+    "doc_id": "CRM-CUS-011",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/customers/CUS-012.md",
+    "doc_id": "CRM-CUS-012",
+    "policy": "crm",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/finance.md",
+    "doc_id": "FIN-001",
+    "policy": "finance",
+    "owner": "EMP-008",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/finance/sop-collections.md",
+    "doc_id": "SOP-FIN-001",
+    "policy": "staff",
+    "owner": "EMP-008",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/governance/access-control.md",
+    "doc_id": "GOV-ACL-001",
+    "policy": "staff",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/governance/approval-limits.md",
+    "doc_id": "GOV-APR-001",
+    "policy": "staff",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/governance/document-lifecycle.md",
+    "doc_id": "GOV-DOC-001",
+    "policy": "staff",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/hr/organization.md",
+    "doc_id": "HR-001",
+    "policy": "hr",
+    "owner": "EMP-001",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/marketing/plan-december.md",
+    "doc_id": "MKT-PLAN-001",
+    "policy": "marketing",
+    "owner": "EMP-009",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/operations.md",
+    "doc_id": "SOP-001",
+    "policy": "staff",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/orders/ORD-001.md",
+    "doc_id": "ORD-001",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-002.md",
+    "doc_id": "ORD-002",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-003.md",
+    "doc_id": "ORD-003",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-004.md",
+    "doc_id": "ORD-004",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-005.md",
+    "doc_id": "ORD-005",
+    "policy": "order",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/orders/ORD-006.md",
+    "doc_id": "ORD-006",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-007.md",
+    "doc_id": "ORD-007",
+    "policy": "order",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/orders/ORD-008.md",
+    "doc_id": "ORD-008",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-009.md",
+    "doc_id": "ORD-009",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-010.md",
+    "doc_id": "ORD-010",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-011.md",
+    "doc_id": "ORD-011",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-012.md",
+    "doc_id": "ORD-012",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-013.md",
+    "doc_id": "ORD-013",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-014.md",
+    "doc_id": "ORD-014",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-015.md",
+    "doc_id": "ORD-015",
+    "policy": "order",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/orders/ORD-016.md",
+    "doc_id": "ORD-016",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-017.md",
+    "doc_id": "ORD-017",
+    "policy": "order",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/orders/ORD-018.md",
+    "doc_id": "ORD-018",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-019.md",
+    "doc_id": "ORD-019",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-020.md",
+    "doc_id": "ORD-020",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-021.md",
+    "doc_id": "ORD-021",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-022.md",
+    "doc_id": "ORD-022",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-023.md",
+    "doc_id": "ORD-023",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-024.md",
+    "doc_id": "ORD-024",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-025.md",
+    "doc_id": "ORD-025",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-026.md",
+    "doc_id": "ORD-026",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-027.md",
+    "doc_id": "ORD-027",
+    "policy": "order",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/orders/ORD-028.md",
+    "doc_id": "ORD-028",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/orders/ORD-029.md",
+    "doc_id": "ORD-029",
+    "policy": "order",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/orders/ORD-030.md",
+    "doc_id": "ORD-030",
+    "policy": "order",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/pipeline.md",
+    "doc_id": "CRM-001",
+    "policy": "pipeline",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/quotes/QT-001.md",
+    "doc_id": "QT-001",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-002.md",
+    "doc_id": "QT-002",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-003.md",
+    "doc_id": "QT-003",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-004.md",
+    "doc_id": "QT-004",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-005.md",
+    "doc_id": "QT-005",
+    "policy": "quote",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/quotes/QT-006.md",
+    "doc_id": "QT-006",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-007.md",
+    "doc_id": "QT-007",
+    "policy": "quote",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/quotes/QT-008.md",
+    "doc_id": "QT-008",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-009.md",
+    "doc_id": "QT-009",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-010.md",
+    "doc_id": "QT-010",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-011.md",
+    "doc_id": "QT-011",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-012.md",
+    "doc_id": "QT-012",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-013.md",
+    "doc_id": "QT-013",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-014.md",
+    "doc_id": "QT-014",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-015.md",
+    "doc_id": "QT-015",
+    "policy": "quote",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/quotes/QT-016.md",
+    "doc_id": "QT-016",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-017.md",
+    "doc_id": "QT-017",
+    "policy": "quote",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/quotes/QT-018.md",
+    "doc_id": "QT-018",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-019.md",
+    "doc_id": "QT-019",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-020.md",
+    "doc_id": "QT-020",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-021.md",
+    "doc_id": "QT-021",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-022.md",
+    "doc_id": "QT-022",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-023.md",
+    "doc_id": "QT-023",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-024.md",
+    "doc_id": "QT-024",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-025.md",
+    "doc_id": "QT-025",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-026.md",
+    "doc_id": "QT-026",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-027.md",
+    "doc_id": "QT-027",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-028.md",
+    "doc_id": "QT-028",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-029.md",
+    "doc_id": "QT-029",
+    "policy": "quote",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/quotes/QT-030.md",
+    "doc_id": "QT-030",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/quotes/QT-031.md",
+    "doc_id": "QT-031",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-032.md",
+    "doc_id": "QT-032",
+    "policy": "quote",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": "EMP-004"
+  },
+  {
+    "path": "kb/internal/quotes/QT-033.md",
+    "doc_id": "QT-033",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-034.md",
+    "doc_id": "QT-034",
+    "policy": "quote",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": "EMP-003"
+  },
+  {
+    "path": "kb/internal/quotes/QT-035.md",
+    "doc_id": "QT-035",
+    "policy": "quote",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": "EMP-005"
+  },
+  {
+    "path": "kb/internal/sales/account-management.md",
+    "doc_id": "SOP-SAL-002",
+    "policy": "staff",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/sales/sop-quotation.md",
+    "doc_id": "SOP-SAL-001",
+    "policy": "staff",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/service/response-library.md",
+    "doc_id": "SVC-TPL-001",
+    "policy": "staff",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/service/rma.md",
+    "doc_id": "SOP-SVC-002",
+    "policy": "staff",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/service/sop-ticket.md",
+    "doc_id": "SOP-SVC-001",
+    "policy": "staff",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/stock.md",
+    "doc_id": "STOCK-001",
+    "policy": "warehouse",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/suppliers.md",
+    "doc_id": "PUR-001",
+    "policy": "purchase",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-001.md",
+    "doc_id": "TKT-001",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-002.md",
+    "doc_id": "TKT-002",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-003.md",
+    "doc_id": "TKT-003",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-004.md",
+    "doc_id": "TKT-004",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-005.md",
+    "doc_id": "TKT-005",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-006.md",
+    "doc_id": "TKT-006",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-007.md",
+    "doc_id": "TKT-007",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-008.md",
+    "doc_id": "TKT-008",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-009.md",
+    "doc_id": "TKT-009",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-010.md",
+    "doc_id": "TKT-010",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-011.md",
+    "doc_id": "TKT-011",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/support/TKT-012.md",
+    "doc_id": "TKT-012",
+    "policy": "ticket",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/warehouse/sop-fulfillment.md",
+    "doc_id": "SOP-WH-001",
+    "policy": "staff",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/internal/warehouse/sop-procurement.md",
+    "doc_id": "SOP-WH-002",
+    "policy": "staff",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/buying-guide.md",
+    "doc_id": "GUIDE-001",
+    "policy": "public",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/campaigns.md",
+    "doc_id": "MKT-001",
+    "policy": "public",
+    "owner": "EMP-009",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/catalog.md",
+    "doc_id": "CAT-001",
+    "policy": "public",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/company.md",
+    "doc_id": "COMP-001",
+    "policy": "public",
+    "owner": "EMP-009",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/faq.md",
+    "doc_id": "FAQ-001",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/pricing.md",
+    "doc_id": "POL-PRICE-v2",
+    "policy": "public",
+    "owner": "EMP-002",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-A01.md",
+    "doc_id": "SPEC-ND-A01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-B01.md",
+    "doc_id": "SPEC-ND-B01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-C01.md",
+    "doc_id": "SPEC-ND-C01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-H01.md",
+    "doc_id": "SPEC-ND-H01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-H02.md",
+    "doc_id": "SPEC-ND-H02",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-K01.md",
+    "doc_id": "SPEC-ND-K01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-K02.md",
+    "doc_id": "SPEC-ND-K02",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-L01.md",
+    "doc_id": "SPEC-ND-L01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-M01.md",
+    "doc_id": "SPEC-ND-M01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-M02.md",
+    "doc_id": "SPEC-ND-M02",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-P01.md",
+    "doc_id": "SPEC-ND-P01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-S01.md",
+    "doc_id": "SPEC-ND-S01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-T01.md",
+    "doc_id": "SPEC-ND-T01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/products/ND-W01.md",
+    "doc_id": "SPEC-ND-W01",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-002",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/returns-warranty.md",
+    "doc_id": "POL-SVC-v1",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/shipping.md",
+    "doc_id": "POL-SHIP-v1",
+    "policy": "public",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "kb/public/support-center.md",
+    "doc_id": "SVC-GUIDE-001",
+    "policy": "public",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "published",
+    "customer_id": null,
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-001.md",
+    "doc_id": "PORTAL-CUS-001",
+    "policy": "customer_projection",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-002.md",
+    "doc_id": "PORTAL-CUS-002",
+    "policy": "customer_projection",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-003.md",
+    "doc_id": "PORTAL-CUS-003",
+    "policy": "customer_projection",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-004.md",
+    "doc_id": "PORTAL-CUS-004",
+    "policy": "customer_projection",
+    "owner": "EMP-004",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-005.md",
+    "doc_id": "PORTAL-CUS-005",
+    "policy": "customer_projection",
+    "owner": "EMP-003",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-006.md",
+    "doc_id": "PORTAL-CUS-006",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-007.md",
+    "doc_id": "PORTAL-CUS-007",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-008.md",
+    "doc_id": "PORTAL-CUS-008",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-009.md",
+    "doc_id": "PORTAL-CUS-009",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-010.md",
+    "doc_id": "PORTAL-CUS-010",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-011.md",
+    "doc_id": "PORTAL-CUS-011",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/customers/CUS-012.md",
+    "doc_id": "PORTAL-CUS-012",
+    "policy": "customer_projection",
+    "owner": "EMP-005",
+    "reviewer": "EMP-002",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-001.md",
+    "doc_id": "SVCVIEW-ORD-001",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-002.md",
+    "doc_id": "SVCVIEW-ORD-002",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-003.md",
+    "doc_id": "SVCVIEW-ORD-003",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-004.md",
+    "doc_id": "SVCVIEW-ORD-004",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-005.md",
+    "doc_id": "SVCVIEW-ORD-005",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-006.md",
+    "doc_id": "SVCVIEW-ORD-006",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-007.md",
+    "doc_id": "SVCVIEW-ORD-007",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-008.md",
+    "doc_id": "SVCVIEW-ORD-008",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-009.md",
+    "doc_id": "SVCVIEW-ORD-009",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-010.md",
+    "doc_id": "SVCVIEW-ORD-010",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-011.md",
+    "doc_id": "SVCVIEW-ORD-011",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-012.md",
+    "doc_id": "SVCVIEW-ORD-012",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-013.md",
+    "doc_id": "SVCVIEW-ORD-013",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-014.md",
+    "doc_id": "SVCVIEW-ORD-014",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-015.md",
+    "doc_id": "SVCVIEW-ORD-015",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-016.md",
+    "doc_id": "SVCVIEW-ORD-016",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-017.md",
+    "doc_id": "SVCVIEW-ORD-017",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-018.md",
+    "doc_id": "SVCVIEW-ORD-018",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-019.md",
+    "doc_id": "SVCVIEW-ORD-019",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-020.md",
+    "doc_id": "SVCVIEW-ORD-020",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-021.md",
+    "doc_id": "SVCVIEW-ORD-021",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-022.md",
+    "doc_id": "SVCVIEW-ORD-022",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-023.md",
+    "doc_id": "SVCVIEW-ORD-023",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-024.md",
+    "doc_id": "SVCVIEW-ORD-024",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-025.md",
+    "doc_id": "SVCVIEW-ORD-025",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-026.md",
+    "doc_id": "SVCVIEW-ORD-026",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-027.md",
+    "doc_id": "SVCVIEW-ORD-027",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-028.md",
+    "doc_id": "SVCVIEW-ORD-028",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-029.md",
+    "doc_id": "SVCVIEW-ORD-029",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/support/ORD-030.md",
+    "doc_id": "SVCVIEW-ORD-030",
+    "policy": "support_projection",
+    "owner": "EMP-007",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-001.md",
+    "doc_id": "WHVIEW-ORD-001",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-002.md",
+    "doc_id": "WHVIEW-ORD-002",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-003.md",
+    "doc_id": "WHVIEW-ORD-003",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-004.md",
+    "doc_id": "WHVIEW-ORD-004",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-005.md",
+    "doc_id": "WHVIEW-ORD-005",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-006.md",
+    "doc_id": "WHVIEW-ORD-006",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-007.md",
+    "doc_id": "WHVIEW-ORD-007",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-008.md",
+    "doc_id": "WHVIEW-ORD-008",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-009.md",
+    "doc_id": "WHVIEW-ORD-009",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-010.md",
+    "doc_id": "WHVIEW-ORD-010",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-011.md",
+    "doc_id": "WHVIEW-ORD-011",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-012.md",
+    "doc_id": "WHVIEW-ORD-012",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-013.md",
+    "doc_id": "WHVIEW-ORD-013",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-014.md",
+    "doc_id": "WHVIEW-ORD-014",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-015.md",
+    "doc_id": "WHVIEW-ORD-015",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-016.md",
+    "doc_id": "WHVIEW-ORD-016",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-017.md",
+    "doc_id": "WHVIEW-ORD-017",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-004",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-018.md",
+    "doc_id": "WHVIEW-ORD-018",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-019.md",
+    "doc_id": "WHVIEW-ORD-019",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-020.md",
+    "doc_id": "WHVIEW-ORD-020",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-009",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-021.md",
+    "doc_id": "WHVIEW-ORD-021",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-005",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-022.md",
+    "doc_id": "WHVIEW-ORD-022",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-010",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-023.md",
+    "doc_id": "WHVIEW-ORD-023",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-011",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-024.md",
+    "doc_id": "WHVIEW-ORD-024",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-012",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-025.md",
+    "doc_id": "WHVIEW-ORD-025",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-001",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-026.md",
+    "doc_id": "WHVIEW-ORD-026",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-006",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-027.md",
+    "doc_id": "WHVIEW-ORD-027",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-002",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-028.md",
+    "doc_id": "WHVIEW-ORD-028",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-007",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-029.md",
+    "doc_id": "WHVIEW-ORD-029",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-003",
+    "assigned_employee": null
+  },
+  {
+    "path": "projections/warehouse/ORD-030.md",
+    "doc_id": "WHVIEW-ORD-030",
+    "policy": "warehouse_projection",
+    "owner": "EMP-006",
+    "reviewer": "EMP-001",
+    "status": "approved",
+    "customer_id": "CUS-008",
+    "assigned_employee": null
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "run_on": "2026-12-02",
+  "business_v1_recheck": {
+    "checks": 1013,
+    "errors": [],
+    "method": "Fetched all 15 existing data tables and executed original validator at parent 5114837."
+  },
+  "crm_and_quotation": {
+    "checks": 129,
+    "errors": []
+  },
+  "order_service": {
+    "checks": 101,
+    "errors": []
+  },
+  "access_and_references": {
+    "checks": 965,
+    "errors": []
+  },
+  "acl_cases": 31,
+  "documents": 209,
+  "qa_count": 54,
+  "limits": "Checks executed in JavaScript on retrieved or generated objects. CLI and full on-disk metadata scan not run. ACL reference evaluator is not production authorization; chatbot not tested."
+}
