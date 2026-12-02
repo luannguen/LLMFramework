@@ -1,0 +1,124 @@
+{
+  "employees": [
+    {
+      "actor_id": "EMP-001",
+      "name": "Trần Hải Minh",
+      "role": "director",
+      "manager_id": null
+    },
+    {
+      "actor_id": "EMP-002",
+      "name": "Nguyễn Thảo Vy",
+      "role": "sales_manager",
+      "manager_id": "EMP-001"
+    },
+    {
+      "actor_id": "EMP-003",
+      "name": "Lê Quốc An",
+      "role": "sales",
+      "manager_id": "EMP-002"
+    },
+    {
+      "actor_id": "EMP-004",
+      "name": "Phạm Ngọc Linh",
+      "role": "sales",
+      "manager_id": "EMP-002"
+    },
+    {
+      "actor_id": "EMP-005",
+      "name": "Võ Gia Hân",
+      "role": "sales",
+      "manager_id": "EMP-002"
+    },
+    {
+      "actor_id": "EMP-006",
+      "name": "Đặng Minh Khôi",
+      "role": "warehouse",
+      "manager_id": "EMP-001"
+    },
+    {
+      "actor_id": "EMP-007",
+      "name": "Bùi Thanh Hà",
+      "role": "support",
+      "manager_id": "EMP-001"
+    },
+    {
+      "actor_id": "EMP-008",
+      "name": "Hoàng Anh Thư",
+      "role": "finance",
+      "manager_id": "EMP-001"
+    },
+    {
+      "actor_id": "EMP-009",
+      "name": "Đỗ Tuấn Kiệt",
+      "role": "marketing",
+      "manager_id": "EMP-001"
+    }
+  ],
+  "customers": [
+    {
+      "actor_id": "PORTAL-CUS-001",
+      "role": "customer",
+      "customer_id": "CUS-001"
+    },
+    {
+      "actor_id": "PORTAL-CUS-002",
+      "role": "customer",
+      "customer_id": "CUS-002"
+    },
+    {
+      "actor_id": "PORTAL-CUS-003",
+      "role": "customer",
+      "customer_id": "CUS-003"
+    },
+    {
+      "actor_id": "PORTAL-CUS-004",
+      "role": "customer",
+      "customer_id": "CUS-004"
+    },
+    {
+      "actor_id": "PORTAL-CUS-005",
+      "role": "customer",
+      "customer_id": "CUS-005"
+    },
+    {
+      "actor_id": "PORTAL-CUS-006",
+      "role": "customer",
+      "customer_id": "CUS-006"
+    },
+    {
+      "actor_id": "PORTAL-CUS-007",
+      "role": "customer",
+      "customer_id": "CUS-007"
+    },
+    {
+      "actor_id": "PORTAL-CUS-008",
+      "role": "customer",
+      "customer_id": "CUS-008"
+    },
+    {
+      "actor_id": "PORTAL-CUS-009",
+      "role": "customer",
+      "customer_id": "CUS-009"
+    },
+    {
+      "actor_id": "PORTAL-CUS-010",
+      "role": "customer",
+      "customer_id": "CUS-010"
+    },
+    {
+      "actor_id": "PORTAL-CUS-011",
+      "role": "customer",
+      "customer_id": "CUS-011"
+    },
+    {
+      "actor_id": "PORTAL-CUS-012",
+      "role": "customer",
+      "customer_id": "CUS-012"
+    }
+  ],
+  "public": {
+    "actor_id": null,
+    "role": "public"
+  }
+}

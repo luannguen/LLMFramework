@@ -1,0 +1,472 @@
+[
+  {
+    "interaction_id": "INT-001",
+    "customer_id": "CUS-001",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-02",
+    "channel": "email",
+    "reference": "QT-001",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-001; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-002",
+    "customer_id": "CUS-001",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-12",
+    "channel": "email",
+    "reference": "QT-011",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-011; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-003",
+    "customer_id": "CUS-001",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-26",
+    "channel": "email",
+    "reference": "QT-025",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-025; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-004",
+    "customer_id": "CUS-001",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-15",
+    "channel": "email",
+    "reference": "QT-031",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-031; trạng thái hiện tại expired."
+  },
+  {
+    "interaction_id": "INT-005",
+    "customer_id": "CUS-002",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-04",
+    "channel": "email",
+    "reference": "QT-003",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-003; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-006",
+    "customer_id": "CUS-002",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-14",
+    "channel": "email",
+    "reference": "QT-013",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-013; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-007",
+    "customer_id": "CUS-002",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-28",
+    "channel": "email",
+    "reference": "QT-027",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-027; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-008",
+    "customer_id": "CUS-002",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-30",
+    "channel": "email",
+    "reference": "QT-034",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-034; trạng thái hiện tại open."
+  },
+  {
+    "interaction_id": "INT-009",
+    "customer_id": "CUS-002",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-12-01",
+    "channel": "email",
+    "reference": "TKT-010",
+    "kind": "support",
+    "summary": "Đơn đang vận chuyển, hỏi ETA"
+  },
+  {
+    "interaction_id": "INT-010",
+    "customer_id": "CUS-003",
+    "employee_id": "EMP-004",
+    "occurred_on": "2026-11-06",
+    "channel": "email",
+    "reference": "QT-005",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-005; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-011",
+    "customer_id": "CUS-003",
+    "employee_id": "EMP-004",
+    "occurred_on": "2026-11-16",
+    "channel": "email",
+    "reference": "QT-015",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-015; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-012",
+    "customer_id": "CUS-003",
+    "employee_id": "EMP-004",
+    "occurred_on": "2026-11-29",
+    "channel": "email",
+    "reference": "QT-029",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-029; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-013",
+    "customer_id": "CUS-003",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-19",
+    "channel": "email",
+    "reference": "TKT-005",
+    "kind": "support",
+    "summary": "Webcam không nhận trên một máy"
+  },
+  {
+    "interaction_id": "INT-014",
+    "customer_id": "CUS-004",
+    "employee_id": "EMP-004",
+    "occurred_on": "2026-11-08",
+    "channel": "email",
+    "reference": "QT-007",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-007; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-015",
+    "customer_id": "CUS-004",
+    "employee_id": "EMP-004",
+    "occurred_on": "2026-11-18",
+    "channel": "email",
+    "reference": "QT-017",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-017; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-016",
+    "customer_id": "CUS-004",
+    "employee_id": "EMP-004",
+    "occurred_on": "2026-11-26",
+    "channel": "email",
+    "reference": "QT-032",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-032; trạng thái hiện tại open."
+  },
+  {
+    "interaction_id": "INT-017",
+    "customer_id": "CUS-004",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-12",
+    "channel": "email",
+    "reference": "TKT-003",
+    "kind": "support",
+    "summary": "Hỏi có xuất hai màn hình không"
+  },
+  {
+    "interaction_id": "INT-018",
+    "customer_id": "CUS-004",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-23",
+    "channel": "email",
+    "reference": "TKT-007",
+    "kind": "support",
+    "summary": "Ổ cắm nóng bất thường"
+  },
+  {
+    "interaction_id": "INT-019",
+    "customer_id": "CUS-005",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-10",
+    "channel": "email",
+    "reference": "QT-009",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-009; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-020",
+    "customer_id": "CUS-005",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-22",
+    "channel": "email",
+    "reference": "QT-021",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-021; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-021",
+    "customer_id": "CUS-005",
+    "employee_id": "EMP-003",
+    "occurred_on": "2026-11-20",
+    "channel": "email",
+    "reference": "QT-033",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-033; trạng thái hiện tại rejected."
+  },
+  {
+    "interaction_id": "INT-022",
+    "customer_id": "CUS-006",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-03",
+    "channel": "chat",
+    "reference": "QT-002",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-002; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-023",
+    "customer_id": "CUS-006",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-17",
+    "channel": "chat",
+    "reference": "QT-016",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-016; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-024",
+    "customer_id": "CUS-006",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-27",
+    "channel": "chat",
+    "reference": "QT-026",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-026; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-025",
+    "customer_id": "CUS-006",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-07",
+    "channel": "chat",
+    "reference": "TKT-001",
+    "kind": "support",
+    "summary": "Chuột không kết nối"
+  },
+  {
+    "interaction_id": "INT-026",
+    "customer_id": "CUS-006",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-12-02",
+    "channel": "chat",
+    "reference": "TKT-012",
+    "kind": "support",
+    "summary": "Hỏi khả năng sạc laptop 100 W"
+  },
+  {
+    "interaction_id": "INT-027",
+    "customer_id": "CUS-007",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-05",
+    "channel": "chat",
+    "reference": "QT-004",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-004; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-028",
+    "customer_id": "CUS-007",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-19",
+    "channel": "chat",
+    "reference": "QT-018",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-018; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-029",
+    "customer_id": "CUS-007",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-29",
+    "channel": "chat",
+    "reference": "QT-028",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-028; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-030",
+    "customer_id": "CUS-008",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-07",
+    "channel": "chat",
+    "reference": "QT-006",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-006; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-031",
+    "customer_id": "CUS-008",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-20",
+    "channel": "chat",
+    "reference": "QT-019",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-019; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-032",
+    "customer_id": "CUS-008",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-30",
+    "channel": "chat",
+    "reference": "QT-030",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-030; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-033",
+    "customer_id": "CUS-008",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-11",
+    "channel": "chat",
+    "reference": "TKT-002",
+    "kind": "support",
+    "summary": "HDMI không lên hình"
+  },
+  {
+    "interaction_id": "INT-034",
+    "customer_id": "CUS-008",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-12-01",
+    "channel": "chat",
+    "reference": "TKT-011",
+    "kind": "support",
+    "summary": "Đã thanh toán, hỏi khi nào xuất kho"
+  },
+  {
+    "interaction_id": "INT-035",
+    "customer_id": "CUS-009",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-09",
+    "channel": "chat",
+    "reference": "QT-008",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-008; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-036",
+    "customer_id": "CUS-009",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-21",
+    "channel": "chat",
+    "reference": "QT-020",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-020; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-037",
+    "customer_id": "CUS-009",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-30",
+    "channel": "chat",
+    "reference": "QT-035",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-035; trạng thái hiện tại open."
+  },
+  {
+    "interaction_id": "INT-038",
+    "customer_id": "CUS-009",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-13",
+    "channel": "chat",
+    "reference": "TKT-004",
+    "kind": "support",
+    "summary": "Cách lắp giá đỡ"
+  },
+  {
+    "interaction_id": "INT-039",
+    "customer_id": "CUS-009",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-27",
+    "channel": "chat",
+    "reference": "TKT-008",
+    "kind": "support",
+    "summary": "Phím Bluetooth ngắt kết nối"
+  },
+  {
+    "interaction_id": "INT-040",
+    "customer_id": "CUS-010",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-11",
+    "channel": "email",
+    "reference": "QT-010",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-010; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-041",
+    "customer_id": "CUS-010",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-23",
+    "channel": "email",
+    "reference": "QT-022",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-022; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-042",
+    "customer_id": "CUS-011",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-13",
+    "channel": "chat",
+    "reference": "QT-012",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-012; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-043",
+    "customer_id": "CUS-011",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-24",
+    "channel": "chat",
+    "reference": "QT-023",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-023; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-044",
+    "customer_id": "CUS-012",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-15",
+    "channel": "chat",
+    "reference": "QT-014",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-014; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-045",
+    "customer_id": "CUS-012",
+    "employee_id": "EMP-005",
+    "occurred_on": "2026-11-25",
+    "channel": "chat",
+    "reference": "QT-024",
+    "kind": "quotation",
+    "summary": "Ghi nhận báo giá QT-024; trạng thái hiện tại accepted."
+  },
+  {
+    "interaction_id": "INT-046",
+    "customer_id": "CUS-012",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-19",
+    "channel": "chat",
+    "reference": "TKT-006",
+    "kind": "support",
+    "summary": "Micro không hoạt động"
+  },
+  {
+    "interaction_id": "INT-047",
+    "customer_id": "CUS-012",
+    "employee_id": "EMP-007",
+    "occurred_on": "2026-11-29",
+    "channel": "chat",
+    "reference": "TKT-009",
+    "kind": "support",
+    "summary": "Yêu cầu đổi dock do nghi lỗi HDMI"
+  }
+]

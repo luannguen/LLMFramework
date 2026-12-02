@@ -4,62 +4,125 @@
     "role": "Giám đốc",
     "department": "Ban điều hành",
     "responsibility": "Duyệt ngoại lệ, chiến lược",
-    "email": "emp-001@example.invalid"
+    "email": "emp-001@novadesk.example.invalid",
+    "name": "Trần Hải Minh",
+    "role_key": "director",
+    "manager_id": null,
+    "joined_on": "2023-03-01",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 100"
   },
   {
     "employee_id": "EMP-002",
     "role": "Trưởng kinh doanh",
     "department": "Kinh doanh",
     "responsibility": "Duyệt báo giá ngoại lệ, dự báo",
-    "email": "emp-002@example.invalid"
+    "email": "emp-002@novadesk.example.invalid",
+    "name": "Nguyễn Thảo Vy",
+    "role_key": "sales_manager",
+    "manager_id": "EMP-001",
+    "joined_on": "2023-04-10",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 101"
   },
   {
     "employee_id": "EMP-003",
     "role": "Chuyên viên B2B A",
     "department": "Kinh doanh",
     "responsibility": "Doanh nghiệp miền Nam",
-    "email": "emp-003@example.invalid"
+    "email": "emp-003@novadesk.example.invalid",
+    "name": "Lê Quốc An",
+    "role_key": "sales",
+    "manager_id": "EMP-002",
+    "joined_on": "2024-01-08",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 102"
   },
   {
     "employee_id": "EMP-004",
     "role": "Chuyên viên B2B B",
     "department": "Kinh doanh",
     "responsibility": "Doanh nghiệp miền Bắc và Trung",
-    "email": "emp-004@example.invalid"
+    "email": "emp-004@novadesk.example.invalid",
+    "name": "Phạm Ngọc Linh",
+    "role_key": "sales",
+    "manager_id": "EMP-002",
+    "joined_on": "2024-03-12",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 103"
   },
   {
     "employee_id": "EMP-005",
     "role": "Chuyên viên bán lẻ",
     "department": "Kinh doanh",
     "responsibility": "Bán lẻ online",
-    "email": "emp-005@example.invalid"
+    "email": "emp-005@novadesk.example.invalid",
+    "name": "Võ Gia Hân",
+    "role_key": "sales",
+    "manager_id": "EMP-002",
+    "joined_on": "2025-01-06",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 104"
   },
   {
     "employee_id": "EMP-006",
     "role": "Điều phối kho",
     "department": "Vận hành",
     "responsibility": "Nhập, giữ, xuất kho",
-    "email": "emp-006@example.invalid"
+    "email": "emp-006@novadesk.example.invalid",
+    "name": "Đặng Minh Khôi",
+    "role_key": "warehouse",
+    "manager_id": "EMP-001",
+    "joined_on": "2023-08-01",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 105"
   },
   {
     "employee_id": "EMP-007",
     "role": "Chuyên viên CSKH",
     "department": "Dịch vụ",
     "responsibility": "Ticket, bảo hành",
-    "email": "emp-007@example.invalid"
+    "email": "emp-007@novadesk.example.invalid",
+    "name": "Bùi Thanh Hà",
+    "role_key": "support",
+    "manager_id": "EMP-001",
+    "joined_on": "2024-06-03",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 106"
   },
   {
     "employee_id": "EMP-008",
     "role": "Kế toán",
     "department": "Tài chính",
     "responsibility": "Đối soát, công nợ",
-    "email": "emp-008@example.invalid"
+    "email": "emp-008@novadesk.example.invalid",
+    "name": "Hoàng Anh Thư",
+    "role_key": "finance",
+    "manager_id": "EMP-001",
+    "joined_on": "2023-05-15",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 107"
   },
   {
     "employee_id": "EMP-009",
     "role": "Marketing",
     "department": "Marketing",
     "responsibility": "Chiến dịch và nội dung",
-    "email": "emp-009@example.invalid"
+    "email": "emp-009@novadesk.example.invalid",
+    "name": "Đỗ Tuấn Kiệt",
+    "role_key": "marketing",
+    "manager_id": "EMP-001",
+    "joined_on": "2025-02-10",
+    "employment_status": "active",
+    "work_location": "TP.HCM",
+    "phone_display": "09xx xxx 108"
   }
 ]
