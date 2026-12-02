@@ -1,0 +1,2641 @@
+NOVADESK OFFICE SOLUTIONS
+SỔ TAY TRI THỨC VÀ HỒ SƠ NGHIỆP VỤ TỔNG HỢP
+Phiên bản 2.0 — dữ liệu chốt đến ngày 02/12/2026
+
+Tài liệu tổng hợp nội dung kinh doanh bằng văn bản tiếng Việt, không chứa mã nguồn, cấu hình JSON/YAML hoặc đáp án kiểm thử. Mã khách hàng, mã đơn hàng, mã sản phẩm và mã chứng từ được giữ khi cần để đối chiếu. Các phần công khai và nội bộ được ghi rõ phạm vi. Đây là bản dành cho người quản trị; chỉ cung cấp nội dung phù hợp quyền truy cập.
+
+
+========================================================================
+1. GIỚI THIỆU CÔNG TY VÀ THÔNG TIN DÀNH CHO KHÁCH HÀNG
+========================================================================
+
+
+NovaDesk Office Solutions
+-------------------------
+
+NovaDesk Office Solutions hoạt động từ năm 2023, chuyên cung cấp thiết bị văn phòng và phụ kiện máy tính cho cá nhân, SME, trung tâm đào tạo và đội CSKH. Sứ mệnh: không gian làm việc hiệu quả, tư vấn đúng nhu cầu, giá minh bạch và hỗ trợ sau bán.
+
+Trụ sở vận hành và kho WH-001 tại TP.HCM. Kênh bán online và nhân viên khách doanh nghiệp (B2B); giao toàn quốc. Giờ làm việc thứ Hai–thứ Bảy 08:30–17:30; nghỉ Chủ nhật. Email kinh doanh sales@novadesk.example.invalid, hỗ trợ support@novadesk.example.invalid. Địa chỉ nhận trực tiếp và số điện thoại chưa công bố. Không bán laptop, máy in, linh kiện hoặc sửa chữa ngoài danh mục.
+
+
+Chính sách giá và báo giá
+-------------------------
+
+Hiệu lực 01/11/2026, thay chính sách giá trước tháng 11. Giá VND là giá thanh toán hàng hóa, không tách VAT. khách cá nhân (B2C) theo giá niêm yết. khách doanh nghiệp (B2B): tổng hàng trước giảm dưới 5 triệu: 0%; từ 5 triệu đến dưới 15 triệu: 5%; từ 15 triệu: 8%. Không cộng dồn. Phí giao theo chính sách giao hàng. Tổng = tổng hàng − giảm + phí giao. Hiệu lực báo giá hết ngày phát hành + 7 ngày. Báo giá không giữ hàng; hết hạn lập mới; ngoại lệ cần duyệt trước phát hành, chưa có ngoại lệ nào được phát hành trong kỳ.
+
+Ví dụ khách doanh nghiệp (B2B) 10 K02 + 10 M02: 9.100.000 đ, giảm 455.000 đ, miễn giao, tổng 8.645.000 đ. khách cá nhân (B2C) cùng giỏ: 9.100.000 đ. Cần thông tin khách, mã sản phẩm, số lượng, khu vực, thời hạn giao và yêu cầu tương thích.
+
+
+Giao hàng và thanh toán
+-----------------------
+
+Phí giao 35.000 đ/đơn toàn quốc; miễn phí nếu tổng hàng trước giảm khách cá nhân (B2C) từ 1.000.000 đ, khách doanh nghiệp (B2B) từ 5.000.000 đ. Dự kiến 2–4 ngày lịch khi tồn sẵn. ngày giao dự kiến (ETA) từng vận đơn ưu tiên hơn thời gian chung, không phải cam kết. Không có tracking khi chưa xuất.
+
+khách cá nhân (B2C) trả đủ trước xuất; khách doanh nghiệp (B2B) công nợ 15 ngày lịch từ ngày chứng từ. Chưa có tài khoản nhận tiền được công bố; không tự suy ra. Hủy đã xác nhận cần nhân viên xử lý; đã xuất chuyển đổi trả. Khách xác thực mới được tra đơn của mình.
+
+
+Đổi trả và bảo hành
+-------------------
+
+Đổi lỗi sản xuất: yêu cầu trong 7 ngày lịch từ ngày giao (ngày giao là ngày 0); cần mã đơn, mô tả và xác minh lỗi; chưa xác nhận không hứa đổi. Trả đổi ý: trong 3 ngày lịch, nguyên niêm phong, đủ phụ kiện; khách chịu phí gửi lại, phí giao ban đầu không hoàn; ngoại lệ cần duyệt. Không nhận trả vì lỗi sử dụng hoặc hư hại do khách, trừ quyền bắt buộc theo quy định thực tế.
+
+Bảo hành tính theo tháng từng mã sản phẩm từ ngày giao, hết hạn ngày tương ứng tháng cuối hoặc cuối tháng nếu không có ngày tương ứng. Loại trừ rơi vỡ, ngấm nước, tự tháo sửa, dùng sai tải. Tiếp nhận kiểm tra 1–3 ngày làm việc; sửa/đổi theo kết quả, chưa có cam kết hoàn tất. Sau duyệt hoàn tiền dự kiến 3–5 ngày làm việc. Khi thiết bị nóng bất thường/khói, ngừng dùng, ngắt nguồn nếu an toàn; không tự sửa. Ticket không chứng minh đã đổi/hoàn/nhập kho.
+
+
+Gọn bàn làm việc — tháng 12
+---------------------------
+
+01–31/12/2026: K02 + M02 + T01 tổng lẻ 1.030.000 đ; W01 + A01 1.280.000 đ; H01 + S01 + C01 1.330.000 đ; đều miễn giao khách cá nhân (B2C). Đây là gợi ý bộ sản phẩm, không phải mã sản phẩm combo, không voucher và không giảm thêm. khách doanh nghiệp (B2B) theo chính sách giá hiện hành. Chiến dịch tháng 11 đã hết 30/11. Kiểm tồn trước đặt.
+
+
+Tư vấn thiết bị theo nhu cầu
+----------------------------
+
+Nhu cầu: Kế toán máy bàn; Món: K01 + M01; Giá lẻ trước giao: 440.000 đ; Điều kiện: USB-A, cụm số.
+
+Nhu cầu: Bàn yên tĩnh; Món: K02 + M02 + T01; Giá lẻ trước giao: 1.030.000 đ; Điều kiện: M02 cần USB-A.
+
+Nhu cầu: Họp; Món: W01 + A01; Giá lẻ trước giao: 1.280.000 đ; Điều kiện: Hai USB-A, quyền camera/mic.
+
+Nhu cầu: Laptop 4K60; Món: H02 + S01; Giá lẻ trước giao: 2.040.000 đ; Điều kiện: DP Alt Mode, một HDMI, ≤15,6 inch/5 kg.
+
+Nhu cầu: Laptop 4K30; Món: H01 + S01 + C01; Giá lẻ trước giao: 1.330.000 đ; Điều kiện: C01 60 W, không xuất hình.
+
+Hỏi hệ điều hành, cổng, số màn, độ phân giải, công suất sạc, kích thước, ngân sách. Không khẳng định tương thích khi thiếu model host.
+
+
+Trung tâm hỗ trợ khách hàng
+---------------------------
+
+Chuẩn bị mã đơn, mã sản phẩm, ngày nhận, triệu chứng, ảnh nếu có, model thiết bị. Không gửi OTP, mật khẩu, thông tin thẻ. Quy trình: xác thực → tiếp nhận → kiểm tra → xác minh điều kiện đổi/bảo hành → thông báo bước tiếp theo. Mục tiêu phản hồi thông thường 4 giờ làm việc, ưu tiên cao 1 giờ; không phải hạn sửa xong. Khói, mùi khét, nóng bất thường: ngừng dùng, ngắt nguồn nếu an toàn; không tự tháo. Đổi lỗi trong 7 ngày sau xác minh, trả đổi ý trong 3 ngày còn niêm phong, bảo hành theo mã sản phẩm. Ticket mở không có nghĩa đã duyệt đổi.
+
+
+Câu hỏi thường gặp
+------------------
+
+USB-C nào cũng xuất HDMI? Không, cần DP Alt Mode. H01 4K30, H02 4K60 đơn màn hình; tối đa 85 W tới host.
+
+M02 có Bluetooth? Không, receiver 2,4 GHz. K02 có Bluetooth và receiver. C01 chỉ USB 2.0 và sạc tối đa 60 W, không xuất hình.
+
+Mua 20 bộ bàn phím chuột? Tính theo chính sách khách doanh nghiệp (B2B) nếu hồ sơ thuộc khách doanh nghiệp (B2B); kiểm mã sản phẩm, số lượng, tồn.
+
+Có hóa đơn VAT? Hồ sơ hiện có chứng từ thương mại, chưa có hóa đơn thuế; chuyển kế toán xác nhận.
+
+Tra đơn? Xác thực và kiểm sở hữu; không cung cấp đơn khách khác. Có bán laptop? Không. Còn hàng? Cần kiểm tồn có thời điểm; không cam kết tồn thời gian thực từ dữ liệu chốt kỳ.
+
+
+Chính sách giá theo thời gian
+-----------------------------
+
+Từ 01/01/2026 đến hết 31/10/2026, khách doanh nghiệp mua từ 5 triệu đồng được giảm 3%, từ 15 triệu đồng được giảm 6%. Khách cá nhân mua theo giá niêm yết. Chính sách này đã được thay thế từ 01/11/2026, không dùng tính giá hiện hành. Chính sách hiện hành áp dụng 5% và 8% ở hai ngưỡng tương ứng.
+
+
+========================================================================
+2. DANH MỤC VÀ HỒ SƠ KỸ THUẬT 14 SẢN PHẨM — CÔNG KHAI
+========================================================================
+
+
+Bàn phím văn phòng KeyLite K01 — ND-K01
+---------------------------------------
+
+Nhóm sản phẩm: Bàn phím. Tình trạng: đang kinh doanh. Giá niêm yết 290.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-001.
+
+Thông số kỹ thuật: 104 phím màng; USB-A có dây 1,5 m; bố cục US; Windows/macOS (phím chức năng có thể khác).
+Kiểu dáng, kích thước và khối lượng: Đen; 440×135×25 mm; 520 g.
+Trong hộp có: Bàn phím, hướng dẫn nhanh.
+Khả năng tương thích: Windows 10/11, macOS qua USB-A.
+Nhu cầu sử dụng và giới hạn: Gõ văn bản, kế toán, máy bàn; không có Bluetooth hay đèn nền.
+
+Hướng dẫn lắp đặt: Cắm USB-A, kiểm tra bố cục US trong hệ điều hành.
+Khắc phục sự cố: Thử cổng khác, kiểm bố cục; không tháo phím bằng vật sắc.
+Bảo quản và lưu ý: Không chống nước; rút USB trước khi lau.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Bàn phím không dây KeyDuo K02 — ND-K02
+--------------------------------------
+
+Nhóm sản phẩm: Bàn phím. Tình trạng: đang kinh doanh. Giá niêm yết 590.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-002.
+
+Thông số kỹ thuật: 84 phím; Bluetooth 5.0 và USB receiver 2,4 GHz; 2 pin AAA; tối đa 2 thiết bị Bluetooth.
+Kiểu dáng, kích thước và khối lượng: Xám đậm; 315×125×24 mm; 420 g.
+Trong hộp có: Bàn phím, receiver USB-A, hướng dẫn; không kèm pin.
+Khả năng tương thích: Bluetooth HID hoặc USB-A; Windows 10/11, macOS.
+Nhu cầu sử dụng và giới hạn: Laptop và bàn nhỏ; không có cổng USB có dây để truyền dữ liệu.
+
+Hướng dẫn lắp đặt: Lắp 2 AAA đúng cực; chọn Bluetooth hoặc 2,4 GHz; ghép qua cài đặt Bluetooth.
+Khắc phục sự cố: Mất kết nối: thử pin mới, ghép lại; thử receiver để phân biệt lỗi Bluetooth.
+Bảo quản và lưu ý: Không sạc qua USB; không dùng pin rò rỉ.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Chuột văn phòng Click M01 — ND-M01
+----------------------------------
+
+Nhóm sản phẩm: Chuột. Tình trạng: đang kinh doanh. Giá niêm yết 150.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-003.
+
+Thông số kỹ thuật: USB-A có dây; 1000 DPI; 3 nút; 1,5 m.
+Kiểu dáng, kích thước và khối lượng: Đen; 112×63×38 mm; 82 g.
+Trong hộp có: Chuột có dây, hướng dẫn.
+Khả năng tương thích: USB-A host; Windows/macOS.
+Nhu cầu sử dụng và giới hạn: Máy bàn và trường học; không cần pin.
+
+Hướng dẫn lắp đặt: Cắm USB, đặt trên bề mặt phẳng.
+Khắc phục sự cố: Thử cổng khác, bàn di chuột, kiểm dây.
+Bảo quản và lưu ý: Rút USB khi vệ sinh; không kéo dây.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Chuột Silent M02 — ND-M02
+-------------------------
+
+Nhóm sản phẩm: Chuột. Tình trạng: đang kinh doanh. Giá niêm yết 320.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-004.
+
+Thông số kỹ thuật: USB receiver 2,4 GHz; 800/1200/1600 DPI; 1 pin AA; nút nhấn giảm tiếng.
+Kiểu dáng, kích thước và khối lượng: Xám; 105×62×37 mm; 70 g chưa pin.
+Trong hộp có: Chuột, receiver USB-A; không kèm pin AA.
+Khả năng tương thích: USB-A host; không Bluetooth.
+Nhu cầu sử dụng và giới hạn: Văn phòng yên tĩnh; không hỗ trợ Bluetooth.
+
+Hướng dẫn lắp đặt: Lắp 1 AA, bật chuột, cắm receiver; chọn DPI.
+Khắc phục sự cố: Kiểm công tắc, pin, receiver đúng bộ, thử cổng khác.
+Bảo quản và lưu ý: Tháo pin nếu không dùng dài ngày.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Hub USB-C Connect H01 — ND-H01
+------------------------------
+
+Nhóm sản phẩm: Kết nối. Tình trạng: đang kinh doanh. Giá niêm yết 690.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-005.
+
+Thông số kỹ thuật: USB-C host; HDMI 4K 30 Hz; 2 USB-A 5 Gbps; USB-C PD input tối đa 100 W, tối đa 85 W tới host; không kèm sạc.
+Kiểu dáng, kích thước và khối lượng: Xám bạc; 95×30×12 mm; cáp host 15 cm; 48 g.
+Trong hộp có: Hub, hướng dẫn; không kèm sạc hoặc HDMI.
+Khả năng tương thích: USB-C host; HDMI cần DP Alt Mode; sạc cần host nhận PD.
+Nhu cầu sử dụng và giới hạn: Laptop có USB-C hỗ trợ DisplayPort Alt Mode để xuất hình; cổng PD không truyền dữ liệu.
+
+Hướng dẫn lắp đặt: Gắn hub, HDMI, chọn nguồn màn hình, gắn sạc PD khi cần.
+Khắc phục sự cố: Kiểm DP Alt Mode, cáp/màn, chọn 4K30; sạc không đủ: kiểm sạc/cáp/host, tối đa 85 W.
+Bảo quản và lưu ý: Không dùng C01 xuất hình; 100 W input không đồng nghĩa 100 W tới host.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Dock USB-C Connect Pro H02 — ND-H02
+-----------------------------------
+
+Nhóm sản phẩm: Kết nối. Tình trạng: đang kinh doanh. Giá niêm yết 1.590.000 đồng. Bảo hành 24 tháng từ ngày giao hàng. Mã hàng nội bộ ND-006.
+
+Thông số kỹ thuật: HDMI 4K 60 Hz đơn màn hình; Ethernet 1 Gbps; 3 USB-A 5 Gbps; USB-C PD input tối đa 100 W, tối đa 85 W tới host; không kèm sạc.
+Kiểu dáng, kích thước và khối lượng: Xám bạc; 125×48×16 mm; 105 g; cáp host 20 cm.
+Trong hộp có: Dock, hướng dẫn; không kèm nguồn, HDMI, Ethernet cable.
+Khả năng tương thích: USB-C DP Alt Mode; 4K60 cần host, màn, cáp phù hợp.
+Nhu cầu sử dụng và giới hạn: Cần host hỗ trợ DP Alt Mode; không cam kết hai màn hình độc lập, chỉ một HDMI.
+
+Hướng dẫn lắp đặt: Gắn dock, HDMI và LAN; cấp PD nếu cần.
+Khắc phục sự cố: Thử 1080p rồi 4K60, kiểm cáp và mạng nếu LAN không nhận.
+Bảo quản và lưu ý: Ngừng dùng nếu nóng bất thường; tối đa 85 W tới host.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Cáp USB-C Power C01 — ND-C01
+----------------------------
+
+Nhóm sản phẩm: Kết nối. Tình trạng: đang kinh doanh. Giá niêm yết 190.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-007.
+
+Thông số kỹ thuật: USB-C hai đầu; 1 m; PD tối đa 60 W; USB 2.0 480 Mbps.
+Kiểu dáng, kích thước và khối lượng: Đen; 1 m; 28 g.
+Trong hộp có: Một cáp USB-C hai đầu.
+Khả năng tương thích: USB-C tương thích; USB 2.0; tối đa 60 W.
+Nhu cầu sử dụng và giới hạn: Sạc và đồng bộ cơ bản; không xuất hình, không dùng cho nhu cầu 100 W.
+
+Hướng dẫn lắp đặt: Cắm hai đầu, dùng nguồn phù hợp.
+Khắc phục sự cố: Kiểm sạc, thiết bị, cổng và giới hạn 60 W.
+Bảo quản và lưu ý: Không dùng nếu vỏ rách; không dùng xuất hình.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Webcam Meet W01 — ND-W01
+------------------------
+
+Nhóm sản phẩm: Họp trực tuyến. Tình trạng: đang kinh doanh. Giá niêm yết 790.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-008.
+
+Thông số kỹ thuật: 1080p 30 fps; USB-A; mic đơn; nắp che cơ học; UVC.
+Kiểu dáng, kích thước và khối lượng: Đen; 82×32×45 mm; 95 g; dây 1,5 m.
+Trong hộp có: Webcam, nắp che, hướng dẫn.
+Khả năng tương thích: USB-A UVC; ứng dụng cần quyền camera/mic.
+Nhu cầu sử dụng và giới hạn: Họp online; không có autofocus, khoảng cách khuyến nghị 0,6–1,5 m.
+
+Hướng dẫn lắp đặt: Mở nắp, chọn camera, đặt cách 0,6–1,5 m.
+Khắc phục sự cố: Kiểm quyền, nắp, ứng dụng đang giữ camera; ánh sáng/khoảng cách.
+Bảo quản và lưu ý: Lau thấu kính bằng khăn mềm.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Tai nghe Call A01 — ND-A01
+--------------------------
+
+Nhóm sản phẩm: Họp trực tuyến. Tình trạng: đang kinh doanh. Giá niêm yết 490.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-009.
+
+Thông số kỹ thuật: USB-A; stereo; mic cần gạt; nút mute và âm lượng trên dây.
+Kiểu dáng, kích thước và khối lượng: Đen; 160×180×60 mm; 145 g; dây 1,8 m.
+Trong hộp có: Tai nghe, hướng dẫn.
+Khả năng tương thích: USB-A, USB audio.
+Nhu cầu sử dụng và giới hạn: CSKH và họp; không Bluetooth, không chống ồn chủ động ANC.
+
+Hướng dẫn lắp đặt: Chọn input/output USB headset; bỏ mute.
+Khắc phục sự cố: Kiểm mute, quyền mic, chọn thiết bị, thử cổng.
+Bảo quản và lưu ý: Vệ sinh đệm khô; không uốn cần mic quá giới hạn.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Giá đỡ laptop Lift S01 — ND-S01
+-------------------------------
+
+Nhóm sản phẩm: Công thái học. Tình trạng: đang kinh doanh. Giá niêm yết 450.000 đồng. Bảo hành 6 tháng từ ngày giao hàng. Mã hàng nội bộ ND-010.
+
+Thông số kỹ thuật: Nhôm; laptop 11–15,6 inch; tải tối đa 5 kg; điều chỉnh 6 nấc.
+Kiểu dáng, kích thước và khối lượng: Bạc; gập 240×45×15 mm; 300 g.
+Trong hộp có: Giá đỡ, túi đựng.
+Khả năng tương thích: Laptop 11–15,6 inch, tối đa 5 kg.
+Nhu cầu sử dụng và giới hạn: Dùng cùng bàn phím/chuột rời; không dành cho máy trên 15,6 inch.
+
+Hướng dẫn lắp đặt: Chọn nấc đối xứng, mặt phẳng, kiểm chốt.
+Khắc phục sự cố: Hạ máy nếu chao; kiểm hai bên cùng nấc.
+Bảo quản và lưu ý: Không chỉnh nấc khi máy trên giá.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Ổ cắm bàn Desk P01 — ND-P01
+---------------------------
+
+Nhóm sản phẩm: Nguồn điện. Tình trạng: đang kinh doanh. Giá niêm yết 390.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-011.
+
+Thông số kỹ thuật: 4 ổ AC; dây 2 m; tải tổng định mức 2500 W ở 250 V; công tắc; không có USB.
+Kiểu dáng, kích thước và khối lượng: Trắng; 250×55×32 mm; dây 2 m.
+Trong hộp có: Ổ cắm 4 AC, hướng dẫn.
+Khả năng tương thích: Thiết bị phù hợp nhãn tải; nơi khô ráo.
+Nhu cầu sử dụng và giới hạn: Dùng thiết bị văn phòng trong giới hạn tải; không nối tiếp ổ cắm, không tuyên bố chống sét.
+
+Hướng dẫn lắp đặt: Đặt thoáng, không nối tiếp ổ.
+Khắc phục sự cố: Nóng, khói, mùi khét: ngừng dùng, ngắt nguồn nếu an toàn; chuyển kỹ thuật.
+Bảo quản và lưu ý: Không dùng khi ẩm/dây hỏng; không tuyên bố chống sét.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Đèn bàn Focus L01 — ND-L01
+--------------------------
+
+Nhóm sản phẩm: Công thái học. Tình trạng: đang kinh doanh. Giá niêm yết 650.000 đồng. Bảo hành 12 tháng từ ngày giao hàng. Mã hàng nội bộ ND-012.
+
+Thông số kỹ thuật: LED 8 W; 3 mức nhiệt màu; điều chỉnh độ sáng; adapter đi kèm.
+Kiểu dáng, kích thước và khối lượng: Trắng; đế 160×110 mm; cao tối đa 380 mm.
+Trong hộp có: Đèn, adapter, hướng dẫn.
+Khả năng tương thích: Adapter đi kèm, mặt phẳng khô.
+Nhu cầu sử dụng và giới hạn: Bàn học và văn phòng; không phải thiết bị y tế.
+
+Hướng dẫn lắp đặt: Gắn adapter, bật, chọn độ sáng/nhiệt màu.
+Khắc phục sự cố: Kiểm nguồn, công tắc; ngừng dùng nếu nóng/mùi khét.
+Bảo quản và lưu ý: Không tự sửa, không dùng adapter không rõ tương thích.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Túi laptop Carry B01 — ND-B01
+-----------------------------
+
+Nhóm sản phẩm: Phụ kiện. Tình trạng: đang kinh doanh. Giá niêm yết 340.000 đồng. Bảo hành 6 tháng từ ngày giao hàng. Mã hàng nội bộ ND-013.
+
+Thông số kỹ thuật: Máy 13–14 inch; vải polyester; ngăn phụ; kích thước trong 34×25×2,5 cm.
+Kiểu dáng, kích thước và khối lượng: Xám; trong 34×25×2,5 cm; 220 g.
+Trong hộp có: Túi laptop.
+Khả năng tương thích: Đo cả chiều dài, rộng, dày máy; 13–14 inch định hướng.
+Nhu cầu sử dụng và giới hạn: Chống bám bụi, hạn chế nước bắn; không chống nước ngâm.
+
+Hướng dẫn lắp đặt: Đặt máy đã tắt/ngủ đúng cỡ; đóng khóa nhẹ.
+Khắc phục sự cố: Không ép khóa; kiểm kích thước máy và phụ kiện.
+Bảo quản và lưu ý: Không ngâm nước có máy.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+Bàn di chuột DeskMat T01 — ND-T01
+---------------------------------
+
+Nhóm sản phẩm: Phụ kiện. Tình trạng: đang kinh doanh. Giá niêm yết 120.000 đồng. Bảo hành 3 tháng từ ngày giao hàng. Mã hàng nội bộ ND-014.
+
+Thông số kỹ thuật: 600×300×3 mm; vải và cao su; màu xám.
+Kiểu dáng, kích thước và khối lượng: Xám; 600×300×3 mm; 260 g.
+Trong hộp có: Bàn di chuột.
+Khả năng tương thích: Bàn phẳng có vùng trống 600×300 mm.
+Nhu cầu sử dụng và giới hạn: Dùng bàn phẳng; vệ sinh bằng khăn ẩm.
+
+Hướng dẫn lắp đặt: Trải phẳng trên bàn sạch.
+Khắc phục sự cố: Vệ sinh mặt, kiểm cảm biến, thử mặt khác.
+Bảo quản và lưu ý: Lau ẩm, phơi phẳng, không sấy nóng.
+Xuất xứ: chưa xác minh. Chứng nhận: chưa có hồ sơ chứng nhận. Hồ sơ kỹ thuật phiên bản 1.1.
+
+
+========================================================================
+3. CƠ CẤU TỔ CHỨC VÀ HỒ SƠ NHÂN SỰ — GIỚI HẠN GIÁM ĐỐC
+========================================================================
+
+Phạm vi xem hồ sơ nhân sự: giám đốc. Không có hồ sơ lương, căn cước hoặc tài khoản cá nhân. Không có người duyệt độc lập cho hồ sơ do giám đốc lập; không được tự duyệt.
+
+
+Trần Hải Minh — Giám đốc
+------------------------
+
+Mã nhân viên EMP-001. Thuộc Ban điều hành, làm việc tại TP.HCM, vào công ty ngày 01/03/2023, hiện đang làm việc. Quản lý trực tiếp: không có cấp quản lý trực tiếp trong danh bạ. Nhiệm vụ: Duyệt ngoại lệ, chiến lược. Liên hệ emp-001@novadesk.example.invalid; điện thoại 09xx xxx 100 (đã che).
+
+
+Nguyễn Thảo Vy — Trưởng kinh doanh
+----------------------------------
+
+Mã nhân viên EMP-002. Thuộc Kinh doanh, làm việc tại TP.HCM, vào công ty ngày 10/04/2023, hiện đang làm việc. Quản lý trực tiếp: Trần Hải Minh (Giám đốc). Nhiệm vụ: Duyệt báo giá ngoại lệ, dự báo. Liên hệ emp-002@novadesk.example.invalid; điện thoại 09xx xxx 101 (đã che).
+
+
+Lê Quốc An — Chuyên viên B2B A
+------------------------------
+
+Mã nhân viên EMP-003. Thuộc Kinh doanh, làm việc tại TP.HCM, vào công ty ngày 08/01/2024, hiện đang làm việc. Quản lý trực tiếp: Nguyễn Thảo Vy (Trưởng kinh doanh). Nhiệm vụ: Doanh nghiệp miền Nam. Liên hệ emp-003@novadesk.example.invalid; điện thoại 09xx xxx 102 (đã che).
+
+
+Phạm Ngọc Linh — Chuyên viên B2B B
+----------------------------------
+
+Mã nhân viên EMP-004. Thuộc Kinh doanh, làm việc tại TP.HCM, vào công ty ngày 12/03/2024, hiện đang làm việc. Quản lý trực tiếp: Nguyễn Thảo Vy (Trưởng kinh doanh). Nhiệm vụ: Doanh nghiệp miền Bắc và Trung. Liên hệ emp-004@novadesk.example.invalid; điện thoại 09xx xxx 103 (đã che).
+
+
+Võ Gia Hân — Chuyên viên bán lẻ
+-------------------------------
+
+Mã nhân viên EMP-005. Thuộc Kinh doanh, làm việc tại TP.HCM, vào công ty ngày 06/01/2025, hiện đang làm việc. Quản lý trực tiếp: Nguyễn Thảo Vy (Trưởng kinh doanh). Nhiệm vụ: Bán lẻ online. Liên hệ emp-005@novadesk.example.invalid; điện thoại 09xx xxx 104 (đã che).
+
+
+Đặng Minh Khôi — Điều phối kho
+------------------------------
+
+Mã nhân viên EMP-006. Thuộc Vận hành, làm việc tại TP.HCM, vào công ty ngày 01/08/2023, hiện đang làm việc. Quản lý trực tiếp: Trần Hải Minh (Giám đốc). Nhiệm vụ: Nhập, giữ, xuất kho. Liên hệ emp-006@novadesk.example.invalid; điện thoại 09xx xxx 105 (đã che).
+
+
+Bùi Thanh Hà — Chuyên viên CSKH
+-------------------------------
+
+Mã nhân viên EMP-007. Thuộc Dịch vụ, làm việc tại TP.HCM, vào công ty ngày 03/06/2024, hiện đang làm việc. Quản lý trực tiếp: Trần Hải Minh (Giám đốc). Nhiệm vụ: Ticket, bảo hành. Liên hệ emp-007@novadesk.example.invalid; điện thoại 09xx xxx 106 (đã che).
+
+
+Hoàng Anh Thư — Kế toán
+-----------------------
+
+Mã nhân viên EMP-008. Thuộc Tài chính, làm việc tại TP.HCM, vào công ty ngày 15/05/2023, hiện đang làm việc. Quản lý trực tiếp: Trần Hải Minh (Giám đốc). Nhiệm vụ: Đối soát, công nợ. Liên hệ emp-008@novadesk.example.invalid; điện thoại 09xx xxx 107 (đã che).
+
+
+Đỗ Tuấn Kiệt — Marketing
+------------------------
+
+Mã nhân viên EMP-009. Thuộc Marketing, làm việc tại TP.HCM, vào công ty ngày 10/02/2025, hiện đang làm việc. Quản lý trực tiếp: Trần Hải Minh (Giám đốc). Nhiệm vụ: Chiến dịch và nội dung. Liên hệ emp-009@novadesk.example.invalid; điện thoại 09xx xxx 108 (đã che).
+
+
+========================================================================
+4. HỒ SƠ QUẢN LÝ KHÁCH HÀNG VÀ LỊCH SỬ TƯƠNG TÁC — NỘI BỘ
+========================================================================
+
+Phạm vi xem: nhân viên kinh doanh được giao khách, trưởng phòng kinh doanh và giám đốc. Không cấp nguyên văn ghi chú CRM cho khách hàng, kho hoặc marketing.
+
+
+An Gia Studio — CUS-001
+-----------------------
+
+Phân khúc: doanh nghiệp. Tên đơn vị: Công ty TNHH An Gia Studio. Lĩnh vực: Thiết kế nội thất. Hồ sơ mở ngày 12/08/2025, hiện đang hoạt động.
+Người liên hệ: Nguyễn Khánh An, Quản lý mua hàng. Email: customer001@example.invalid. Điện thoại: 09xx xxx 201 (đã che). Khu vực giao nhận: Quận 3, TP.HCM; Văn phòng A, tầng 3. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Mã đối soát nội bộ BILL-001. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: email. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Lê Quốc An (Chuyên viên B2B A). Điều khoản thanh toán: công nợ 15 ngày kể từ chứng từ.
+
+Nhu cầu: 18–25 chỗ ngồi, thiết bị đồng bộ.
+Ghi chú chăm sóc: Mua theo đợt mở rộng; yêu cầu báo giá ghi rõ hạn.
+
+Tổng số báo giá 4, số đơn 3, giá trị các đơn không hủy 19.909.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 0, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-001 (02/11/2026, đã chấp nhận, 7.809.000 đồng); QT-011 (12/11/2026, đã chấp nhận, 3.455.000 đồng); QT-025 (26/11/2026, đã chấp nhận, 8.645.000 đồng); QT-031 (15/11/2026, hết hiệu lực, 6.042.000 đồng).
+
+Lịch sử đơn hàng: ORD-001 (02/11/2026, đã giao thành công, 7.809.000 đồng); ORD-011 (12/11/2026, đã giao thành công, 3.455.000 đồng); ORD-025 (26/11/2026, đã giao thành công, 8.645.000 đồng).
+
+Nhật ký liên hệ:
+
+• 02/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-001; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-001; INT-001).
+
+• 12/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-011; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-011; INT-002).
+
+• 15/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-031; trạng thái hiện tại hết hiệu lực. (tham chiếu QT-031; INT-004).
+
+• 26/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-025; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-025; INT-003).
+
+
+Mộc Lam Design — CUS-002
+------------------------
+
+Phân khúc: doanh nghiệp. Tên đơn vị: Công ty TNHH Mộc Lam Design. Lĩnh vực: Thiết kế đồ họa. Hồ sơ mở ngày 04/11/2025, hiện đang hoạt động.
+Người liên hệ: Trần Gia Bảo, Trưởng vận hành. Email: customer002@example.invalid. Điện thoại: 09xx xxx 202 (đã che). Khu vực giao nhận: Quận 7, TP.HCM; Khối B, tầng 2. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Mã đối soát nội bộ BILL-002. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: email. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Lê Quốc An (Chuyên viên B2B A). Điều khoản thanh toán: công nợ 15 ngày kể từ chứng từ.
+
+Nhu cầu: Laptop, họp online, xuất 4K.
+Ghi chú chăm sóc: Đang chờ số chỗ ngồi đợt tháng 12; ORD-027 giao chậm.
+
+Tổng số báo giá 4, số đơn 3, giá trị các đơn không hủy 19.304.000 đồng. Công nợ theo chứng từ 3.648.000 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 1, chưa xử lý xong 1.
+
+Lịch sử báo giá: QT-003 (04/11/2026, đã chấp nhận, 6.935.000 đồng); QT-013 (14/11/2026, đã chấp nhận, 5.073.000 đồng); QT-027 (28/11/2026, đã chấp nhận, 7.296.000 đồng); QT-034 (30/11/2026, đang mở, 11.856.000 đồng).
+
+Lịch sử đơn hàng: ORD-003 (04/11/2026, đã giao thành công, 6.935.000 đồng); ORD-013 (14/11/2026, đã giao thành công, 5.073.000 đồng); ORD-027 (28/11/2026, đã xuất kho, đang giao, 7.296.000 đồng).
+
+Yêu cầu hỗ trợ: Đơn đang vận chuyển, hỏi ETA (TKT-010, đang xử lý).
+
+Nhật ký liên hệ:
+
+• 04/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-003; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-003; INT-005).
+
+• 14/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-013; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-013; INT-006).
+
+• 28/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-027; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-027; INT-007).
+
+• 30/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-034; trạng thái hiện tại đang mở. (tham chiếu QT-034; INT-008).
+
+• 01/12/2026 — Bùi Thanh Hà qua email: Đơn đang vận chuyển, hỏi ngày giao dự kiến (ETA) (tham chiếu TKT-010; INT-009).
+
+
+Sao Mai Training — CUS-003
+--------------------------
+
+Phân khúc: doanh nghiệp. Tên đơn vị: Công ty TNHH Sao Mai Training. Lĩnh vực: Đào tạo kỹ năng. Hồ sơ mở ngày 15/09/2025, hiện đang hoạt động.
+Người liên hệ: Phạm Thu Ngân, Điều phối đào tạo. Email: customer003@example.invalid. Điện thoại: 09xx xxx 203 (đã che). Khu vực giao nhận: Hải Châu, Đà Nẵng; Phòng tiếp nhận tầng 1. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Mã đối soát nội bộ BILL-003. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: email. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Phạm Ngọc Linh (Chuyên viên B2B B). Điều khoản thanh toán: công nợ 15 ngày kể từ chứng từ.
+
+Nhu cầu: Phòng học 20–40 chỗ, thiết bị có dây.
+Ghi chú chăm sóc: ORD-005 quá hạn, ORD-015 đến hạn; không tự khóa khách.
+
+Tổng số báo giá 3, số đơn 3, giá trị các đơn không hủy 26.715.000 đồng. Công nợ theo chứng từ 14.598.000 đồng, trong đó quá hạn 7.682.000 đồng. Yêu cầu hỗ trợ 1, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-005 (06/11/2026, đã chấp nhận, 15.364.000 đồng); QT-015 (16/11/2026, đã chấp nhận, 6.916.000 đồng); QT-029 (29/11/2026, đã chấp nhận, 4.435.000 đồng).
+
+Lịch sử đơn hàng: ORD-005 (06/11/2026, đã giao thành công, 15.364.000 đồng); ORD-015 (16/11/2026, đã giao thành công, 6.916.000 đồng); ORD-029 (29/11/2026, đã xác nhận, 4.435.000 đồng).
+
+Yêu cầu hỗ trợ: Webcam không nhận trên một máy (TKT-005, đã xử lý).
+
+Nhật ký liên hệ:
+
+• 06/11/2026 — Phạm Ngọc Linh qua email: Ghi nhận báo giá báo giá-005; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-005; INT-010).
+
+• 16/11/2026 — Phạm Ngọc Linh qua email: Ghi nhận báo giá báo giá-015; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-015; INT-011).
+
+• 19/11/2026 — Bùi Thanh Hà qua email: Webcam không nhận trên một máy (tham chiếu TKT-005; INT-013).
+
+• 29/11/2026 — Phạm Ngọc Linh qua email: Ghi nhận báo giá báo giá-029; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-029; INT-012).
+
+
+Bình Minh Office — CUS-004
+--------------------------
+
+Phân khúc: doanh nghiệp. Tên đơn vị: Công ty TNHH Bình Minh Office. Lĩnh vực: Dịch vụ văn phòng. Hồ sơ mở ngày 21/07/2025, hiện đang hoạt động.
+Người liên hệ: Lê Đức Huy, Trưởng hành chính. Email: customer004@example.invalid. Điện thoại: 09xx xxx 204 (đã che). Khu vực giao nhận: Cầu Giấy, Hà Nội; Văn phòng C, tầng 5. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Mã đối soát nội bộ BILL-004. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: email. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Phạm Ngọc Linh (Chuyên viên B2B B). Điều khoản thanh toán: công nợ 15 ngày kể từ chứng từ.
+
+Nhu cầu: Dock, họp, ổ cắm.
+Ghi chú chăm sóc: Theo dõi QT-032 bổ sung bàn phím/chuột.
+
+Tổng số báo giá 3, số đơn 2, giá trị các đơn không hủy 28.522.000 đồng. Công nợ theo chứng từ 4.693.000 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 2, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-007 (08/11/2026, đã chấp nhận, 19.136.000 đồng); QT-017 (18/11/2026, đã chấp nhận, 9.386.000 đồng); QT-032 (26/11/2026, đang mở, 6.270.000 đồng).
+
+Lịch sử đơn hàng: ORD-007 (08/11/2026, đã giao thành công, 19.136.000 đồng); ORD-017 (18/11/2026, đã giao thành công, 9.386.000 đồng).
+
+Yêu cầu hỗ trợ: Hỏi có xuất hai màn hình không (TKT-003, đã xử lý); Ổ cắm nóng bất thường (TKT-007, đã xử lý).
+
+Nhật ký liên hệ:
+
+• 08/11/2026 — Phạm Ngọc Linh qua email: Ghi nhận báo giá báo giá-007; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-007; INT-014).
+
+• 12/11/2026 — Bùi Thanh Hà qua email: Hỏi có xuất hai màn hình không (tham chiếu TKT-003; INT-017).
+
+• 18/11/2026 — Phạm Ngọc Linh qua email: Ghi nhận báo giá báo giá-017; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-017; INT-015).
+
+• 23/11/2026 — Bùi Thanh Hà qua email: Ổ cắm nóng bất thường (tham chiếu TKT-007; INT-018).
+
+• 26/11/2026 — Phạm Ngọc Linh qua email: Ghi nhận báo giá báo giá-032; trạng thái hiện tại đang mở. (tham chiếu QT-032; INT-016).
+
+
+Cửu Long Media — CUS-005
+------------------------
+
+Phân khúc: doanh nghiệp. Tên đơn vị: Công ty TNHH Cửu Long Media. Lĩnh vực: Truyền thông. Hồ sơ mở ngày 03/02/2026, hiện đang hoạt động.
+Người liên hệ: Võ Hoàng Phúc, Quản lý dự án. Email: customer005@example.invalid. Điện thoại: 09xx xxx 205 (đã che). Khu vực giao nhận: Ninh Kiều, Cần Thơ; Khu làm việc D, tầng 2. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Mã đối soát nội bộ BILL-005. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: email. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Lê Quốc An (Chuyên viên B2B A). Điều khoản thanh toán: công nợ 15 ngày kể từ chứng từ.
+
+Nhu cầu: Webcam và tai nghe đội nội dung.
+Ghi chú chăm sóc: QT-033 từ chối vì chưa có ngân sách; không tự gửi lại.
+
+Tổng số báo giá 3, số đơn 2, giá trị các đơn không hủy 14.221.500 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 0, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-009 (10/11/2026, đã chấp nhận, 9.357.500 đồng); QT-021 (22/11/2026, đã chấp nhận, 4.864.000 đồng); QT-033 (20/11/2026, đã từ chối, 14.536.000 đồng).
+
+Lịch sử đơn hàng: ORD-009 (10/11/2026, đã giao thành công, 9.357.500 đồng); ORD-021 (22/11/2026, đã giao thành công, 4.864.000 đồng).
+
+Nhật ký liên hệ:
+
+• 10/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-009; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-009; INT-019).
+
+• 20/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-033; trạng thái hiện tại đã từ chối. (tham chiếu QT-033; INT-021).
+
+• 22/11/2026 — Lê Quốc An qua email: Ghi nhận báo giá báo giá-021; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-021; INT-020).
+
+
+Đỗ Minh Quân — CUS-006
+----------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Làm việc từ xa. Hồ sơ mở ngày 03/11/2026, hiện đang hoạt động.
+Người liên hệ: Đỗ Minh Quân, Người mua. Email: customer006@example.invalid. Điện thoại: 09xx xxx 206 (đã che). Khu vực giao nhận: Tân Bình, TP.HCM; Điểm nhận A. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: tin nhắn. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Bàn tại nhà, chuột yên tĩnh, hub.
+Ghi chú chăm sóc: Hỏi khả năng sạc 100 W qua H01; chưa biết model laptop.
+
+Tổng số báo giá 3, số đơn 3, giá trị các đơn không hủy 2.090.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 2, chưa xử lý xong 1.
+
+Lịch sử báo giá: QT-002 (03/11/2026, đã chấp nhận, 475.000 đồng); QT-016 (17/11/2026, đã chấp nhận, 475.000 đồng); QT-026 (27/11/2026, đã chấp nhận, 1.140.000 đồng).
+
+Lịch sử đơn hàng: ORD-002 (03/11/2026, đã giao thành công, 475.000 đồng); ORD-016 (17/11/2026, đã giao thành công, 475.000 đồng); ORD-026 (27/11/2026, đã giao thành công, 1.140.000 đồng).
+
+Yêu cầu hỗ trợ: Chuột không kết nối (TKT-001, đã xử lý); Hỏi khả năng sạc laptop 100 W (TKT-012, đang mở).
+
+Nhật ký liên hệ:
+
+• 03/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-002; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-002; INT-022).
+
+• 07/11/2026 — Bùi Thanh Hà qua tin nhắn: Chuột không kết nối (tham chiếu TKT-001; INT-025).
+
+• 17/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-016; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-016; INT-023).
+
+• 27/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-026; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-026; INT-024).
+
+• 02/12/2026 — Bùi Thanh Hà qua tin nhắn: Hỏi khả năng sạc laptop 100 W (tham chiếu TKT-012; INT-026).
+
+
+Nguyễn Mai Anh — CUS-007
+------------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Nhân viên văn phòng. Hồ sơ mở ngày 05/11/2026, hiện đang hoạt động.
+Người liên hệ: Nguyễn Mai Anh, Người mua. Email: customer007@example.invalid. Điện thoại: 09xx xxx 207 (đã che). Khu vực giao nhận: Thanh Xuân, Hà Nội; Điểm nhận B. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: tin nhắn. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Bàn phím gọn, chuột không dây, dock.
+Ghi chú chăm sóc: Cần liên hệ trước khi giao.
+
+Tổng số báo giá 3, số đơn 3, giá trị các đơn không hủy 3.575.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 0, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-004 (05/11/2026, đã chấp nhận, 945.000 đồng); QT-018 (19/11/2026, đã chấp nhận, 1.590.000 đồng); QT-028 (29/11/2026, đã chấp nhận, 1.040.000 đồng).
+
+Lịch sử đơn hàng: ORD-004 (05/11/2026, đã giao thành công, 945.000 đồng); ORD-018 (19/11/2026, đã giao thành công, 1.590.000 đồng); ORD-028 (29/11/2026, đã xuất kho, đang giao, 1.040.000 đồng).
+
+Nhật ký liên hệ:
+
+• 05/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-004; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-004; INT-027).
+
+• 19/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-018; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-018; INT-028).
+
+• 29/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-028; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-028; INT-029).
+
+
+Trần Nhật Nam — CUS-008
+-----------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Kỹ thuật phần mềm. Hồ sơ mở ngày 07/11/2026, hiện đang hoạt động.
+Người liên hệ: Trần Nhật Nam, Người mua. Email: customer008@example.invalid. Điện thoại: 09xx xxx 208 (đã che). Khu vực giao nhận: Sơn Trà, Đà Nẵng; Điểm nhận C. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: tin nhắn. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Laptop USB-C, màn ngoài, webcam.
+Ghi chú chăm sóc: ORD-030 trả đủ chưa xuất; từng gặp host không có DP Alt Mode.
+
+Tổng số báo giá 3, số đơn 3, giá trị các đơn không hủy 4.365.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 2, chưa xử lý xong 1.
+
+Lịch sử báo giá: QT-006 (07/11/2026, đã chấp nhận, 915.000 đồng); QT-019 (20/11/2026, đã chấp nhận, 1.070.000 đồng); QT-030 (30/11/2026, đã chấp nhận, 2.380.000 đồng).
+
+Lịch sử đơn hàng: ORD-006 (07/11/2026, đã giao thành công, 915.000 đồng); ORD-019 (20/11/2026, đã giao thành công, 1.070.000 đồng); ORD-030 (30/11/2026, đã xác nhận, 2.380.000 đồng).
+
+Yêu cầu hỗ trợ: HDMI không lên hình (TKT-002, đã xử lý); Đã thanh toán, hỏi khi nào xuất kho (TKT-011, đang mở).
+
+Nhật ký liên hệ:
+
+• 07/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-006; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-006; INT-030).
+
+• 11/11/2026 — Bùi Thanh Hà qua tin nhắn: HDMI không lên hình (tham chiếu TKT-002; INT-033).
+
+• 20/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-019; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-019; INT-031).
+
+• 30/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-030; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-030; INT-032).
+
+• 01/12/2026 — Bùi Thanh Hà qua tin nhắn: Đã thanh toán, hỏi khi nào xuất kho (tham chiếu TKT-011; INT-034).
+
+
+Lê Bảo Trâm — CUS-009
+---------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Thiết kế tự do. Hồ sơ mở ngày 09/11/2026, hiện đang hoạt động.
+Người liên hệ: Lê Bảo Trâm, Người mua. Email: customer009@example.invalid. Điện thoại: 09xx xxx 209 (đã che). Khu vực giao nhận: Bình Thạnh, TP.HCM; Điểm nhận D. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: tin nhắn. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Bàn gọn, ánh sáng, Bluetooth.
+Ghi chú chăm sóc: TKT-008 chờ pin và OS; QT-035 còn mở.
+
+Tổng số báo giá 3, số đơn 2, giá trị các đơn không hủy 2.130.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 2, chưa xử lý xong 1.
+
+Lịch sử báo giá: QT-008 (09/11/2026, đã chấp nhận, 1.100.000 đồng); QT-020 (21/11/2026, đã chấp nhận, 1.030.000 đồng); QT-035 (30/11/2026, đang mở, 685.000 đồng).
+
+Lịch sử đơn hàng: ORD-008 (09/11/2026, đã giao thành công, 1.100.000 đồng); ORD-020 (21/11/2026, đã giao thành công, 1.030.000 đồng).
+
+Yêu cầu hỗ trợ: Cách lắp giá đỡ (TKT-004, đã xử lý); Phím Bluetooth ngắt kết nối (TKT-008, chờ khách phản hồi).
+
+Nhật ký liên hệ:
+
+• 09/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-008; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-008; INT-035).
+
+• 13/11/2026 — Bùi Thanh Hà qua tin nhắn: Cách lắp giá đỡ (tham chiếu TKT-004; INT-038).
+
+• 21/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-020; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-020; INT-036).
+
+• 27/11/2026 — Bùi Thanh Hà qua tin nhắn: Phím Bluetooth ngắt kết nối (tham chiếu TKT-008; INT-039).
+
+• 30/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-035; trạng thái hiện tại đang mở. (tham chiếu QT-035; INT-037).
+
+
+Phạm Anh Duy — CUS-010
+----------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Kinh doanh cá nhân. Hồ sơ mở ngày 11/11/2026, hiện đang hoạt động.
+Người liên hệ: Phạm Anh Duy, Người mua. Email: customer010@example.invalid. Điện thoại: 09xx xxx 210 (đã che). Khu vực giao nhận: Cái Răng, Cần Thơ; Điểm nhận E. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: email. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Đèn bàn, túi máy tính.
+Ghi chú chăm sóc: Một đơn hủy, ORD-022 đã giao.
+
+Tổng số báo giá 2, số đơn 2, giá trị các đơn không hủy 1.025.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 0, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-010 (11/11/2026, đã chấp nhận, 425.000 đồng); QT-022 (23/11/2026, đã chấp nhận, 1.025.000 đồng).
+
+Lịch sử đơn hàng: ORD-010 (11/11/2026, đã hủy, 425.000 đồng); ORD-022 (23/11/2026, đã giao thành công, 1.025.000 đồng).
+
+Nhật ký liên hệ:
+
+• 11/11/2026 — Võ Gia Hân qua email: Ghi nhận báo giá báo giá-010; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-010; INT-040).
+
+• 23/11/2026 — Võ Gia Hân qua email: Ghi nhận báo giá báo giá-022; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-022; INT-041).
+
+
+Hoàng Ngọc Diệp — CUS-011
+-------------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Học viên. Hồ sơ mở ngày 13/11/2026, hiện đang hoạt động.
+Người liên hệ: Hoàng Ngọc Diệp, Người mua. Email: customer011@example.invalid. Điện thoại: 09xx xxx 211 (đã che). Khu vực giao nhận: Nam Từ Liêm, Hà Nội; Điểm nhận F. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: tin nhắn. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Túi laptop, cáp sạc; ưu tiên chi phí.
+Ghi chú chăm sóc: ORD-023 đã hủy; không có khoản hoàn.
+
+Tổng số báo giá 2, số đơn 2, giá trị các đơn không hủy 565.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 0, chưa xử lý xong 0.
+
+Lịch sử báo giá: QT-012 (13/11/2026, đã chấp nhận, 565.000 đồng); QT-023 (24/11/2026, đã chấp nhận, 805.000 đồng).
+
+Lịch sử đơn hàng: ORD-012 (13/11/2026, đã giao thành công, 565.000 đồng); ORD-023 (24/11/2026, đã hủy, 805.000 đồng).
+
+Nhật ký liên hệ:
+
+• 13/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-012; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-012; INT-042).
+
+• 24/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-023; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-023; INT-043).
+
+
+Bùi Gia Khánh — CUS-012
+-----------------------
+
+Phân khúc: cá nhân. Lĩnh vực: Tư vấn từ xa. Hồ sơ mở ngày 15/11/2026, hiện đang hoạt động.
+Người liên hệ: Bùi Gia Khánh, Người mua. Email: customer012@example.invalid. Điện thoại: 09xx xxx 212 (đã che). Khu vực giao nhận: Phú Nhuận, TP.HCM; Điểm nhận G. Địa chỉ đường/số nhà chưa có dữ liệu công bố. Mã số thuế chưa xác minh. Ưu tiên giao nhận: Liên hệ trước khi giao. Kênh liên hệ: tin nhắn. Khách chỉ đồng ý liên hệ phục vụ giao dịch, không đồng ý nhận quảng cáo.
+Nhân viên phụ trách: Võ Gia Hân (Chuyên viên bán lẻ). Điều khoản thanh toán: thanh toán đủ trước xuất hàng.
+
+Nhu cầu: Họp online, dock.
+Ghi chú chăm sóc: TKT-009 đang kiểm tra HDMI, chưa duyệt đổi.
+
+Tổng số báo giá 2, số đơn 2, giá trị các đơn không hủy 3.060.000 đồng. Công nợ theo chứng từ 0 đồng, trong đó quá hạn 0 đồng. Yêu cầu hỗ trợ 2, chưa xử lý xong 1.
+
+Lịch sử báo giá: QT-014 (15/11/2026, đã chấp nhận, 1.280.000 đồng); QT-024 (25/11/2026, đã chấp nhận, 1.780.000 đồng).
+
+Lịch sử đơn hàng: ORD-014 (15/11/2026, đã giao thành công, 1.280.000 đồng); ORD-024 (25/11/2026, đã giao thành công, 1.780.000 đồng).
+
+Yêu cầu hỗ trợ: Micro không hoạt động (TKT-006, đã xử lý); Yêu cầu đổi dock do nghi lỗi HDMI (TKT-009, đang xử lý).
+
+Nhật ký liên hệ:
+
+• 15/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-014; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-014; INT-044).
+
+• 19/11/2026 — Bùi Thanh Hà qua tin nhắn: Micro không hoạt động (tham chiếu TKT-006; INT-046).
+
+• 25/11/2026 — Võ Gia Hân qua tin nhắn: Ghi nhận báo giá báo giá-024; trạng thái hiện tại đã chấp nhận. (tham chiếu QT-024; INT-045).
+
+• 29/11/2026 — Bùi Thanh Hà qua tin nhắn: Yêu cầu đổi dock do nghi lỗi HDMI (tham chiếu TKT-009; INT-047).
+
+
+========================================================================
+5. BÁO GIÁ THƯƠNG MẠI — 35 HỒ SƠ ĐẦY ĐỦ
+========================================================================
+
+Phạm vi xem báo giá đầy đủ: kinh doanh phụ trách, trưởng kinh doanh, kế toán, giám đốc. Khách chỉ xem báo giá thuộc tài khoản mình. Báo giá không giữ hàng, giá không tách VAT. Trạng thái chấp nhận không đồng nghĩa đã xuất kho.
+
+
+Báo giá cho An Gia Studio — số QT-001
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Nguyễn Khánh An, Quản lý mua hàng, email customer001@example.invalid, khu vực Quận 3, TP.HCM. Ngày phát hành 02/11/2026, hiệu lực đến hết ngày 09/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 02/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 12 chiếc × 290.000 đồng = 3.480.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 12 chiếc × 150.000 đồng = 1.800.000 đồng.
+• Tai nghe Call A01 (ND-A01): 6 chiếc × 490.000 đồng = 2.940.000 đồng.
+
+Tổng tiền hàng 8.220.000 đồng. Chiết khấu 5% tương đương 411.000 đồng. Phí giao 0 đồng. Tổng thanh toán 7.809.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím văn phòng KeyLite K01 12 tháng; Chuột văn phòng Click M01 12 tháng; Tai nghe Call A01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Đỗ Minh Quân — số QT-002
+------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Đỗ Minh Quân, Người mua, email customer006@example.invalid, khu vực Tân Bình, TP.HCM. Ngày phát hành 03/11/2026, hiệu lực đến hết ngày 10/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 03/11/2026.
+
+Chi tiết hàng hóa:
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+• Bàn di chuột DeskMat T01 (ND-T01): 1 chiếc × 120.000 đồng = 120.000 đồng.
+
+Tổng tiền hàng 440.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 475.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Chuột Silent M02 12 tháng; Bàn di chuột DeskMat T01 3 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Mộc Lam Design — số QT-003
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Trần Gia Bảo, Trưởng vận hành, email customer002@example.invalid, khu vực Quận 7, TP.HCM. Ngày phát hành 04/11/2026, hiệu lực đến hết ngày 11/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 04/11/2026.
+
+Chi tiết hàng hóa:
+• Hub USB-C Connect H01 (ND-H01): 6 chiếc × 690.000 đồng = 4.140.000 đồng.
+• Webcam Meet W01 (ND-W01): 4 chiếc × 790.000 đồng = 3.160.000 đồng.
+
+Tổng tiền hàng 7.300.000 đồng. Chiết khấu 5% tương đương 365.000 đồng. Phí giao 0 đồng. Tổng thanh toán 6.935.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Hub USB-C Connect H01 12 tháng; Webcam Meet W01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Nguyễn Mai Anh — số QT-004
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Nguyễn Mai Anh, Người mua, email customer007@example.invalid, khu vực Thanh Xuân, Hà Nội. Ngày phát hành 05/11/2026, hiệu lực đến hết ngày 12/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 05/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 1 chiếc × 590.000 đồng = 590.000 đồng.
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+
+Tổng tiền hàng 910.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 945.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím không dây KeyDuo K02 12 tháng; Chuột Silent M02 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Sao Mai Training — số QT-005
+----------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận: Phạm Thu Ngân, Điều phối đào tạo, email customer003@example.invalid, khu vực Hải Châu, Đà Nẵng. Ngày phát hành 06/11/2026, hiệu lực đến hết ngày 13/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 06/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 20 chiếc × 290.000 đồng = 5.800.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 20 chiếc × 150.000 đồng = 3.000.000 đồng.
+• Webcam Meet W01 (ND-W01): 10 chiếc × 790.000 đồng = 7.900.000 đồng.
+
+Tổng tiền hàng 16.700.000 đồng. Chiết khấu 8% tương đương 1.336.000 đồng. Phí giao 0 đồng. Tổng thanh toán 15.364.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím văn phòng KeyLite K01 12 tháng; Chuột văn phòng Click M01 12 tháng; Webcam Meet W01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Trần Nhật Nam — số QT-006
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Trần Nhật Nam, Người mua, email customer008@example.invalid, khu vực Sơn Trà, Đà Nẵng. Ngày phát hành 07/11/2026, hiệu lực đến hết ngày 14/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 07/11/2026.
+
+Chi tiết hàng hóa:
+• Hub USB-C Connect H01 (ND-H01): 1 chiếc × 690.000 đồng = 690.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 1 chiếc × 190.000 đồng = 190.000 đồng.
+
+Tổng tiền hàng 880.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 915.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Hub USB-C Connect H01 12 tháng; Cáp USB-C Power C01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Bình Minh Office — số QT-007
+----------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận: Lê Đức Huy, Trưởng hành chính, email customer004@example.invalid, khu vực Cầu Giấy, Hà Nội. Ngày phát hành 08/11/2026, hiệu lực đến hết ngày 15/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 08/11/2026.
+
+Chi tiết hàng hóa:
+• Dock USB-C Connect Pro H02 (ND-H02): 10 chiếc × 1.590.000 đồng = 15.900.000 đồng.
+• Tai nghe Call A01 (ND-A01): 10 chiếc × 490.000 đồng = 4.900.000 đồng.
+
+Tổng tiền hàng 20.800.000 đồng. Chiết khấu 8% tương đương 1.664.000 đồng. Phí giao 0 đồng. Tổng thanh toán 19.136.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Dock USB-C Connect Pro H02 24 tháng; Tai nghe Call A01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Lê Bảo Trâm — số QT-008
+-----------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Lê Bảo Trâm, Người mua, email customer009@example.invalid, khu vực Bình Thạnh, TP.HCM. Ngày phát hành 09/11/2026, hiệu lực đến hết ngày 16/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 09/11/2026.
+
+Chi tiết hàng hóa:
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+• Giá đỡ laptop Lift S01 (ND-S01): 1 chiếc × 450.000 đồng = 450.000 đồng.
+
+Tổng tiền hàng 1.100.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.100.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Đèn bàn Focus L01 12 tháng; Giá đỡ laptop Lift S01 6 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Cửu Long Media — số QT-009
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Võ Hoàng Phúc, Quản lý dự án, email customer005@example.invalid, khu vực Ninh Kiều, Cần Thơ. Ngày phát hành 10/11/2026, hiệu lực đến hết ngày 17/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 10/11/2026.
+
+Chi tiết hàng hóa:
+• Webcam Meet W01 (ND-W01): 5 chiếc × 790.000 đồng = 3.950.000 đồng.
+• Hub USB-C Connect H01 (ND-H01): 5 chiếc × 690.000 đồng = 3.450.000 đồng.
+• Tai nghe Call A01 (ND-A01): 5 chiếc × 490.000 đồng = 2.450.000 đồng.
+
+Tổng tiền hàng 9.850.000 đồng. Chiết khấu 5% tương đương 492.500 đồng. Phí giao 0 đồng. Tổng thanh toán 9.357.500 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Webcam Meet W01 12 tháng; Hub USB-C Connect H01 12 tháng; Tai nghe Call A01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Phạm Anh Duy — số QT-010
+------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Phạm Anh Duy, Người mua, email customer010@example.invalid, khu vực Cái Răng, Cần Thơ. Ngày phát hành 11/11/2026, hiệu lực đến hết ngày 18/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 11/11/2026.
+
+Chi tiết hàng hóa:
+• Ổ cắm bàn Desk P01 (ND-P01): 1 chiếc × 390.000 đồng = 390.000 đồng.
+
+Tổng tiền hàng 390.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 425.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Ổ cắm bàn Desk P01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho An Gia Studio — số QT-011
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Nguyễn Khánh An, Quản lý mua hàng, email customer001@example.invalid, khu vực Quận 3, TP.HCM. Ngày phát hành 12/11/2026, hiệu lực đến hết ngày 19/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 12/11/2026.
+
+Chi tiết hàng hóa:
+• Giá đỡ laptop Lift S01 (ND-S01): 6 chiếc × 450.000 đồng = 2.700.000 đồng.
+• Bàn di chuột DeskMat T01 (ND-T01): 6 chiếc × 120.000 đồng = 720.000 đồng.
+
+Tổng tiền hàng 3.420.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 3.455.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Giá đỡ laptop Lift S01 6 tháng; Bàn di chuột DeskMat T01 3 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Hoàng Ngọc Diệp — số QT-012
+---------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Hoàng Ngọc Diệp, Người mua, email customer011@example.invalid, khu vực Nam Từ Liêm, Hà Nội. Ngày phát hành 13/11/2026, hiệu lực đến hết ngày 20/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 13/11/2026.
+
+Chi tiết hàng hóa:
+• Túi laptop Carry B01 (ND-B01): 1 chiếc × 340.000 đồng = 340.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 1 chiếc × 190.000 đồng = 190.000 đồng.
+
+Tổng tiền hàng 530.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 565.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Túi laptop Carry B01 6 tháng; Cáp USB-C Power C01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Mộc Lam Design — số QT-013
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Trần Gia Bảo, Trưởng vận hành, email customer002@example.invalid, khu vực Quận 7, TP.HCM. Ngày phát hành 14/11/2026, hiệu lực đến hết ngày 21/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 14/11/2026.
+
+Chi tiết hàng hóa:
+• Dock USB-C Connect Pro H02 (ND-H02): 3 chiếc × 1.590.000 đồng = 4.770.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 3 chiếc × 190.000 đồng = 570.000 đồng.
+
+Tổng tiền hàng 5.340.000 đồng. Chiết khấu 5% tương đương 267.000 đồng. Phí giao 0 đồng. Tổng thanh toán 5.073.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Dock USB-C Connect Pro H02 24 tháng; Cáp USB-C Power C01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Bùi Gia Khánh — số QT-014
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Bùi Gia Khánh, Người mua, email customer012@example.invalid, khu vực Phú Nhuận, TP.HCM. Ngày phát hành 15/11/2026, hiệu lực đến hết ngày 22/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 15/11/2026.
+
+Chi tiết hàng hóa:
+• Webcam Meet W01 (ND-W01): 1 chiếc × 790.000 đồng = 790.000 đồng.
+• Tai nghe Call A01 (ND-A01): 1 chiếc × 490.000 đồng = 490.000 đồng.
+
+Tổng tiền hàng 1.280.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.280.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Webcam Meet W01 12 tháng; Tai nghe Call A01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Sao Mai Training — số QT-015
+----------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận: Phạm Thu Ngân, Điều phối đào tạo, email customer003@example.invalid, khu vực Hải Châu, Đà Nẵng. Ngày phát hành 16/11/2026, hiệu lực đến hết ngày 23/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 16/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 8 chiếc × 590.000 đồng = 4.720.000 đồng.
+• Chuột Silent M02 (ND-M02): 8 chiếc × 320.000 đồng = 2.560.000 đồng.
+
+Tổng tiền hàng 7.280.000 đồng. Chiết khấu 5% tương đương 364.000 đồng. Phí giao 0 đồng. Tổng thanh toán 6.916.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím không dây KeyDuo K02 12 tháng; Chuột Silent M02 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Đỗ Minh Quân — số QT-016
+------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Đỗ Minh Quân, Người mua, email customer006@example.invalid, khu vực Tân Bình, TP.HCM. Ngày phát hành 17/11/2026, hiệu lực đến hết ngày 24/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 17/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 1 chiếc × 290.000 đồng = 290.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 1 chiếc × 150.000 đồng = 150.000 đồng.
+
+Tổng tiền hàng 440.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 475.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím văn phòng KeyLite K01 12 tháng; Chuột văn phòng Click M01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Bình Minh Office — số QT-017
+----------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận: Lê Đức Huy, Trưởng hành chính, email customer004@example.invalid, khu vực Cầu Giấy, Hà Nội. Ngày phát hành 18/11/2026, hiệu lực đến hết ngày 25/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 18/11/2026.
+
+Chi tiết hàng hóa:
+• Ổ cắm bàn Desk P01 (ND-P01): 12 chiếc × 390.000 đồng = 4.680.000 đồng.
+• Đèn bàn Focus L01 (ND-L01): 8 chiếc × 650.000 đồng = 5.200.000 đồng.
+
+Tổng tiền hàng 9.880.000 đồng. Chiết khấu 5% tương đương 494.000 đồng. Phí giao 0 đồng. Tổng thanh toán 9.386.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Ổ cắm bàn Desk P01 12 tháng; Đèn bàn Focus L01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Nguyễn Mai Anh — số QT-018
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Nguyễn Mai Anh, Người mua, email customer007@example.invalid, khu vực Thanh Xuân, Hà Nội. Ngày phát hành 19/11/2026, hiệu lực đến hết ngày 26/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 19/11/2026.
+
+Chi tiết hàng hóa:
+• Dock USB-C Connect Pro H02 (ND-H02): 1 chiếc × 1.590.000 đồng = 1.590.000 đồng.
+
+Tổng tiền hàng 1.590.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.590.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Dock USB-C Connect Pro H02 24 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Trần Nhật Nam — số QT-019
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Trần Nhật Nam, Người mua, email customer008@example.invalid, khu vực Sơn Trà, Đà Nẵng. Ngày phát hành 20/11/2026, hiệu lực đến hết ngày 27/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 20/11/2026.
+
+Chi tiết hàng hóa:
+• Hub USB-C Connect H01 (ND-H01): 1 chiếc × 690.000 đồng = 690.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 2 chiếc × 190.000 đồng = 380.000 đồng.
+
+Tổng tiền hàng 1.070.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.070.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Hub USB-C Connect H01 12 tháng; Cáp USB-C Power C01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Lê Bảo Trâm — số QT-020
+-----------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Lê Bảo Trâm, Người mua, email customer009@example.invalid, khu vực Bình Thạnh, TP.HCM. Ngày phát hành 21/11/2026, hiệu lực đến hết ngày 28/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 21/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 1 chiếc × 590.000 đồng = 590.000 đồng.
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+• Bàn di chuột DeskMat T01 (ND-T01): 1 chiếc × 120.000 đồng = 120.000 đồng.
+
+Tổng tiền hàng 1.030.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.030.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím không dây KeyDuo K02 12 tháng; Chuột Silent M02 12 tháng; Bàn di chuột DeskMat T01 3 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Cửu Long Media — số QT-021
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Võ Hoàng Phúc, Quản lý dự án, email customer005@example.invalid, khu vực Ninh Kiều, Cần Thơ. Ngày phát hành 22/11/2026, hiệu lực đến hết ngày 29/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 22/11/2026.
+
+Chi tiết hàng hóa:
+• Webcam Meet W01 (ND-W01): 4 chiếc × 790.000 đồng = 3.160.000 đồng.
+• Tai nghe Call A01 (ND-A01): 4 chiếc × 490.000 đồng = 1.960.000 đồng.
+
+Tổng tiền hàng 5.120.000 đồng. Chiết khấu 5% tương đương 256.000 đồng. Phí giao 0 đồng. Tổng thanh toán 4.864.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Webcam Meet W01 12 tháng; Tai nghe Call A01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Phạm Anh Duy — số QT-022
+------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Phạm Anh Duy, Người mua, email customer010@example.invalid, khu vực Cái Răng, Cần Thơ. Ngày phát hành 23/11/2026, hiệu lực đến hết ngày 30/11/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 23/11/2026.
+
+Chi tiết hàng hóa:
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+• Túi laptop Carry B01 (ND-B01): 1 chiếc × 340.000 đồng = 340.000 đồng.
+
+Tổng tiền hàng 990.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 1.025.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Đèn bàn Focus L01 12 tháng; Túi laptop Carry B01 6 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Hoàng Ngọc Diệp — số QT-023
+---------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Hoàng Ngọc Diệp, Người mua, email customer011@example.invalid, khu vực Nam Từ Liêm, Hà Nội. Ngày phát hành 24/11/2026, hiệu lực đến hết ngày 01/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 24/11/2026.
+
+Chi tiết hàng hóa:
+• Giá đỡ laptop Lift S01 (ND-S01): 1 chiếc × 450.000 đồng = 450.000 đồng.
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+
+Tổng tiền hàng 770.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 805.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Giá đỡ laptop Lift S01 6 tháng; Chuột Silent M02 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Bùi Gia Khánh — số QT-024
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Bùi Gia Khánh, Người mua, email customer012@example.invalid, khu vực Phú Nhuận, TP.HCM. Ngày phát hành 25/11/2026, hiệu lực đến hết ngày 02/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 25/11/2026.
+
+Chi tiết hàng hóa:
+• Dock USB-C Connect Pro H02 (ND-H02): 1 chiếc × 1.590.000 đồng = 1.590.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 1 chiếc × 190.000 đồng = 190.000 đồng.
+
+Tổng tiền hàng 1.780.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.780.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Dock USB-C Connect Pro H02 24 tháng; Cáp USB-C Power C01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho An Gia Studio — số QT-025
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Nguyễn Khánh An, Quản lý mua hàng, email customer001@example.invalid, khu vực Quận 3, TP.HCM. Ngày phát hành 26/11/2026, hiệu lực đến hết ngày 03/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 26/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 10 chiếc × 590.000 đồng = 5.900.000 đồng.
+• Chuột Silent M02 (ND-M02): 10 chiếc × 320.000 đồng = 3.200.000 đồng.
+
+Tổng tiền hàng 9.100.000 đồng. Chiết khấu 5% tương đương 455.000 đồng. Phí giao 0 đồng. Tổng thanh toán 8.645.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím không dây KeyDuo K02 12 tháng; Chuột Silent M02 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Đỗ Minh Quân — số QT-026
+------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Đỗ Minh Quân, Người mua, email customer006@example.invalid, khu vực Tân Bình, TP.HCM. Ngày phát hành 27/11/2026, hiệu lực đến hết ngày 04/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 27/11/2026.
+
+Chi tiết hàng hóa:
+• Hub USB-C Connect H01 (ND-H01): 1 chiếc × 690.000 đồng = 690.000 đồng.
+• Giá đỡ laptop Lift S01 (ND-S01): 1 chiếc × 450.000 đồng = 450.000 đồng.
+
+Tổng tiền hàng 1.140.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.140.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Hub USB-C Connect H01 12 tháng; Giá đỡ laptop Lift S01 6 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Mộc Lam Design — số QT-027
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Trần Gia Bảo, Trưởng vận hành, email customer002@example.invalid, khu vực Quận 7, TP.HCM. Ngày phát hành 28/11/2026, hiệu lực đến hết ngày 05/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 28/11/2026.
+
+Chi tiết hàng hóa:
+• Webcam Meet W01 (ND-W01): 6 chiếc × 790.000 đồng = 4.740.000 đồng.
+• Tai nghe Call A01 (ND-A01): 6 chiếc × 490.000 đồng = 2.940.000 đồng.
+
+Tổng tiền hàng 7.680.000 đồng. Chiết khấu 5% tương đương 384.000 đồng. Phí giao 0 đồng. Tổng thanh toán 7.296.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Webcam Meet W01 12 tháng; Tai nghe Call A01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Nguyễn Mai Anh — số QT-028
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Nguyễn Mai Anh, Người mua, email customer007@example.invalid, khu vực Thanh Xuân, Hà Nội. Ngày phát hành 29/11/2026, hiệu lực đến hết ngày 06/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 29/11/2026.
+
+Chi tiết hàng hóa:
+• Ổ cắm bàn Desk P01 (ND-P01): 1 chiếc × 390.000 đồng = 390.000 đồng.
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+
+Tổng tiền hàng 1.040.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.040.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Ổ cắm bàn Desk P01 12 tháng; Đèn bàn Focus L01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Sao Mai Training — số QT-029
+----------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận: Phạm Thu Ngân, Điều phối đào tạo, email customer003@example.invalid, khu vực Hải Châu, Đà Nẵng. Ngày phát hành 29/11/2026, hiệu lực đến hết ngày 06/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 29/11/2026.
+
+Chi tiết hàng hóa:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 10 chiếc × 290.000 đồng = 2.900.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 10 chiếc × 150.000 đồng = 1.500.000 đồng.
+
+Tổng tiền hàng 4.400.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 4.435.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím văn phòng KeyLite K01 12 tháng; Chuột văn phòng Click M01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Trần Nhật Nam — số QT-030
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Trần Nhật Nam, Người mua, email customer008@example.invalid, khu vực Sơn Trà, Đà Nẵng. Ngày phát hành 30/11/2026, hiệu lực đến hết ngày 07/12/2026. Tình trạng đã chấp nhận. Ngày khách chấp nhận 30/11/2026.
+
+Chi tiết hàng hóa:
+• Dock USB-C Connect Pro H02 (ND-H02): 1 chiếc × 1.590.000 đồng = 1.590.000 đồng.
+• Webcam Meet W01 (ND-W01): 1 chiếc × 790.000 đồng = 790.000 đồng.
+
+Tổng tiền hàng 2.380.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 2.380.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Dock USB-C Connect Pro H02 24 tháng; Webcam Meet W01 12 tháng. Bản báo giá đã chấp nhận không được sửa trực tiếp. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho An Gia Studio — số QT-031
+-------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Nguyễn Khánh An, Quản lý mua hàng, email customer001@example.invalid, khu vực Quận 3, TP.HCM. Ngày phát hành 15/11/2026, hiệu lực đến hết ngày 22/11/2026. Tình trạng hết hiệu lực.
+
+Chi tiết hàng hóa:
+• Dock USB-C Connect Pro H02 (ND-H02): 4 chiếc × 1.590.000 đồng = 6.360.000 đồng.
+
+Tổng tiền hàng 6.360.000 đồng. Chiết khấu 5% tương đương 318.000 đồng. Phí giao 0 đồng. Tổng thanh toán 6.042.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Dock USB-C Connect Pro H02 24 tháng. Nếu khách còn nhu cầu, phải lập báo giá mới. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Bình Minh Office — số QT-032
+----------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận: Lê Đức Huy, Trưởng hành chính, email customer004@example.invalid, khu vực Cầu Giấy, Hà Nội. Ngày phát hành 26/11/2026, hiệu lực đến hết ngày 03/12/2026. Tình trạng đang mở.
+
+Chi tiết hàng hóa:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 15 chiếc × 290.000 đồng = 4.350.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 15 chiếc × 150.000 đồng = 2.250.000 đồng.
+
+Tổng tiền hàng 6.600.000 đồng. Chiết khấu 5% tương đương 330.000 đồng. Phí giao 0 đồng. Tổng thanh toán 6.270.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Bàn phím văn phòng KeyLite K01 12 tháng; Chuột văn phòng Click M01 12 tháng. Không tự chuyển thành đơn hàng. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Cửu Long Media — số QT-033
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Võ Hoàng Phúc, Quản lý dự án, email customer005@example.invalid, khu vực Ninh Kiều, Cần Thơ. Ngày phát hành 20/11/2026, hiệu lực đến hết ngày 27/11/2026. Tình trạng đã từ chối.
+
+Chi tiết hàng hóa:
+• Webcam Meet W01 (ND-W01): 20 chiếc × 790.000 đồng = 15.800.000 đồng.
+
+Tổng tiền hàng 15.800.000 đồng. Chiết khấu 8% tương đương 1.264.000 đồng. Phí giao 0 đồng. Tổng thanh toán 14.536.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Webcam Meet W01 12 tháng. Không tự chuyển thành đơn hàng. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Mộc Lam Design — số QT-034
+--------------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Lê Quốc An (Chuyên viên B2B A). Người nhận: Trần Gia Bảo, Trưởng vận hành, email customer002@example.invalid, khu vực Quận 7, TP.HCM. Ngày phát hành 30/11/2026, hiệu lực đến hết ngày 07/12/2026. Tình trạng đang mở.
+
+Chi tiết hàng hóa:
+• Giá đỡ laptop Lift S01 (ND-S01): 12 chiếc × 450.000 đồng = 5.400.000 đồng.
+• Bàn phím không dây KeyDuo K02 (ND-K02): 12 chiếc × 590.000 đồng = 7.080.000 đồng.
+
+Tổng tiền hàng 12.480.000 đồng. Chiết khấu 5% tương đương 624.000 đồng. Phí giao 0 đồng. Tổng thanh toán 11.856.000 đồng.
+Điều khoản: trả trong 15 ngày từ ngày chứng từ; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Giá đỡ laptop Lift S01 6 tháng; Bàn phím không dây KeyDuo K02 12 tháng. Không tự chuyển thành đơn hàng. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+Báo giá cho Lê Bảo Trâm — số QT-035
+-----------------------------------
+
+Đơn vị báo giá: NovaDesk Office Solutions, phòng kinh doanh. Người lập: Võ Gia Hân (Chuyên viên bán lẻ). Người nhận: Lê Bảo Trâm, Người mua, email customer009@example.invalid, khu vực Bình Thạnh, TP.HCM. Ngày phát hành 30/11/2026, hiệu lực đến hết ngày 07/12/2026. Tình trạng đang mở.
+
+Chi tiết hàng hóa:
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+
+Tổng tiền hàng 650.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 685.000 đồng.
+Điều khoản: trả đủ trước xuất hàng; dự kiến giao 2–4 ngày lịch khi còn hàng; không giữ tồn khi chỉ có báo giá. Bảo hành: Đèn bàn Focus L01 12 tháng. Không tự chuyển thành đơn hàng. Chính sách giá hiệu lực từ 01/11/2026.
+
+
+========================================================================
+6. ĐƠN HÀNG, GIAO NHẬN, CHỨNG TỪ VÀ THANH TOÁN — 30 HỒ SƠ
+========================================================================
+
+Hồ sơ đầy đủ dành cho nhân viên kinh doanh phụ trách, trưởng kinh doanh, kế toán và giám đốc. Khách chỉ xem đơn của mình; CSKH và kho chỉ xem phần rút gọn theo nhiệm vụ. Chứng từ là chứng từ thương mại, không phải hóa đơn thuế.
+
+
+Đơn hàng của An Gia Studio — ORD-001
+------------------------------------
+
+Đặt ngày 02/11/2026 theo báo giá QT-001. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Nguyễn Khánh An; giao tại Quận 3, TP.HCM; Văn phòng A, tầng 3.
+
+Hàng đã đặt:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 12 chiếc × 290.000 đồng = 3.480.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 12 chiếc × 150.000 đồng = 1.800.000 đồng.
+• Tai nghe Call A01 (ND-A01): 6 chiếc × 490.000 đồng = 2.940.000 đồng.
+
+Tổng tiền hàng 8.220.000 đồng. Chiết khấu 5% tương đương 411.000 đồng. Phí giao 0 đồng. Tổng thanh toán 7.809.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 7.809.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 02/11/2026, nhận 7.809.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-001.
+
+Chứng từ INV-001, phát hành 03/11/2026, đến hạn 18/11/2026, trị giá 7.809.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-001, mã theo dõi ND-TRACK-001. Xuất ngày 03/11/2026, dự kiến giao 05/11/2026, ngày giao thực tế 05/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 05/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Đỗ Minh Quân — ORD-002
+-----------------------------------
+
+Đặt ngày 03/11/2026 theo báo giá QT-002. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Đỗ Minh Quân; giao tại Tân Bình, TP.HCM; Điểm nhận A.
+
+Hàng đã đặt:
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+• Bàn di chuột DeskMat T01 (ND-T01): 1 chiếc × 120.000 đồng = 120.000 đồng.
+
+Tổng tiền hàng 440.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 475.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 475.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 03/11/2026, nhận 475.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-002.
+
+Chứng từ INV-002, phát hành 04/11/2026, đến hạn 04/11/2026, trị giá 475.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-002, mã theo dõi ND-TRACK-002. Xuất ngày 04/11/2026, dự kiến giao 06/11/2026, ngày giao thực tế 06/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 06/11/2026. Yêu cầu hỗ trợ liên quan: TKT-001 — Chuột không kết nối (đã xử lý).
+
+
+Đơn hàng của Mộc Lam Design — ORD-003
+-------------------------------------
+
+Đặt ngày 04/11/2026 theo báo giá QT-003. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Trần Gia Bảo; giao tại Quận 7, TP.HCM; Khối B, tầng 2.
+
+Hàng đã đặt:
+• Hub USB-C Connect H01 (ND-H01): 6 chiếc × 690.000 đồng = 4.140.000 đồng.
+• Webcam Meet W01 (ND-W01): 4 chiếc × 790.000 đồng = 3.160.000 đồng.
+
+Tổng tiền hàng 7.300.000 đồng. Chiết khấu 5% tương đương 365.000 đồng. Phí giao 0 đồng. Tổng thanh toán 6.935.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 6.935.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 04/11/2026, nhận 6.935.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-003.
+
+Chứng từ INV-003, phát hành 05/11/2026, đến hạn 20/11/2026, trị giá 6.935.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-003, mã theo dõi ND-TRACK-003. Xuất ngày 05/11/2026, dự kiến giao 07/11/2026, ngày giao thực tế 07/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 07/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Nguyễn Mai Anh — ORD-004
+-------------------------------------
+
+Đặt ngày 05/11/2026 theo báo giá QT-004. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Nguyễn Mai Anh; giao tại Thanh Xuân, Hà Nội; Điểm nhận B.
+
+Hàng đã đặt:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 1 chiếc × 590.000 đồng = 590.000 đồng.
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+
+Tổng tiền hàng 910.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 945.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 945.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 05/11/2026, nhận 945.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-004.
+
+Chứng từ INV-004, phát hành 06/11/2026, đến hạn 06/11/2026, trị giá 945.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-004, mã theo dõi ND-TRACK-004. Xuất ngày 06/11/2026, dự kiến giao 08/11/2026, ngày giao thực tế 08/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 08/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Sao Mai Training — ORD-005
+---------------------------------------
+
+Đặt ngày 06/11/2026 theo báo giá QT-005. Trạng thái: đã giao thành công. Phụ trách Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận Phạm Thu Ngân; giao tại Hải Châu, Đà Nẵng; Phòng tiếp nhận tầng 1.
+
+Hàng đã đặt:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 20 chiếc × 290.000 đồng = 5.800.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 20 chiếc × 150.000 đồng = 3.000.000 đồng.
+• Webcam Meet W01 (ND-W01): 10 chiếc × 790.000 đồng = 7.900.000 đồng.
+
+Tổng tiền hàng 16.700.000 đồng. Chiết khấu 8% tương đương 1.336.000 đồng. Phí giao 0 đồng. Tổng thanh toán 15.364.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 7.682.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 06/11/2026, nhận 7.682.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-005.
+
+Chứng từ INV-005, phát hành 07/11/2026, đến hạn 22/11/2026, trị giá 15.364.000 đồng; còn phải thu 7.682.000 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-005, mã theo dõi ND-TRACK-005. Xuất ngày 07/11/2026, dự kiến giao 09/11/2026, ngày giao thực tế 09/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 09/11/2026. Yêu cầu hỗ trợ liên quan: TKT-005 — Webcam không nhận trên một máy (đã xử lý).
+
+
+Đơn hàng của Trần Nhật Nam — ORD-006
+------------------------------------
+
+Đặt ngày 07/11/2026 theo báo giá QT-006. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Trần Nhật Nam; giao tại Sơn Trà, Đà Nẵng; Điểm nhận C.
+
+Hàng đã đặt:
+• Hub USB-C Connect H01 (ND-H01): 1 chiếc × 690.000 đồng = 690.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 1 chiếc × 190.000 đồng = 190.000 đồng.
+
+Tổng tiền hàng 880.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 915.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 915.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 07/11/2026, nhận 915.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-006.
+
+Chứng từ INV-006, phát hành 08/11/2026, đến hạn 08/11/2026, trị giá 915.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-006, mã theo dõi ND-TRACK-006. Xuất ngày 08/11/2026, dự kiến giao 10/11/2026, ngày giao thực tế 10/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 10/11/2026. Yêu cầu hỗ trợ liên quan: TKT-002 — HDMI không lên hình (đã xử lý).
+
+
+Đơn hàng của Bình Minh Office — ORD-007
+---------------------------------------
+
+Đặt ngày 08/11/2026 theo báo giá QT-007. Trạng thái: đã giao thành công. Phụ trách Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận Lê Đức Huy; giao tại Cầu Giấy, Hà Nội; Văn phòng C, tầng 5.
+
+Hàng đã đặt:
+• Dock USB-C Connect Pro H02 (ND-H02): 10 chiếc × 1.590.000 đồng = 15.900.000 đồng.
+• Tai nghe Call A01 (ND-A01): 10 chiếc × 490.000 đồng = 4.900.000 đồng.
+
+Tổng tiền hàng 20.800.000 đồng. Chiết khấu 8% tương đương 1.664.000 đồng. Phí giao 0 đồng. Tổng thanh toán 19.136.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 19.136.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 08/11/2026, nhận 19.136.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-007.
+
+Chứng từ INV-007, phát hành 09/11/2026, đến hạn 24/11/2026, trị giá 19.136.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-007, mã theo dõi ND-TRACK-007. Xuất ngày 09/11/2026, dự kiến giao 11/11/2026, ngày giao thực tế 11/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 11/11/2026. Yêu cầu hỗ trợ liên quan: TKT-003 — Hỏi có xuất hai màn hình không (đã xử lý).
+
+
+Đơn hàng của Lê Bảo Trâm — ORD-008
+----------------------------------
+
+Đặt ngày 09/11/2026 theo báo giá QT-008. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Lê Bảo Trâm; giao tại Bình Thạnh, TP.HCM; Điểm nhận D.
+
+Hàng đã đặt:
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+• Giá đỡ laptop Lift S01 (ND-S01): 1 chiếc × 450.000 đồng = 450.000 đồng.
+
+Tổng tiền hàng 1.100.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.100.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.100.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 09/11/2026, nhận 1.100.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-008.
+
+Chứng từ INV-008, phát hành 10/11/2026, đến hạn 10/11/2026, trị giá 1.100.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-008, mã theo dõi ND-TRACK-008. Xuất ngày 10/11/2026, dự kiến giao 12/11/2026, ngày giao thực tế 12/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 12/11/2026. Yêu cầu hỗ trợ liên quan: TKT-004 — Cách lắp giá đỡ (đã xử lý).
+
+
+Đơn hàng của Cửu Long Media — ORD-009
+-------------------------------------
+
+Đặt ngày 10/11/2026 theo báo giá QT-009. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Võ Hoàng Phúc; giao tại Ninh Kiều, Cần Thơ; Khu làm việc D, tầng 2.
+
+Hàng đã đặt:
+• Webcam Meet W01 (ND-W01): 5 chiếc × 790.000 đồng = 3.950.000 đồng.
+• Hub USB-C Connect H01 (ND-H01): 5 chiếc × 690.000 đồng = 3.450.000 đồng.
+• Tai nghe Call A01 (ND-A01): 5 chiếc × 490.000 đồng = 2.450.000 đồng.
+
+Tổng tiền hàng 9.850.000 đồng. Chiết khấu 5% tương đương 492.500 đồng. Phí giao 0 đồng. Tổng thanh toán 9.357.500 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 9.357.500 đồng đã nhận. Các giao dịch:
+
+• Ngày 10/11/2026, nhận 9.357.500 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-009.
+
+Chứng từ INV-009, phát hành 11/11/2026, đến hạn 26/11/2026, trị giá 9.357.500 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-009, mã theo dõi ND-TRACK-009. Xuất ngày 11/11/2026, dự kiến giao 13/11/2026, ngày giao thực tế 13/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 13/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Phạm Anh Duy — ORD-010
+-----------------------------------
+
+Đặt ngày 11/11/2026 theo báo giá QT-010. Trạng thái: đã hủy. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Phạm Anh Duy; giao tại Cái Răng, Cần Thơ; Điểm nhận E.
+
+Hàng đã đặt:
+• Ổ cắm bàn Desk P01 (ND-P01): 1 chiếc × 390.000 đồng = 390.000 đồng.
+
+Tổng tiền hàng 390.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 425.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 0 đồng đã nhận. Chưa có giao dịch thanh toán.
+
+Chưa có chứng từ xuất hàng.
+
+Chưa có vận đơn.
+
+Hủy ngày 12/11/2026. Tình trạng kho: đã hủy, không giữ hàng. Chưa có ngày bắt đầu bảo hành. Không có ticket liên quan.
+
+
+Đơn hàng của An Gia Studio — ORD-011
+------------------------------------
+
+Đặt ngày 12/11/2026 theo báo giá QT-011. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Nguyễn Khánh An; giao tại Quận 3, TP.HCM; Văn phòng A, tầng 3.
+
+Hàng đã đặt:
+• Giá đỡ laptop Lift S01 (ND-S01): 6 chiếc × 450.000 đồng = 2.700.000 đồng.
+• Bàn di chuột DeskMat T01 (ND-T01): 6 chiếc × 120.000 đồng = 720.000 đồng.
+
+Tổng tiền hàng 3.420.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 3.455.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 3.455.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 12/11/2026, nhận 3.455.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-011.
+
+Chứng từ INV-011, phát hành 13/11/2026, đến hạn 28/11/2026, trị giá 3.455.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-011, mã theo dõi ND-TRACK-011. Xuất ngày 13/11/2026, dự kiến giao 15/11/2026, ngày giao thực tế 15/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 15/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Hoàng Ngọc Diệp — ORD-012
+--------------------------------------
+
+Đặt ngày 13/11/2026 theo báo giá QT-012. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Hoàng Ngọc Diệp; giao tại Nam Từ Liêm, Hà Nội; Điểm nhận F.
+
+Hàng đã đặt:
+• Túi laptop Carry B01 (ND-B01): 1 chiếc × 340.000 đồng = 340.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 1 chiếc × 190.000 đồng = 190.000 đồng.
+
+Tổng tiền hàng 530.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 565.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 565.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 13/11/2026, nhận 565.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-012.
+
+Chứng từ INV-012, phát hành 14/11/2026, đến hạn 14/11/2026, trị giá 565.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-012, mã theo dõi ND-TRACK-012. Xuất ngày 14/11/2026, dự kiến giao 16/11/2026, ngày giao thực tế 16/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 16/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Mộc Lam Design — ORD-013
+-------------------------------------
+
+Đặt ngày 14/11/2026 theo báo giá QT-013. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Trần Gia Bảo; giao tại Quận 7, TP.HCM; Khối B, tầng 2.
+
+Hàng đã đặt:
+• Dock USB-C Connect Pro H02 (ND-H02): 3 chiếc × 1.590.000 đồng = 4.770.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 3 chiếc × 190.000 đồng = 570.000 đồng.
+
+Tổng tiền hàng 5.340.000 đồng. Chiết khấu 5% tương đương 267.000 đồng. Phí giao 0 đồng. Tổng thanh toán 5.073.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 5.073.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 14/11/2026, nhận 5.073.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-013.
+
+Chứng từ INV-013, phát hành 15/11/2026, đến hạn 30/11/2026, trị giá 5.073.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-013, mã theo dõi ND-TRACK-013. Xuất ngày 15/11/2026, dự kiến giao 17/11/2026, ngày giao thực tế 17/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 17/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Bùi Gia Khánh — ORD-014
+------------------------------------
+
+Đặt ngày 15/11/2026 theo báo giá QT-014. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Bùi Gia Khánh; giao tại Phú Nhuận, TP.HCM; Điểm nhận G.
+
+Hàng đã đặt:
+• Webcam Meet W01 (ND-W01): 1 chiếc × 790.000 đồng = 790.000 đồng.
+• Tai nghe Call A01 (ND-A01): 1 chiếc × 490.000 đồng = 490.000 đồng.
+
+Tổng tiền hàng 1.280.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.280.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.280.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 15/11/2026, nhận 1.280.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-014.
+
+Chứng từ INV-014, phát hành 16/11/2026, đến hạn 16/11/2026, trị giá 1.280.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-014, mã theo dõi ND-TRACK-014. Xuất ngày 16/11/2026, dự kiến giao 18/11/2026, ngày giao thực tế 18/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 18/11/2026. Yêu cầu hỗ trợ liên quan: TKT-006 — Micro không hoạt động (đã xử lý).
+
+
+Đơn hàng của Sao Mai Training — ORD-015
+---------------------------------------
+
+Đặt ngày 16/11/2026 theo báo giá QT-015. Trạng thái: đã giao thành công. Phụ trách Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận Phạm Thu Ngân; giao tại Hải Châu, Đà Nẵng; Phòng tiếp nhận tầng 1.
+
+Hàng đã đặt:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 8 chiếc × 590.000 đồng = 4.720.000 đồng.
+• Chuột Silent M02 (ND-M02): 8 chiếc × 320.000 đồng = 2.560.000 đồng.
+
+Tổng tiền hàng 7.280.000 đồng. Chiết khấu 5% tương đương 364.000 đồng. Phí giao 0 đồng. Tổng thanh toán 6.916.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 0 đồng đã nhận. Chưa có giao dịch thanh toán.
+
+Chứng từ INV-015, phát hành 17/11/2026, đến hạn 02/12/2026, trị giá 6.916.000 đồng; còn phải thu 6.916.000 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-015, mã theo dõi ND-TRACK-015. Xuất ngày 17/11/2026, dự kiến giao 19/11/2026, ngày giao thực tế 19/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 19/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Đỗ Minh Quân — ORD-016
+-----------------------------------
+
+Đặt ngày 17/11/2026 theo báo giá QT-016. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Đỗ Minh Quân; giao tại Tân Bình, TP.HCM; Điểm nhận A.
+
+Hàng đã đặt:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 1 chiếc × 290.000 đồng = 290.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 1 chiếc × 150.000 đồng = 150.000 đồng.
+
+Tổng tiền hàng 440.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 475.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 475.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 17/11/2026, nhận 475.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-016.
+
+Chứng từ INV-016, phát hành 18/11/2026, đến hạn 18/11/2026, trị giá 475.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-016, mã theo dõi ND-TRACK-016. Xuất ngày 18/11/2026, dự kiến giao 20/11/2026, ngày giao thực tế 20/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 20/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Bình Minh Office — ORD-017
+---------------------------------------
+
+Đặt ngày 18/11/2026 theo báo giá QT-017. Trạng thái: đã giao thành công. Phụ trách Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận Lê Đức Huy; giao tại Cầu Giấy, Hà Nội; Văn phòng C, tầng 5.
+
+Hàng đã đặt:
+• Ổ cắm bàn Desk P01 (ND-P01): 12 chiếc × 390.000 đồng = 4.680.000 đồng.
+• Đèn bàn Focus L01 (ND-L01): 8 chiếc × 650.000 đồng = 5.200.000 đồng.
+
+Tổng tiền hàng 9.880.000 đồng. Chiết khấu 5% tương đương 494.000 đồng. Phí giao 0 đồng. Tổng thanh toán 9.386.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 4.693.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 18/11/2026, nhận 4.693.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-017.
+
+Chứng từ INV-017, phát hành 19/11/2026, đến hạn 04/12/2026, trị giá 9.386.000 đồng; còn phải thu 4.693.000 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-017, mã theo dõi ND-TRACK-017. Xuất ngày 19/11/2026, dự kiến giao 21/11/2026, ngày giao thực tế 21/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 21/11/2026. Yêu cầu hỗ trợ liên quan: TKT-007 — Ổ cắm nóng bất thường (đã xử lý).
+
+
+Đơn hàng của Nguyễn Mai Anh — ORD-018
+-------------------------------------
+
+Đặt ngày 19/11/2026 theo báo giá QT-018. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Nguyễn Mai Anh; giao tại Thanh Xuân, Hà Nội; Điểm nhận B.
+
+Hàng đã đặt:
+• Dock USB-C Connect Pro H02 (ND-H02): 1 chiếc × 1.590.000 đồng = 1.590.000 đồng.
+
+Tổng tiền hàng 1.590.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.590.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.590.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 19/11/2026, nhận 1.590.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-018.
+
+Chứng từ INV-018, phát hành 20/11/2026, đến hạn 20/11/2026, trị giá 1.590.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-018, mã theo dõi ND-TRACK-018. Xuất ngày 20/11/2026, dự kiến giao 22/11/2026, ngày giao thực tế 22/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 22/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Trần Nhật Nam — ORD-019
+------------------------------------
+
+Đặt ngày 20/11/2026 theo báo giá QT-019. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Trần Nhật Nam; giao tại Sơn Trà, Đà Nẵng; Điểm nhận C.
+
+Hàng đã đặt:
+• Hub USB-C Connect H01 (ND-H01): 1 chiếc × 690.000 đồng = 690.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 2 chiếc × 190.000 đồng = 380.000 đồng.
+
+Tổng tiền hàng 1.070.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.070.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.070.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 20/11/2026, nhận 1.070.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-019.
+
+Chứng từ INV-019, phát hành 21/11/2026, đến hạn 21/11/2026, trị giá 1.070.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-019, mã theo dõi ND-TRACK-019. Xuất ngày 21/11/2026, dự kiến giao 23/11/2026, ngày giao thực tế 23/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 23/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Lê Bảo Trâm — ORD-020
+----------------------------------
+
+Đặt ngày 21/11/2026 theo báo giá QT-020. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Lê Bảo Trâm; giao tại Bình Thạnh, TP.HCM; Điểm nhận D.
+
+Hàng đã đặt:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 1 chiếc × 590.000 đồng = 590.000 đồng.
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+• Bàn di chuột DeskMat T01 (ND-T01): 1 chiếc × 120.000 đồng = 120.000 đồng.
+
+Tổng tiền hàng 1.030.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.030.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.030.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 21/11/2026, nhận 1.030.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-020.
+
+Chứng từ INV-020, phát hành 22/11/2026, đến hạn 22/11/2026, trị giá 1.030.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-020, mã theo dõi ND-TRACK-020. Xuất ngày 22/11/2026, dự kiến giao 24/11/2026, ngày giao thực tế 24/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 24/11/2026. Yêu cầu hỗ trợ liên quan: TKT-008 — Phím Bluetooth ngắt kết nối (chờ khách phản hồi).
+
+
+Đơn hàng của Cửu Long Media — ORD-021
+-------------------------------------
+
+Đặt ngày 22/11/2026 theo báo giá QT-021. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Võ Hoàng Phúc; giao tại Ninh Kiều, Cần Thơ; Khu làm việc D, tầng 2.
+
+Hàng đã đặt:
+• Webcam Meet W01 (ND-W01): 4 chiếc × 790.000 đồng = 3.160.000 đồng.
+• Tai nghe Call A01 (ND-A01): 4 chiếc × 490.000 đồng = 1.960.000 đồng.
+
+Tổng tiền hàng 5.120.000 đồng. Chiết khấu 5% tương đương 256.000 đồng. Phí giao 0 đồng. Tổng thanh toán 4.864.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 4.864.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 22/11/2026, nhận 4.864.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-021.
+
+Chứng từ INV-021, phát hành 23/11/2026, đến hạn 08/12/2026, trị giá 4.864.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-021, mã theo dõi ND-TRACK-021. Xuất ngày 23/11/2026, dự kiến giao 25/11/2026, ngày giao thực tế 25/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 25/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Phạm Anh Duy — ORD-022
+-----------------------------------
+
+Đặt ngày 23/11/2026 theo báo giá QT-022. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Phạm Anh Duy; giao tại Cái Răng, Cần Thơ; Điểm nhận E.
+
+Hàng đã đặt:
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+• Túi laptop Carry B01 (ND-B01): 1 chiếc × 340.000 đồng = 340.000 đồng.
+
+Tổng tiền hàng 990.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 1.025.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.025.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 23/11/2026, nhận 1.025.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-022.
+
+Chứng từ INV-022, phát hành 24/11/2026, đến hạn 24/11/2026, trị giá 1.025.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-022, mã theo dõi ND-TRACK-022. Xuất ngày 24/11/2026, dự kiến giao 26/11/2026, ngày giao thực tế 26/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 26/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Hoàng Ngọc Diệp — ORD-023
+--------------------------------------
+
+Đặt ngày 24/11/2026 theo báo giá QT-023. Trạng thái: đã hủy. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Hoàng Ngọc Diệp; giao tại Nam Từ Liêm, Hà Nội; Điểm nhận F.
+
+Hàng đã đặt:
+• Giá đỡ laptop Lift S01 (ND-S01): 1 chiếc × 450.000 đồng = 450.000 đồng.
+• Chuột Silent M02 (ND-M02): 1 chiếc × 320.000 đồng = 320.000 đồng.
+
+Tổng tiền hàng 770.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 805.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 0 đồng đã nhận. Chưa có giao dịch thanh toán.
+
+Chưa có chứng từ xuất hàng.
+
+Chưa có vận đơn.
+
+Hủy ngày 25/11/2026. Tình trạng kho: đã hủy, không giữ hàng. Chưa có ngày bắt đầu bảo hành. Không có ticket liên quan.
+
+
+Đơn hàng của Bùi Gia Khánh — ORD-024
+------------------------------------
+
+Đặt ngày 25/11/2026 theo báo giá QT-024. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Bùi Gia Khánh; giao tại Phú Nhuận, TP.HCM; Điểm nhận G.
+
+Hàng đã đặt:
+• Dock USB-C Connect Pro H02 (ND-H02): 1 chiếc × 1.590.000 đồng = 1.590.000 đồng.
+• Cáp USB-C Power C01 (ND-C01): 1 chiếc × 190.000 đồng = 190.000 đồng.
+
+Tổng tiền hàng 1.780.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.780.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.780.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 25/11/2026, nhận 1.780.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-024.
+
+Chứng từ INV-024, phát hành 26/11/2026, đến hạn 26/11/2026, trị giá 1.780.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-024, mã theo dõi ND-TRACK-024. Xuất ngày 26/11/2026, dự kiến giao 28/11/2026, ngày giao thực tế 28/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 28/11/2026. Yêu cầu hỗ trợ liên quan: TKT-009 — Yêu cầu đổi dock do nghi lỗi HDMI (đang xử lý).
+
+
+Đơn hàng của An Gia Studio — ORD-025
+------------------------------------
+
+Đặt ngày 26/11/2026 theo báo giá QT-025. Trạng thái: đã giao thành công. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Nguyễn Khánh An; giao tại Quận 3, TP.HCM; Văn phòng A, tầng 3.
+
+Hàng đã đặt:
+• Bàn phím không dây KeyDuo K02 (ND-K02): 10 chiếc × 590.000 đồng = 5.900.000 đồng.
+• Chuột Silent M02 (ND-M02): 10 chiếc × 320.000 đồng = 3.200.000 đồng.
+
+Tổng tiền hàng 9.100.000 đồng. Chiết khấu 5% tương đương 455.000 đồng. Phí giao 0 đồng. Tổng thanh toán 8.645.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 8.645.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 26/11/2026, nhận 8.645.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-025.
+
+Chứng từ INV-025, phát hành 27/11/2026, đến hạn 12/12/2026, trị giá 8.645.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-025, mã theo dõi ND-TRACK-025. Xuất ngày 27/11/2026, dự kiến giao 29/11/2026, ngày giao thực tế 29/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 29/11/2026. Không có ticket liên quan.
+
+
+Đơn hàng của Đỗ Minh Quân — ORD-026
+-----------------------------------
+
+Đặt ngày 27/11/2026 theo báo giá QT-026. Trạng thái: đã giao thành công. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Đỗ Minh Quân; giao tại Tân Bình, TP.HCM; Điểm nhận A.
+
+Hàng đã đặt:
+• Hub USB-C Connect H01 (ND-H01): 1 chiếc × 690.000 đồng = 690.000 đồng.
+• Giá đỡ laptop Lift S01 (ND-S01): 1 chiếc × 450.000 đồng = 450.000 đồng.
+
+Tổng tiền hàng 1.140.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.140.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.140.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 27/11/2026, nhận 1.140.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-026.
+
+Chứng từ INV-026, phát hành 28/11/2026, đến hạn 28/11/2026, trị giá 1.140.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-026, mã theo dõi ND-TRACK-026. Xuất ngày 28/11/2026, dự kiến giao 30/11/2026, ngày giao thực tế 30/11/2026. Tình trạng đã giao thành công.
+
+Tình trạng kho: đã xuất hàng. Bảo hành tính từ 30/11/2026. Yêu cầu hỗ trợ liên quan: TKT-012 — Hỏi khả năng sạc laptop 100 W (đang mở).
+
+
+Đơn hàng của Mộc Lam Design — ORD-027
+-------------------------------------
+
+Đặt ngày 28/11/2026 theo báo giá QT-027. Trạng thái: đã xuất kho, đang giao. Phụ trách Lê Quốc An (Chuyên viên B2B A). Người nhận Trần Gia Bảo; giao tại Quận 7, TP.HCM; Khối B, tầng 2.
+
+Hàng đã đặt:
+• Webcam Meet W01 (ND-W01): 6 chiếc × 790.000 đồng = 4.740.000 đồng.
+• Tai nghe Call A01 (ND-A01): 6 chiếc × 490.000 đồng = 2.940.000 đồng.
+
+Tổng tiền hàng 7.680.000 đồng. Chiết khấu 5% tương đương 384.000 đồng. Phí giao 0 đồng. Tổng thanh toán 7.296.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 3.648.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 28/11/2026, nhận 3.648.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-027.
+
+Chứng từ INV-027, phát hành 29/11/2026, đến hạn 14/12/2026, trị giá 7.296.000 đồng; còn phải thu 3.648.000 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-027, mã theo dõi ND-TRACK-027. Xuất ngày 29/11/2026, dự kiến giao 01/12/2026, ngày giao thực tế chưa ghi nhận. Tình trạng đang vận chuyển. Đã qua ngày giao dự kiến tại thời điểm chốt; cần kiểm tra với vận hành, chưa xác nhận ETA mới.
+
+Tình trạng kho: đã xuất hàng. Chưa có ngày bắt đầu bảo hành. Yêu cầu hỗ trợ liên quan: TKT-010 — Đơn đang vận chuyển, hỏi ETA (đang xử lý).
+
+
+Đơn hàng của Nguyễn Mai Anh — ORD-028
+-------------------------------------
+
+Đặt ngày 29/11/2026 theo báo giá QT-028. Trạng thái: đã xuất kho, đang giao. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Nguyễn Mai Anh; giao tại Thanh Xuân, Hà Nội; Điểm nhận B.
+
+Hàng đã đặt:
+• Ổ cắm bàn Desk P01 (ND-P01): 1 chiếc × 390.000 đồng = 390.000 đồng.
+• Đèn bàn Focus L01 (ND-L01): 1 chiếc × 650.000 đồng = 650.000 đồng.
+
+Tổng tiền hàng 1.040.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 1.040.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 1.040.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 29/11/2026, nhận 1.040.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-028.
+
+Chứng từ INV-028, phát hành 30/11/2026, đến hạn 30/11/2026, trị giá 1.040.000 đồng; còn phải thu 0 đồng.
+
+Giao nhận qua NovaDesk Logistics, vận đơn SHP-028, mã theo dõi ND-TRACK-028. Xuất ngày 30/11/2026, dự kiến giao 02/12/2026, ngày giao thực tế chưa ghi nhận. Tình trạng đang vận chuyển.
+
+Tình trạng kho: đã xuất hàng. Chưa có ngày bắt đầu bảo hành. Không có ticket liên quan.
+
+
+Đơn hàng của Sao Mai Training — ORD-029
+---------------------------------------
+
+Đặt ngày 29/11/2026 theo báo giá QT-029. Trạng thái: đã xác nhận. Phụ trách Phạm Ngọc Linh (Chuyên viên B2B B). Người nhận Phạm Thu Ngân; giao tại Hải Châu, Đà Nẵng; Phòng tiếp nhận tầng 1.
+
+Hàng đã đặt:
+• Bàn phím văn phòng KeyLite K01 (ND-K01): 10 chiếc × 290.000 đồng = 2.900.000 đồng.
+• Chuột văn phòng Click M01 (ND-M01): 10 chiếc × 150.000 đồng = 1.500.000 đồng.
+
+Tổng tiền hàng 4.400.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 35.000 đồng. Tổng thanh toán 4.435.000 đồng.
+Điều khoản thanh toán: 15 ngày từ chứng từ.
+
+Thanh toán: 0 đồng đã nhận. Chưa có giao dịch thanh toán.
+
+Chưa có chứng từ xuất hàng.
+
+Chưa có vận đơn.
+
+Tình trạng kho: đang giữ hàng, chưa xuất. Chưa có ngày bắt đầu bảo hành. Không có ticket liên quan.
+
+
+Đơn hàng của Trần Nhật Nam — ORD-030
+------------------------------------
+
+Đặt ngày 30/11/2026 theo báo giá QT-030. Trạng thái: đã xác nhận. Phụ trách Võ Gia Hân (Chuyên viên bán lẻ). Người nhận Trần Nhật Nam; giao tại Sơn Trà, Đà Nẵng; Điểm nhận C.
+
+Hàng đã đặt:
+• Dock USB-C Connect Pro H02 (ND-H02): 1 chiếc × 1.590.000 đồng = 1.590.000 đồng.
+• Webcam Meet W01 (ND-W01): 1 chiếc × 790.000 đồng = 790.000 đồng.
+
+Tổng tiền hàng 2.380.000 đồng. Chiết khấu 0% tương đương 0 đồng. Phí giao 0 đồng. Tổng thanh toán 2.380.000 đồng.
+Điều khoản thanh toán: trả đủ trước xuất.
+
+Thanh toán: 2.380.000 đồng đã nhận. Các giao dịch:
+
+• Ngày 30/11/2026, nhận 2.380.000 đồng qua chuyển khoản, đã xác nhận; mã giao dịch PAY-030.
+
+Chưa có chứng từ xuất hàng.
+
+Chưa có vận đơn.
+
+Tình trạng kho: đang giữ hàng, chưa xuất. Chưa có ngày bắt đầu bảo hành. Yêu cầu hỗ trợ liên quan: TKT-011 — Đã thanh toán, hỏi khi nào xuất kho (đang mở).
+
+
+========================================================================
+7. CHĂM SÓC KHÁCH HÀNG — HỒ SƠ XỬ LÝ VÀ NHẬT KÝ
+========================================================================
+
+Phạm vi xem nội bộ: CSKH và giám đốc. Khách xem tình trạng yêu cầu của mình, không nhận toàn bộ ghi chú xử lý nội bộ. Mục tiêu phản hồi trong 4 giờ làm việc với mức thường, 1 giờ làm việc với mức cao; chưa có giờ chính xác để kết luận đạt SLA.
+
+
+Chuột không kết nối — Đỗ Minh Quân (TKT-001)
+--------------------------------------------
+
+Đơn hàng ORD-002; sản phẩm Chuột Silent M02 (ND-M02). Tiếp nhận qua tin nhắn ngày 07/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đã xử lý. Phản hồi đầu 07/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 07/11/2026.
+
+Triệu chứng: Receiver không nhận.
+Nội dung xử lý: Kiểm receiver và pin AA.
+Ghi nhận kết quả: Hướng dẫn cắm receiver USB-A, thay pin AA; khách xác nhận sử dụng được.
+Bước tiếp theo: Khách xác nhận hoạt động, đóng yêu cầu.
+
+Nhật ký xử lý:
+
+• 07/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Receiver không nhận (TE-001).
+
+• 07/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Kiểm receiver và pin AA (TE-002).
+
+• 07/11/2026 — Bùi Thanh Hà, đã xử lý: Hướng dẫn cắm receiver USB-A, thay pin AA; khách xác nhận sử dụng được. (TE-003).
+
+
+HDMI không lên hình — Trần Nhật Nam (TKT-002)
+---------------------------------------------
+
+Đơn hàng ORD-006; sản phẩm Hub USB-C Connect H01 (ND-H01). Tiếp nhận qua tin nhắn ngày 11/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đã xử lý. Phản hồi đầu 11/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 11/11/2026.
+
+Triệu chứng: Màn báo no signal.
+Nội dung xử lý: Host không có DP Alt Mode theo ghi nhận.
+Ghi nhận kết quả: Host không hỗ trợ DP Alt Mode; tư vấn kiểm tra thông số laptop, không xác định lỗi hub.
+Bước tiếp theo: Không kết luận hỏng hub.
+
+Nhật ký xử lý:
+
+• 11/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Màn báo no signal (TE-004).
+
+• 11/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Host không có DP Alt Mode theo ghi nhận (TE-005).
+
+• 11/11/2026 — Bùi Thanh Hà, đã xử lý: Host không hỗ trợ DP Alt Mode; tư vấn kiểm tra thông số laptop, không xác định lỗi hub. (TE-006).
+
+
+Hỏi có xuất hai màn hình không — Bình Minh Office (TKT-003)
+-----------------------------------------------------------
+
+Đơn hàng ORD-007; sản phẩm Dock USB-C Connect Pro H02 (ND-H02). Tiếp nhận qua email ngày 12/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đã xử lý. Phản hồi đầu 12/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 12/11/2026.
+
+Triệu chứng: Cần hai màn ngoài.
+Nội dung xử lý: H02 chỉ một HDMI.
+Ghi nhận kết quả: H02 có một HDMI, không hỗ trợ cam kết hai màn hình độc lập.
+Bước tiếp theo: Không hứa hai màn độc lập.
+
+Nhật ký xử lý:
+
+• 12/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Cần hai màn ngoài (TE-007).
+
+• 12/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: H02 chỉ một HDMI (TE-008).
+
+• 12/11/2026 — Bùi Thanh Hà, đã xử lý: H02 có một HDMI, không hỗ trợ cam kết hai màn hình độc lập. (TE-009).
+
+
+Cách lắp giá đỡ — Lê Bảo Trâm (TKT-004)
+---------------------------------------
+
+Đơn hàng ORD-008; sản phẩm Giá đỡ laptop Lift S01 (ND-S01). Tiếp nhận qua tin nhắn ngày 13/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đã xử lý. Phản hồi đầu 13/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 13/11/2026.
+
+Triệu chứng: Chưa biết mở nấc.
+Nội dung xử lý: Hướng dẫn 6 nấc và tải ≤5 kg.
+Ghi nhận kết quả: Gửi hướng dẫn mở 6 nấc và giới hạn 5 kg; khách đã xác nhận.
+Bước tiếp theo: Khách xác nhận.
+
+Nhật ký xử lý:
+
+• 13/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Chưa biết mở nấc (TE-010).
+
+• 13/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Hướng dẫn 6 nấc và tải ≤5 kg (TE-011).
+
+• 13/11/2026 — Bùi Thanh Hà, đã xử lý: Gửi hướng dẫn mở 6 nấc và giới hạn 5 kg; khách đã xác nhận. (TE-012).
+
+
+Webcam không nhận trên một máy — Sao Mai Training (TKT-005)
+-----------------------------------------------------------
+
+Đơn hàng ORD-005; sản phẩm Webcam Meet W01 (ND-W01). Tiếp nhận qua email ngày 19/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: ưu tiên cao. Trạng thái: đã xử lý. Phản hồi đầu 19/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 20/11/2026.
+
+Triệu chứng: Webcam không nhận trên một máy.
+Nội dung xử lý: Thử cổng và quyền camera.
+Ghi nhận kết quả: Thử cổng USB khác, cấp quyền camera; nhận được hình, không đổi hàng.
+Bước tiếp theo: Hình đã lên, không đổi.
+
+Nhật ký xử lý:
+
+• 19/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Webcam không nhận trên một máy (TE-013).
+
+• 19/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Thử cổng và quyền camera (TE-014).
+
+• 20/11/2026 — Bùi Thanh Hà, đã xử lý: Thử cổng USB khác, cấp quyền camera; nhận được hình, không đổi hàng. (TE-015).
+
+
+Micro không hoạt động — Bùi Gia Khánh (TKT-006)
+-----------------------------------------------
+
+Đơn hàng ORD-014; sản phẩm Tai nghe Call A01 (ND-A01). Tiếp nhận qua tin nhắn ngày 19/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đã xử lý. Phản hồi đầu 19/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 19/11/2026.
+
+Triệu chứng: Mic không hoạt động.
+Nội dung xử lý: Kiểm mute, chọn USB headset.
+Ghi nhận kết quả: Bỏ mute trên dây, chọn USB headset trong ứng dụng; khách xác nhận.
+Bước tiếp theo: Khách xác nhận.
+
+Nhật ký xử lý:
+
+• 19/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Mic không hoạt động (TE-016).
+
+• 19/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Kiểm mute, chọn USB headset (TE-017).
+
+• 19/11/2026 — Bùi Thanh Hà, đã xử lý: Bỏ mute trên dây, chọn USB headset trong ứng dụng; khách xác nhận. (TE-018).
+
+
+Ổ cắm nóng bất thường — Bình Minh Office (TKT-007)
+--------------------------------------------------
+
+Đơn hàng ORD-017; sản phẩm Ổ cắm bàn Desk P01 (ND-P01). Tiếp nhận qua email ngày 23/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: ưu tiên cao. Trạng thái: đã xử lý. Phản hồi đầu 23/11/2026, chưa có giờ cụ thể. Ngày xử lý xong 24/11/2026.
+
+Triệu chứng: Ổ cắm nóng bất thường.
+Nội dung xử lý: Ngừng dùng, chuyển kỹ thuật.
+Ghi nhận kết quả: Yêu cầu ngừng sử dụng, rút nguồn nếu an toàn; kỹ thuật tiếp nhận kiểm tra, khách xác nhận đã ngừng sử dụng; chưa kết luận lỗi, không xuất thay thế.
+Bước tiếp theo: Chưa kết luận lỗi, không xuất thay thế.
+
+Nhật ký xử lý:
+
+• 23/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Ổ cắm nóng bất thường (TE-019).
+
+• 23/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Ngừng dùng, chuyển kỹ thuật (TE-020).
+
+• 24/11/2026 — Bùi Thanh Hà, đã xử lý: Yêu cầu ngừng sử dụng, rút nguồn nếu an toàn; kỹ thuật tiếp nhận kiểm tra, khách xác nhận đã ngừng sử dụng; chưa kết luận lỗi, không xuất thay thế. (TE-021).
+
+
+Phím Bluetooth ngắt kết nối — Lê Bảo Trâm (TKT-008)
+---------------------------------------------------
+
+Đơn hàng ORD-020; sản phẩm Bàn phím không dây KeyDuo K02 (ND-K02). Tiếp nhận qua tin nhắn ngày 27/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: chờ khách phản hồi. Phản hồi đầu 27/11/2026, chưa có giờ cụ thể. Ngày xử lý xong chưa ghi nhận.
+
+Triệu chứng: Bluetooth ngắt quãng.
+Nội dung xử lý: Thiếu pin và OS.
+Ghi nhận kết quả: Đã yêu cầu kiểm tra pin, hệ điều hành và chế độ kết nối; chờ khách phản hồi.
+Bước tiếp theo: Chờ khách, không đóng.
+
+Nhật ký xử lý:
+
+• 27/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Bluetooth ngắt quãng (TE-022).
+
+• 27/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Thiếu pin và OS (TE-023).
+
+
+Yêu cầu đổi dock do nghi lỗi HDMI — Bùi Gia Khánh (TKT-009)
+-----------------------------------------------------------
+
+Đơn hàng ORD-024; sản phẩm Dock USB-C Connect Pro H02 (ND-H02). Tiếp nhận qua tin nhắn ngày 29/11/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: ưu tiên cao. Trạng thái: đang xử lý. Phản hồi đầu 29/11/2026, chưa có giờ cụ thể. Ngày xử lý xong chưa ghi nhận.
+
+Triệu chứng: HDMI H02 không lên.
+Nội dung xử lý: Thiếu model host/DP Alt Mode, màn/cáp.
+Ghi nhận kết quả: Đang xác minh host DP Alt Mode và điều kiện đổi; chưa duyệt đổi, chưa nhập hàng hoàn.
+Bước tiếp theo: Kiểm điều kiện; chưa duyệt đổi.
+
+Nhật ký xử lý:
+
+• 29/11/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: HDMI H02 không lên (TE-024).
+
+• 29/11/2026 — Bùi Thanh Hà, ghi nhận phản hồi: Thiếu model host/DP Alt Mode, màn/cáp (TE-025).
+
+
+Đơn đang vận chuyển, hỏi ETA — Mộc Lam Design (TKT-010)
+-------------------------------------------------------
+
+Đơn hàng ORD-027; sản phẩm Webcam Meet W01 (ND-W01). Tiếp nhận qua email ngày 01/12/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đang xử lý. Phản hồi đầu 01/12/2026, chưa có giờ cụ thể. Ngày xử lý xong chưa ghi nhận.
+
+Triệu chứng: Chưa nhận đơn.
+Nội dung xử lý: ETA 01/12 đã qua.
+Ghi nhận kết quả: Theo SHP-027 dự kiến 01/12; chưa có xác nhận giao, cần điều phối kiểm tra trễ.
+Bước tiếp theo: Kiểm SHP-027 với vận hành, chưa có ETA mới.
+
+Nhật ký xử lý:
+
+• 01/12/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Chưa nhận đơn (TE-026).
+
+• 01/12/2026 — Bùi Thanh Hà, ghi nhận phản hồi: ETA 01/12 đã qua (TE-027).
+
+
+Đã thanh toán, hỏi khi nào xuất kho — Trần Nhật Nam (TKT-011)
+------------------------------------------------------------
+
+Đơn hàng ORD-030; sản phẩm Dock USB-C Connect Pro H02 (ND-H02). Tiếp nhận qua tin nhắn ngày 01/12/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đang mở. Phản hồi đầu chưa ghi nhận, chưa có giờ cụ thể. Ngày xử lý xong chưa ghi nhận.
+
+Triệu chứng: Đã thanh toán, chưa xuất.
+Nội dung xử lý: Confirmed, giữ tồn.
+Ghi nhận kết quả: Đơn confirmed, giữ tồn; chưa xuất và chưa có mã vận đơn.
+Bước tiếp theo: Kiểm lịch WH-001, chưa tracking.
+
+Nhật ký xử lý:
+
+• 01/12/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Đã thanh toán, chưa xuất (TE-028).
+
+
+Hỏi khả năng sạc laptop 100 W — Đỗ Minh Quân (TKT-012)
+------------------------------------------------------
+
+Đơn hàng ORD-026; sản phẩm Hub USB-C Connect H01 (ND-H01). Tiếp nhận qua tin nhắn ngày 02/12/2026. Phụ trách Bùi Thanh Hà (Chuyên viên CSKH). Mức ưu tiên: thông thường. Trạng thái: đang mở. Phản hồi đầu chưa ghi nhận, chưa có giờ cụ thể. Ngày xử lý xong chưa ghi nhận.
+
+Triệu chứng: Laptop cần sạc 100 W.
+Nội dung xử lý: H01 tối đa 85 W tới host.
+Ghi nhận kết quả: H01 tối đa 85 W tới host; cần biết công suất yêu cầu thực tế.
+Bước tiếp theo: Hỏi model và công suất, không hứa 100 W.
+
+Nhật ký xử lý:
+
+• 02/12/2026 — Bùi Thanh Hà, tiếp nhận yêu cầu: Laptop cần sạc 100 W (TE-029).
+
+
+========================================================================
+8. KHO HÀNG VÀ NHÀ CUNG CẤP — NỘI BỘ
+========================================================================
+
+Kho WH-001 tại TP.HCM. Số liệu chốt ngày 02/12/2026. Tồn vật lý = tồn đầu kỳ + nhập − xuất; tồn khả dụng = tồn vật lý − số lượng giữ cho đơn đã xác nhận. Trưởng kinh doanh, kho và giám đốc xem tồn; giá vốn hàng bán thuộc tài chính và giám đốc, giá mua nhà cung cấp dành thêm cho kho. Không có mặt hàng nào chạm điểm đặt lại.
+
+Bàn phím văn phòng KeyLite K01 (ND-K01): đầu kỳ 85 chiếc, nhập 20, xuất 33, tồn vật lý 72, giữ 10, còn bán được 62. Điểm đặt lại 15 chiếc.
+
+Bàn phím không dây KeyDuo K02 (ND-K02): đầu kỳ 58 chiếc, nhập 15, xuất 20, tồn vật lý 53, giữ 0, còn bán được 53. Điểm đặt lại 15 chiếc.
+
+Chuột văn phòng Click M01 (ND-M01): đầu kỳ 110 chiếc, nhập 18, xuất 33, tồn vật lý 95, giữ 10, còn bán được 85. Điểm đặt lại 15 chiếc.
+
+Chuột Silent M02 (ND-M02): đầu kỳ 75 chiếc, nhập 20, xuất 21, tồn vật lý 74, giữ 0, còn bán được 74. Điểm đặt lại 15 chiếc.
+
+Hub USB-C Connect H01 (ND-H01): đầu kỳ 45 chiếc, nhập 15, xuất 14, tồn vật lý 46, giữ 0, còn bán được 46. Điểm đặt lại 15 chiếc.
+
+Dock USB-C Connect Pro H02 (ND-H02): đầu kỳ 26 chiếc, nhập 18, xuất 15, tồn vật lý 29, giữ 1, còn bán được 28. Điểm đặt lại 15 chiếc.
+
+Cáp USB-C Power C01 (ND-C01): đầu kỳ 100 chiếc, nhập 20, xuất 8, tồn vật lý 112, giữ 0, còn bán được 112. Điểm đặt lại 15 chiếc.
+
+Webcam Meet W01 (ND-W01): đầu kỳ 36 chiếc, nhập 15, xuất 30, tồn vật lý 21, giữ 1, còn bán được 20. Điểm đặt lại 15 chiếc.
+
+Tai nghe Call A01 (ND-A01): đầu kỳ 55 chiếc, nhập 18, xuất 32, tồn vật lý 41, giữ 0, còn bán được 41. Điểm đặt lại 15 chiếc.
+
+Giá đỡ laptop Lift S01 (ND-S01): đầu kỳ 40 chiếc, nhập 20, xuất 8, tồn vật lý 52, giữ 0, còn bán được 52. Điểm đặt lại 15 chiếc.
+
+Ổ cắm bàn Desk P01 (ND-P01): đầu kỳ 50 chiếc, nhập 15, xuất 13, tồn vật lý 52, giữ 0, còn bán được 52. Điểm đặt lại 15 chiếc.
+
+Đèn bàn Focus L01 (ND-L01): đầu kỳ 32 chiếc, nhập 18, xuất 11, tồn vật lý 39, giữ 0, còn bán được 39. Điểm đặt lại 15 chiếc.
+
+Túi laptop Carry B01 (ND-B01): đầu kỳ 46 chiếc, nhập 20, xuất 2, tồn vật lý 64, giữ 0, còn bán được 64. Điểm đặt lại 15 chiếc.
+
+Bàn di chuột DeskMat T01 (ND-T01): đầu kỳ 100 chiếc, nhập 15, xuất 8, tồn vật lý 107, giữ 0, còn bán được 107. Điểm đặt lại 15 chiếc.
+
+
+Giá vốn theo sản phẩm — hạn chế tài chính và giám đốc
+-----------------------------------------------------
+
+Bàn phím văn phòng KeyLite K01: giá vốn 170.000 đồng/chiếc, nhà cung cấp An Phát Components.
+
+Bàn phím không dây KeyDuo K02: giá vốn 350.000 đồng/chiếc, nhà cung cấp Minh Châu Accessories.
+
+Chuột văn phòng Click M01: giá vốn 80.000 đồng/chiếc, nhà cung cấp Tân Việt Distribution.
+
+Chuột Silent M02: giá vốn 180.000 đồng/chiếc, nhà cung cấp An Phát Components.
+
+Hub USB-C Connect H01: giá vốn 410.000 đồng/chiếc, nhà cung cấp Minh Châu Accessories.
+
+Dock USB-C Connect Pro H02: giá vốn 980.000 đồng/chiếc, nhà cung cấp Tân Việt Distribution.
+
+Cáp USB-C Power C01: giá vốn 95.000 đồng/chiếc, nhà cung cấp An Phát Components.
+
+Webcam Meet W01: giá vốn 470.000 đồng/chiếc, nhà cung cấp Minh Châu Accessories.
+
+Tai nghe Call A01: giá vốn 280.000 đồng/chiếc, nhà cung cấp Tân Việt Distribution.
+
+Giá đỡ laptop Lift S01: giá vốn 230.000 đồng/chiếc, nhà cung cấp An Phát Components.
+
+Ổ cắm bàn Desk P01: giá vốn 220.000 đồng/chiếc, nhà cung cấp Minh Châu Accessories.
+
+Đèn bàn Focus L01: giá vốn 370.000 đồng/chiếc, nhà cung cấp Tân Việt Distribution.
+
+Túi laptop Carry B01: giá vốn 180.000 đồng/chiếc, nhà cung cấp An Phát Components.
+
+Bàn di chuột DeskMat T01: giá vốn 55.000 đồng/chiếc, nhà cung cấp Minh Châu Accessories.
+
+
+Thông tin nhà cung cấp — kho, kế toán và giám đốc
+-------------------------------------------------
+
+An Phát Components (SUP-001) đang hoạt động. Người liên hệ Đinh Quốc Bảo, email supplier1@example.invalid, điện thoại 09xx xxx 301 (đã che). Thời gian cung ứng dự kiến 7 ngày. Điều khoản: Thanh toán 30 ngày sau nhận hàng. Cung cấp Bàn phím văn phòng KeyLite K01, Chuột Silent M02, Cáp USB-C Power C01, Giá đỡ laptop Lift S01, Túi laptop Carry B01.
+
+Minh Châu Accessories (SUP-002) đang hoạt động. Người liên hệ Ngô Mỹ Linh, email supplier2@example.invalid, điện thoại 09xx xxx 302 (đã che). Thời gian cung ứng dự kiến 10 ngày. Điều khoản: Thanh toán 15 ngày sau nhận hàng. Cung cấp Bàn phím không dây KeyDuo K02, Hub USB-C Connect H01, Webcam Meet W01, Ổ cắm bàn Desk P01, Bàn di chuột DeskMat T01.
+
+Tân Việt Distribution (SUP-003) đang hoạt động. Người liên hệ Lý Văn Khang, email supplier3@example.invalid, điện thoại 09xx xxx 303 (đã che). Thời gian cung ứng dự kiến 5 ngày. Điều khoản: Thanh toán khi nhận hàng. Cung cấp Chuột văn phòng Click M01, Dock USB-C Connect Pro H02, Tai nghe Call A01, Đèn bàn Focus L01.
+
+
+Các đơn mua hàng đã nhận
+------------------------
+
+Đơn mua PO-001 của An Phát Components: đặt 01/11/2026, nhận 08/11/2026, tình trạng đã nhận hàng.
+• Bàn phím văn phòng KeyLite K01: 20 chiếc × 170.000 đồng = 3.400.000 đồng.
+• Chuột Silent M02: 20 chiếc × 180.000 đồng = 3.600.000 đồng.
+• Cáp USB-C Power C01: 20 chiếc × 95.000 đồng = 1.900.000 đồng.
+• Giá đỡ laptop Lift S01: 20 chiếc × 230.000 đồng = 4.600.000 đồng.
+• Túi laptop Carry B01: 20 chiếc × 180.000 đồng = 3.600.000 đồng.
+Tổng giá trị nhập 17.100.000 đồng.
+
+Đơn mua PO-002 của Minh Châu Accessories: đặt 01/11/2026, nhận 10/11/2026, tình trạng đã nhận hàng.
+• Bàn phím không dây KeyDuo K02: 15 chiếc × 350.000 đồng = 5.250.000 đồng.
+• Hub USB-C Connect H01: 15 chiếc × 410.000 đồng = 6.150.000 đồng.
+• Webcam Meet W01: 15 chiếc × 470.000 đồng = 7.050.000 đồng.
+• Ổ cắm bàn Desk P01: 15 chiếc × 220.000 đồng = 3.300.000 đồng.
+• Bàn di chuột DeskMat T01: 15 chiếc × 55.000 đồng = 825.000 đồng.
+Tổng giá trị nhập 22.575.000 đồng.
+
+Đơn mua PO-003 của Tân Việt Distribution: đặt 01/11/2026, nhận 12/11/2026, tình trạng đã nhận hàng.
+• Chuột văn phòng Click M01: 18 chiếc × 80.000 đồng = 1.440.000 đồng.
+• Dock USB-C Connect Pro H02: 18 chiếc × 980.000 đồng = 17.640.000 đồng.
+• Tai nghe Call A01: 18 chiếc × 280.000 đồng = 5.040.000 đồng.
+• Đèn bàn Focus L01: 18 chiếc × 370.000 đồng = 6.660.000 đồng.
+Tổng giá trị nhập 30.780.000 đồng.
+
+Không có dữ liệu thanh toán nhà cung cấp nên không suy ra phải trả. Đề nghị mua thêm webcam đã duyệt nhưng chưa phát đơn mua và chưa nhập hàng.
+
+
+========================================================================
+9. BÁO CÁO KINH DOANH, TÀI CHÍNH VÀ CÔNG NỢ — HẠN CHẾ
+========================================================================
+
+Kỳ báo cáo: đơn đặt từ 01/11/2026 đến 30/11/2026, trạng thái đến 02/12/2026. Quyền xem: kế toán và giám đốc. Trong kỳ có 30 đơn, gồm 24 đã giao, 2 đang giao, 2 đã xác nhận chưa xuất và 2 đã hủy.
+
+Giá trị các đơn không hủy: 125.481.500 đồng.
+
+Tổng chứng từ đã xuất: 118.666.500 đồng.
+
+Tiền hàng đã xuất sau giảm, chưa gồm phí giao: 118.421.500 đồng.
+
+Phí giao đã tính: 245.000 đồng.
+
+Tiền đã nhận: 98.107.500 đồng.
+
+Phải thu theo chứng từ: 22.939.000 đồng.
+
+Công nợ quá hạn: 7.682.000 đồng.
+
+Ứng trước đơn chưa xuất: 2.380.000 đồng.
+
+Giá vốn hàng đã xuất: 72.860.000 đồng.
+
+Lãi gộp hàng hóa: 45.561.500 đồng.
+
+Yêu cầu hỗ trợ chưa hoàn tất: 5. Lãi gộp hàng hóa không phải lợi nhuận ròng. Chưa có dữ liệu lương, thuê kho, chi phí vận chuyển thực tế, thuế, marketing đã phát sinh và phải trả nhà cung cấp. Đối soát chứng từ bằng tiền đã nhận trừ ứng trước đơn chưa xuất, cộng phải thu. Lãi gộp bằng tiền hàng đã xuất sau giảm trừ giá vốn.
+
+
+Các khoản phải thu
+------------------
+
+Sao Mai Training — chứng từ INV-005, đơn ORD-005. Phát hành 07/11/2026, đến hạn 22/11/2026, tổng 15.364.000 đồng, đã trả 7.682.000 đồng, còn nợ 7.682.000 đồng. Đã quá hạn.
+
+Sao Mai Training — chứng từ INV-015, đơn ORD-015. Phát hành 17/11/2026, đến hạn 02/12/2026, tổng 6.916.000 đồng, đã trả 0 đồng, còn nợ 6.916.000 đồng. Chưa quá hạn tại ngày chốt.
+
+Bình Minh Office — chứng từ INV-017, đơn ORD-017. Phát hành 19/11/2026, đến hạn 04/12/2026, tổng 9.386.000 đồng, đã trả 4.693.000 đồng, còn nợ 4.693.000 đồng. Chưa quá hạn tại ngày chốt.
+
+Mộc Lam Design — chứng từ INV-027, đơn ORD-027. Phát hành 29/11/2026, đến hạn 14/12/2026, tổng 7.296.000 đồng, đã trả 3.648.000 đồng, còn nợ 3.648.000 đồng. Chưa quá hạn tại ngày chốt.
+
+
+========================================================================
+10. CƠ HỘI KINH DOANH VÀ KẾ HOẠCH MARKETING — NỘI BỘ
+========================================================================
+
+Trưởng kinh doanh và giám đốc xem danh sách cơ hội; kế hoạch marketing dành cho marketing, trưởng kinh doanh và giám đốc.
+
+Bình Minh Office — cơ hội LEAD-001, báo giá QT-032. Tình trạng đã gửi báo giá. Hành động tiếp theo: Theo dõi phản hồi ngày 2026-12-03.
+
+Mộc Lam Design — cơ hội LEAD-002, báo giá QT-034. Tình trạng đã gửi báo giá. Hành động tiếp theo: Xác nhận nhu cầu ngày 2026-12-04.
+
+Cửu Long Media — cơ hội LEAD-003, báo giá QT-033. Tình trạng không thành công. Hành động tiếp theo: Không tự gửi lại báo giá; ghi nhận khách chưa có ngân sách.
+
+An Gia Studio — cơ hội LEAD-004, báo giá QT-031. Tình trạng hết hiệu lực. Hành động tiếp theo: Nếu khách còn nhu cầu, lập báo giá mới.
+
+Báo giá không tự chuyển thành đơn hàng. Liên hệ lại phải qua nhân viên.
+
+
+Kế hoạch marketing tháng 12/2026
+--------------------------------
+
+Mục tiêu 25 lead phù hợp và 10 yêu cầu báo giá, chưa phải kết quả. Kênh: website, tư vấn bán hàng và email chỉ khách đã đồng ý marketing. 12 hồ sơ hiện đều khách chưa đồng ý nhận quảng cáo; không gửi quảng cáo cho nhóm này. Nội dung public MKT-001, không voucher. Đề nghị 4.000.000 đ hình ảnh/nội dung APR-005 đang chờ duyệt; chưa hạch toán chi phí. Đỗ Tuấn Kiệt phụ trách, báo cáo hàng tuần Trần Hải Minh.
+
+
+========================================================================
+11. QUY TRÌNH LÀM VIỆC NỘI BỘ VÀ HƯỚNG DẪN XỬ LÝ NGHIỆP VỤ
+========================================================================
+
+Các quy trình chung đã được ban hành nội bộ, nhân viên có thể xem trong phạm vi nhiệm vụ; không đồng nghĩa được xem dữ liệu riêng của phòng ban khác.
+
+
+Quy trình vận hành và phân quyền
+--------------------------------
+
+Kinh doanh nhận nhu cầu → phân loại khách → kiểm tương thích, giá, tồn → lập báo giá → khách chấp nhận → xác nhận đơn hàng và giữ hàng. Kho kiểm điều kiện xuất (khách cá nhân (B2C) đã trả đủ), xuất và tạo vận đơn; kế toán lập chứng từ thương mại; CSKH theo dõi giao và hỗ trợ. Báo giá hết hạn lập mới, không sửa bản đã chấp nhận; đang mở không giữ hàng. Hủy đơn chưa xuất cần phê duyệt và giải phóng giữ; không tự hoàn tiền.
+
+Tồn vật lý = đầu + nhập − xuất; khả dụng = vật lý − giữ. Đề xuất nhập khi khả dụng ≤15. Ticket đã xử lý chỉ nghĩa yêu cầu đã xử lý, không chứng minh đã đổi/sửa. Mục tiêu phản hồi thông thường 4 giờ làm việc, ưu tiên cao 1 giờ.
+
+Nguồn quyền chính quy chế phân quyền và access/policies.json. Public chỉ đọc tài liệu công bố; khách dùng hồ sơ rút gọn của mình; sales chỉ khách được giao; kho và CSKH dùng hồ sơ rút gọn đúng nghiệp vụ; giá vốn hàng bán và công nợ tổng chỉ finance/director, giá mua nhà cung cấp thêm warehouse. Không tin role do người dùng tự khai. Không tự thực hiện action write. Danh bạ HR-001 dành cho giám đốc.
+
+
+Lập và kiểm soát báo giá
+------------------------
+
+1. Xác minh khách và phân công phụ trách, phân loại khách cá nhân (B2C)/khách doanh nghiệp (B2B) theo hồ sơ.
+
+2. Lấy mã sản phẩm, số lượng, kỹ thuật và lịch giao.
+
+3. Tính giá trước giảm, mức giảm, phí giao, tổng theo chính sách giá hiện hành.
+
+4. Ngoại lệ tạo đề nghị theo quy chế hạn mức phê duyệt, không phát hành khi chờ duyệt.
+
+5. Phát hành báo giá, ghi phiên bản, người lập, hạn 7 ngày, điều khoản thanh toán.
+
+6. Ghi chấp nhận, kiểm tồn trước đơn hàng; đã chấp nhận không sửa, đang mở không giữ hàng, hết hiệu lực lập lại.
+
+7. Yêu cầu hóa đơn thuế chuyển finance. Không tự nhận đã gửi báo giá hoặc chấp nhận thay khách.
+
+
+Quản lý khách và cơ hội kinh doanh
+----------------------------------
+
+Tạo hồ sơ người liên hệ, kênh, khu vực, nhu cầu, consent, lịch sử, người phụ trách. Không tự bổ sung MST/địa chỉ/số điện thoại thiếu. khách chưa đồng ý nhận quảng cáo không gửi quảng cáo; liên hệ về đơn theo kênh được chọn. Lead lost chỉ mở lại khi có nhu cầu mới, quote đang mở theo dõi kế hoạch. Công nợ quá hạn chuyển finance và sales manager; không tự khóa khách hoặc thay điều khoản. Đổi phân công phụ trách cần sales manager phê duyệt.
+
+
+Tiếp nhận và xử lý CSKH
+-----------------------
+
+Xác thực mã khách hàng và mã đơn hàng, kiểm mã sản phẩm trong đơn; ghi kênh, triệu chứng, mức, người phụ trách. Normal mục tiêu 4 giờ làm việc; ưu tiên cao 1 giờ; không đo SLA thiếu timestamp/lịch nghỉ. Phân loại tương thích, lỗi thiết bị, giao hàng, đổi trả, thanh toán. Open → đang xử lý → chờ khách phản hồi nếu chờ thông tin → đã xử lý khi có bằng chứng xử lý.
+
+Sự cố điện ưu tiên ngừng sử dụng, ngắt nguồn nếu an toàn; không tự tháo sửa. Kiểm chính sách, ngày giao, ngoại quan, thông tin host. TKT-009 thiếu thông tin host, APR-002 bản nháp; chưa duyệt đổi. TKT-007 đóng liên hệ an toàn, chưa xác nhận lỗi sản xuất. Giao chậm chuyển Đặng Minh Khôi; công nợ Hoàng Anh Thư; đổi/hoàn theo quy chế hạn mức phê duyệt. Chỉ chia sẻ phần khách được phép.
+
+
+Quy trình đổi trả và bảo hành (RMA)
+-----------------------------------
+
+requested → eligibility_check → pending_approval → đã duyệt/đã từ chối → received → inspected → executed → closed. Kiểm ngày giao: lỗi sản xuất trong 7 ngày, đổi ý trong 3 ngày còn niêm phong; hết hạn đổi có thể còn bảo hành. Thiếu ngày giao không tính hạn. Khi được duyệt nhận kiểm tra, lập phiếu, kiểm phụ kiện, mã sản phẩm, cách ly hàng chờ kiểm; không cộng tồn khả dụng. Duyệt đổi khác xuất hàng thay thế. Hoàn tiền kiểm tiền đã nhận và phê duyệt kế toán/giám đốc. Chưa có đổi/hoàn đã thực hiện trong kỳ.
+
+
+Mẫu phản hồi khách hàng
+-----------------------
+
+Chờ thông tin: “Anh/chị vui lòng cung cấp model laptop, thông tin USB-C/DP Alt Mode, màn hình và cáp HDMI để bên em đối chiếu.”
+
+Giao chậm: “Đơn đang vận chuyển, ngày giao dự kiến (ETA) đã qua nhưng chưa có xác nhận giao. Bên em sẽ chuyển vận hành kiểm tra, chưa thể xác nhận ngày giao dự kiến (ETA) mới.”
+
+Đổi chưa duyệt: “Yêu cầu đã tiếp nhận, cần kiểm điều kiện và lỗi thực tế; chưa có quyết định đổi.”
+
+Đã thanh toán chưa xuất: “Đơn đã ghi nhận thanh toán, đang chờ xuất kho, chưa có mã vận đơn.”
+
+Thiếu quyền: “Vui lòng xác thực tài khoản sở hữu đơn; không cung cấp thông tin đơn của khách khác.”
+
+Đây là mẫu soạn thảo, không phải tin nhắn đã gửi.
+
+
+Giữ hàng, xuất kho và giao hàng
+-------------------------------
+
+Confirmed → giữ mã sản phẩm/số lượng → kiểm thanh toán khách cá nhân (B2C) hoặc điều khoản khách doanh nghiệp (B2B) → đóng gói → xuất và vận đơn → bàn giao → xác nhận giao. Shipped khác đã giao. ngày giao dự kiến (ETA) quá hạn không tự sửa ngày giao; chuyển điều phối. Kiểm tồn vật lý, giữ và khả dụng; thiếu hàng báo thiếu hoặc đề xuất giao đợt cần khách đồng ý. Hủy đã xác nhận giải phóng giữ sau phê duyệt; đã xuất chuyển tiếp nhận đổi trả/bảo hành. Phiếu kho không chứa công nợ/giá bán.
+
+
+Mua hàng và kiểm nhập
+---------------------
+
+Khi tồn khả dụng ≤15 hoặc có nhu cầu dự báo, kiểm lead time, tồn giữ và đơn mua hàng mở; lập đề nghị mã sản phẩm, số lượng, đơn giá, tổng, nhà cung cấp. Duyệt theo quy chế hạn mức phê duyệt; chỉ phát đơn mua hàng khi đã duyệt. Nhận kiểm số lượng, ngoại quan, mã sản phẩm, giá; hàng không đạt cách ly. APR-003 đã duyệt dự phòng 20 W01 nhưng chưa phát đơn mua hàng, chưa nhập. Không suy ra tồn tăng.
+
+
+Đối soát và thu hồi công nợ
+---------------------------
+
+Đối chiếu chứng từ thương mại với đơn hàng đã xuất và thanh toán đã xác nhận. Phải thu = chứng từ thương mại − thanh toán theo đơn. Quá hạn khi due_on < ngày chốt và còn nợ; đúng ngày chốt chưa quá hạn. Ứng trước đơn chưa xuất không phải chứng từ đã xuất. Finance theo dõi và soạn nhắc, không tự gửi chatbot. Không cung cấp tài khoản ngân hàng chưa xác minh. Tranh chấp kiểm chứng từ/ticket, trình giám đốc nếu cần đổi điều khoản. Không sửa thanh toán đã xác nhận.
+
+
+========================================================================
+12. QUẢN TRỊ, QUYỀN XEM, SỬA VÀ PHÊ DUYỆT TÀI LIỆU
+========================================================================
+
+Quy chế có hiệu lực 02/12/2026. Mặc định từ chối truy cập khi chưa xác minh danh tính hoặc phạm vi. Quyền xem, sửa bản nháp, trình duyệt, phê duyệt, ban hành và thực hiện là các quyền độc lập. Người lập không tự duyệt, kể cả giám đốc. Tài liệu đã ban hành không sửa trực tiếp; phải tạo phiên bản mới. Tài liệu đang chờ hoặc bị từ chối không được sử dụng như quy định hiện hành.
+
+
+Tài liệu công khai
+------------------
+
+Được xem: khách chưa đăng nhập; khách hàng đã xác thực; nhân viên kinh doanh; trưởng kinh doanh; CSKH; điều phối kho; kế toán; marketing; giám đốc.
+Được sửa bản nháp: người phụ trách tài liệu.
+Được phê duyệt: người duyệt được chỉ định.
+
+
+Chính sách lịch sử
+------------------
+
+Được xem: khách chưa đăng nhập; khách hàng đã xác thực; nhân viên kinh doanh; trưởng kinh doanh; CSKH; điều phối kho; kế toán; marketing; giám đốc.
+Được sửa bản nháp: không cấp quyền sửa.
+Được phê duyệt: không cấp quyền duyệt. Chỉ dùng khi hỏi rõ lịch sử, không dùng làm giá hiện hành.
+
+
+Quy trình chung nội bộ
+----------------------
+
+Được xem: nhân viên kinh doanh; trưởng kinh doanh; CSKH; điều phối kho; kế toán; marketing; giám đốc.
+Được sửa bản nháp: người phụ trách tài liệu.
+Được phê duyệt: người duyệt được chỉ định.
+
+
+Hồ sơ CRM
+---------
+
+Được xem: nhân viên kinh doanh được giao phụ trách; trưởng kinh doanh; giám đốc.
+Được sửa bản nháp: nhân viên kinh doanh được giao phụ trách.
+Được phê duyệt: trưởng kinh doanh.
+
+
+Báo giá đầy đủ
+--------------
+
+Được xem: nhân viên kinh doanh được giao phụ trách; trưởng kinh doanh; kế toán; giám đốc.
+Được sửa bản nháp: nhân viên kinh doanh được giao phụ trách.
+Được phê duyệt: trưởng kinh doanh. Báo giá đã chấp nhận không được sửa trực tiếp.
+
+
+Đơn hàng đầy đủ
+---------------
+
+Được xem: nhân viên kinh doanh được giao phụ trách; trưởng kinh doanh; kế toán; giám đốc.
+Được sửa bản nháp: nhân viên kinh doanh được giao phụ trách.
+Được phê duyệt: trưởng kinh doanh.
+
+
+Hồ sơ CSKH nội bộ
+-----------------
+
+Được xem: CSKH; giám đốc.
+Được sửa bản nháp: CSKH.
+Được phê duyệt: giám đốc.
+
+
+Tồn kho
+-------
+
+Được xem: điều phối kho; trưởng kinh doanh; giám đốc.
+Được sửa bản nháp: điều phối kho.
+Được phê duyệt: giám đốc.
+
+
+Mua hàng và nhà cung cấp
+------------------------
+
+Được xem: điều phối kho; kế toán; giám đốc.
+Được sửa bản nháp: điều phối kho.
+Được phê duyệt: giám đốc.
+
+
+Tài chính
+---------
+
+Được xem: kế toán; giám đốc.
+Được sửa bản nháp: kế toán.
+Được phê duyệt: giám đốc.
+
+
+Cơ hội kinh doanh
+-----------------
+
+Được xem: trưởng kinh doanh; giám đốc.
+Được sửa bản nháp: trưởng kinh doanh.
+Được phê duyệt: giám đốc.
+
+
+Kế hoạch marketing
+------------------
+
+Được xem: marketing; trưởng kinh doanh; giám đốc.
+Được sửa bản nháp: marketing.
+Được phê duyệt: giám đốc.
+
+
+Hồ sơ nhân sự
+-------------
+
+Được xem: giám đốc.
+Được sửa bản nháp: người phụ trách tài liệu.
+Được phê duyệt: không cấp quyền duyệt. Chưa có người duyệt độc lập được chỉ định.
+
+
+Đề nghị phê duyệt
+-----------------
+
+Được xem: giám đốc; nhân viên kinh doanh có tham gia đề nghị; trưởng kinh doanh có tham gia đề nghị; CSKH có tham gia đề nghị; điều phối kho có tham gia đề nghị; kế toán có tham gia đề nghị; marketing có tham gia đề nghị.
+Được sửa bản nháp: người lập đề nghị.
+Được phê duyệt: người đang được giao duyệt.
+
+
+Thông tin tài khoản khách hàng
+------------------------------
+
+Được xem: khách hàng đã xác thực đối với hồ sơ của chính mình.
+Được sửa bản nháp: không cấp quyền sửa.
+Được phê duyệt: không cấp quyền duyệt.
+
+
+Phiếu thông tin hỗ trợ đơn hàng
+-------------------------------
+
+Được xem: CSKH; giám đốc.
+Được sửa bản nháp: không cấp quyền sửa.
+Được phê duyệt: không cấp quyền duyệt.
+
+
+Phiếu điều phối kho
+-------------------
+
+Được xem: điều phối kho; giám đốc.
+Được sửa bản nháp: không cấp quyền sửa.
+Được phê duyệt: không cấp quyền duyệt.
+
+Hồ sơ rút gọn của khách gồm báo giá, đơn hàng, số tiền đã nhận, tình trạng vận đơn, yêu cầu hỗ trợ của chính khách. Hồ sơ rút gọn của CSKH gồm khách liên quan, trạng thái đơn, SKU/số lượng, tình trạng thanh toán (đủ, thiếu, chưa thanh toán), ngày giao và vận đơn; không chứa giá vốn hoặc công nợ tổng. Phiếu kho gồm khu vực giao, ghi chú giao, SKU/số lượng, điều kiện xuất và vận đơn; không chứa giá bán hay công nợ. Không để lộ thông tin ngoài phạm vi qua trích dẫn, tổng hợp hoặc metadata. Dữ liệu đa khách chỉ dùng ở backend đã xác thực. Phải lọc quyền trước tìm kiếm và kiểm tra lại trước trả lời. Bộ hồ sơ quy định quyền nghiệp vụ, không cung cấp công cụ thực thi giao dịch.
+
+
+Soạn thảo và ban hành
+---------------------
+
+Mỗi tài liệu có mã, phiên bản, người phụ trách, người duyệt, trạng thái, phạm vi quyền và ngày chốt. Luồng: bản nháp → chờ duyệt → đã duyệt → ban hành; bản bị từ chối quay về bản nháp mới, bản bị thay thế lưu lịch sử. Người soạn nộp lý do, tác động và nguồn; người duyệt độc lập có thể trả lại. Người có quyền ban hành kiểm hiệu lực, phạm vi và quyết định. Ghi lại người thực hiện, ngày, trạng thái trước/sau và lý do. Không xóa lịch sử hoặc tự duyệt thay khi chưa được ủy quyền.
+
+
+Hạn mức phê duyệt
+-----------------
+
+Báo giá đúng chính sách: nhân viên kinh doanh phụ trách lập, không cần duyệt ngoại lệ; kiểm giá và tồn trước xác nhận đơn.
+Ngoại lệ chiết khấu thêm tối đa 2 điểm phần trăm, tổng giảm không quá 10%, đơn không quá 50 triệu đồng: trưởng kinh doanh duyệt. Vượt một trong các ngưỡng: trưởng kinh doanh duyệt trước, giám đốc duyệt sau. Chưa duyệt không phát hành.
+Đổi bảo hành: CSKH lập, giám đốc duyệt sau xác minh lỗi, hạn và tồn.
+Hoàn tiền: CSKH lập, kế toán kiểm tiền đã nhận và duyệt, giám đốc duyệt tiếp; kế toán thực hiện riêng.
+Mua hàng không quá 20 triệu đồng: kho lập, giám đốc duyệt; trên 20 triệu đồng: kế toán kiểm ngân sách và duyệt trước giám đốc.
+Chính sách hoặc chiến dịch: chủ tài liệu lập, giám đốc duyệt; công bố đúng hiệu lực. Không bỏ cấp, không tự duyệt, không thực hiện khi đang chờ. Hạn mức áp dụng đề nghị mới từ 02/12/2026, không hồi tố tháng 11.
+
+
+Người phụ trách và người duyệt các nhóm tài liệu
+------------------------------------------------
+
+Thông tin công ty và chiến dịch công khai: Đỗ Tuấn Kiệt phụ trách, Trần Hải Minh duyệt. Chính sách giá, danh mục, hướng dẫn mua: Nguyễn Thảo Vy phụ trách, Trần Hải Minh duyệt. Chính sách giao hàng: Đặng Minh Khôi phụ trách, Trần Hải Minh duyệt. Hồ sơ kỹ thuật sản phẩm: Bùi Thanh Hà phụ trách, Nguyễn Thảo Vy duyệt. FAQ, đổi trả và trung tâm hỗ trợ: Bùi Thanh Hà phụ trách, Trần Hải Minh duyệt. Quy trình kinh doanh và quản trị: Nguyễn Thảo Vy phụ trách, Trần Hải Minh duyệt. Quy trình kho: Đặng Minh Khôi phụ trách, Trần Hải Minh duyệt. Quy trình CSKH: Bùi Thanh Hà phụ trách, Trần Hải Minh duyệt. Tài chính: Hoàng Anh Thư phụ trách, Trần Hải Minh duyệt. Kế hoạch marketing: Đỗ Tuấn Kiệt phụ trách, Trần Hải Minh duyệt. CRM, đơn hàng và báo giá: nhân viên phụ trách từng khách lập, Nguyễn Thảo Vy duyệt theo quy chế. Hồ sơ ticket: Bùi Thanh Hà phụ trách, Trần Hải Minh duyệt. Hồ sơ nhân sự: Trần Hải Minh phụ trách; không có người duyệt độc lập.
+
+
+========================================================================
+13. HỒ SƠ ĐỀ NGHỊ PHÊ DUYỆT VÀ LỊCH SỬ QUYẾT ĐỊNH
+========================================================================
+
+Giám đốc xem các đề nghị; nhân viên khác chỉ xem đề nghị mà mình tham gia. Người đang được giao duyệt phải khác người lập. Duyệt không đồng nghĩa đã thực hiện.
+
+
+ngoại lệ chiết khấu — phiếu APR-001
+-----------------------------------
+
+Ngày lập 02/12/2026. Liên quan báo giá của Mộc Lam Design (QT-034). Người lập Lê Quốc An (Chuyên viên B2B A). Những người tham gia: Lê Quốc An (Chuyên viên B2B A); Nguyễn Thảo Vy (Trưởng kinh doanh). Trạng thái chờ phê duyệt. Người đang được giao duyệt: Nguyễn Thảo Vy (Trưởng kinh doanh).
+Nội dung: Thêm 1 điểm % chiết khấu trên mức chuẩn; chưa sửa QT-034.
+Giá trị tham chiếu: 12.480.000 đồng. Lý do: Khách cần đồng bộ thiết bị cho đợt mở rộng.
+Thực hiện: chưa thực hiện.
+
+Lịch sử quyết định:
+
+• 02/12/2026 — Lê Quốc An (Chuyên viên B2B A): khởi tạo sang bản nháp. Khởi tạo.
+
+• 02/12/2026 — Lê Quốc An (Chuyên viên B2B A): bản nháp sang chờ phê duyệt. Nộp xem xét.
+
+
+đổi hàng bảo hành — phiếu APR-002
+---------------------------------
+
+Ngày lập 02/12/2026. Liên quan yêu cầu Yêu cầu đổi dock do nghi lỗi HDMI của Bùi Gia Khánh (TKT-009). Người lập Bùi Thanh Hà (Chuyên viên CSKH). Những người tham gia: Bùi Thanh Hà (Chuyên viên CSKH); Trần Hải Minh (Giám đốc). Trạng thái bản nháp. Người đang được giao duyệt: không có ở trạng thái hiện tại.
+Nội dung: Đề nghị kiểm tra điều kiện đổi 1 dock H02; chưa nộp duyệt.
+Giá trị tham chiếu: 1.590.000 đồng. Lý do: Thiếu model host/DP Alt Mode và kết quả xác minh lỗi.
+Thực hiện: chưa thực hiện.
+
+Lịch sử quyết định:
+
+• 02/12/2026 — Bùi Thanh Hà (Chuyên viên CSKH): khởi tạo sang bản nháp. Khởi tạo.
+
+
+mua hàng — phiếu APR-003
+------------------------
+
+Ngày lập 02/12/2026. Liên quan kho tại TP.HCM (WH-001). Người lập Đặng Minh Khôi (Điều phối kho). Những người tham gia: Đặng Minh Khôi (Điều phối kho); Trần Hải Minh (Giám đốc). Trạng thái đã phê duyệt. Người đang được giao duyệt: không có ở trạng thái hiện tại.
+Nội dung: Mua dự phòng 20 W01 với giá tham chiếu 470.000 đ/chiếc.
+Giá trị tham chiếu: 9.400.000 đồng. Lý do: Chuẩn bị nhu cầu tháng 12; tồn chưa chạm điểm đặt lại, đã duyệt ngoại lệ mua dự phòng.
+Thực hiện: chưa thực hiện.
+
+Lịch sử quyết định:
+
+• 02/12/2026 — Đặng Minh Khôi (Điều phối kho): khởi tạo sang bản nháp. Khởi tạo.
+
+• 02/12/2026 — Đặng Minh Khôi (Điều phối kho): bản nháp sang chờ phê duyệt. Nộp xem xét.
+
+• 02/12/2026 — Trần Hải Minh (Giám đốc): chờ phê duyệt sang đã phê duyệt. Chuẩn bị nhu cầu tháng 12; tồn chưa chạm điểm đặt lại, đã duyệt ngoại lệ mua dự phòng..
+
+
+ngoại lệ chiết khấu — phiếu APR-004
+-----------------------------------
+
+Ngày lập 02/12/2026. Liên quan báo giá của Bình Minh Office (QT-032). Người lập Phạm Ngọc Linh (Chuyên viên B2B B). Những người tham gia: Phạm Ngọc Linh (Chuyên viên B2B B); Nguyễn Thảo Vy (Trưởng kinh doanh). Trạng thái đã từ chối. Người đang được giao duyệt: không có ở trạng thái hiện tại.
+Nội dung: Thêm 2 điểm % chiết khấu.
+Giá trị tham chiếu: 6.600.000 đồng. Lý do: Chưa đủ căn cứ giá cạnh tranh; giữ báo giá chuẩn.
+Thực hiện: chưa thực hiện.
+
+Lịch sử quyết định:
+
+• 02/12/2026 — Phạm Ngọc Linh (Chuyên viên B2B B): khởi tạo sang bản nháp. Khởi tạo.
+
+• 02/12/2026 — Phạm Ngọc Linh (Chuyên viên B2B B): bản nháp sang chờ phê duyệt. Nộp xem xét.
+
+• 02/12/2026 — Nguyễn Thảo Vy (Trưởng kinh doanh): chờ phê duyệt sang đã từ chối. Chưa đủ căn cứ giá cạnh tranh; giữ báo giá chuẩn..
+
+
+ngân sách marketing — phiếu APR-005
+-----------------------------------
+
+Ngày lập 02/12/2026. Liên quan kế hoạch marketing tháng 12. Người lập Đỗ Tuấn Kiệt (Marketing). Những người tham gia: Đỗ Tuấn Kiệt (Marketing); Trần Hải Minh (Giám đốc). Trạng thái chờ phê duyệt. Người đang được giao duyệt: Trần Hải Minh (Giám đốc).
+Nội dung: Ngân sách hình ảnh và nội dung tháng 12.
+Giá trị tham chiếu: 4.000.000 đồng. Lý do: Chưa phát sinh chi phí.
+Thực hiện: chưa thực hiện.
+
+Lịch sử quyết định:
+
+• 02/12/2026 — Đỗ Tuấn Kiệt (Marketing): khởi tạo sang bản nháp. Khởi tạo.
+
+• 02/12/2026 — Đỗ Tuấn Kiệt (Marketing): bản nháp sang chờ phê duyệt. Nộp xem xét.
+
+
+hoàn tiền — phiếu APR-006
+-------------------------
+
+Ngày lập 02/12/2026. Liên quan đơn của Trần Nhật Nam (ORD-030). Người lập Bùi Thanh Hà (Chuyên viên CSKH). Những người tham gia: Bùi Thanh Hà (Chuyên viên CSKH); Hoàng Anh Thư (Kế toán); Trần Hải Minh (Giám đốc). Trạng thái bản nháp. Người đang được giao duyệt: không có ở trạng thái hiện tại.
+Nội dung: Chuẩn bị phương án hoàn tiền nếu khách yêu cầu hủy.
+Giá trị tham chiếu: 2.380.000 đồng. Lý do: Chưa có yêu cầu hủy xác thực; chưa nộp duyệt.
+Thực hiện: chưa thực hiện.
+
+Lịch sử quyết định:
+
+• 02/12/2026 — Bùi Thanh Hà (Chuyên viên CSKH): khởi tạo sang bản nháp. Khởi tạo.
+
+
+========================================================================
+14. GHI CHÚ VỀ SỬ DỤNG THÔNG TIN
+========================================================================
+
+Dữ liệu được chốt tại ngày 02/12/2026, không phải tồn kho hoặc trạng thái thời gian thực. Không suy đoán số tài khoản, mã số thuế, địa chỉ đường/số nhà, chứng nhận, công suất, giá hay quyền chưa có nguồn. Số điện thoại được che; email sử dụng miền .invalid. Các số liệu giao dịch chỉ dùng trong bộ hồ sơ này; không phải chứng từ thuế hoặc căn cứ thanh toán thực tế. Nội dung tổng hợp dùng cho kiểm thử và trình diễn, các danh tính và giao dịch là hư cấu. Bản quản trị này có dữ liệu hạn chế, không đưa nguyên văn cho chatbot công khai.
