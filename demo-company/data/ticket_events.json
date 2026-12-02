@@ -1,0 +1,234 @@
+[
+  {
+    "event_id": "TE-001",
+    "ticket_id": "TKT-001",
+    "on": "2026-11-07",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Receiver không nhận"
+  },
+  {
+    "event_id": "TE-002",
+    "ticket_id": "TKT-001",
+    "on": "2026-11-07",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Kiểm receiver và pin AA"
+  },
+  {
+    "event_id": "TE-003",
+    "ticket_id": "TKT-001",
+    "on": "2026-11-07",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "Hướng dẫn cắm receiver USB-A, thay pin AA; khách xác nhận sử dụng được."
+  },
+  {
+    "event_id": "TE-004",
+    "ticket_id": "TKT-002",
+    "on": "2026-11-11",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Màn báo no signal"
+  },
+  {
+    "event_id": "TE-005",
+    "ticket_id": "TKT-002",
+    "on": "2026-11-11",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Host không có DP Alt Mode theo ghi nhận"
+  },
+  {
+    "event_id": "TE-006",
+    "ticket_id": "TKT-002",
+    "on": "2026-11-11",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "Host không hỗ trợ DP Alt Mode; tư vấn kiểm tra thông số laptop, không xác định lỗi hub."
+  },
+  {
+    "event_id": "TE-007",
+    "ticket_id": "TKT-003",
+    "on": "2026-11-12",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Cần hai màn ngoài"
+  },
+  {
+    "event_id": "TE-008",
+    "ticket_id": "TKT-003",
+    "on": "2026-11-12",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "H02 chỉ một HDMI"
+  },
+  {
+    "event_id": "TE-009",
+    "ticket_id": "TKT-003",
+    "on": "2026-11-12",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "H02 có một HDMI, không hỗ trợ cam kết hai màn hình độc lập."
+  },
+  {
+    "event_id": "TE-010",
+    "ticket_id": "TKT-004",
+    "on": "2026-11-13",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Chưa biết mở nấc"
+  },
+  {
+    "event_id": "TE-011",
+    "ticket_id": "TKT-004",
+    "on": "2026-11-13",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Hướng dẫn 6 nấc và tải ≤5 kg"
+  },
+  {
+    "event_id": "TE-012",
+    "ticket_id": "TKT-004",
+    "on": "2026-11-13",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "Gửi hướng dẫn mở 6 nấc và giới hạn 5 kg; khách đã xác nhận."
+  },
+  {
+    "event_id": "TE-013",
+    "ticket_id": "TKT-005",
+    "on": "2026-11-19",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Webcam không nhận trên một máy"
+  },
+  {
+    "event_id": "TE-014",
+    "ticket_id": "TKT-005",
+    "on": "2026-11-19",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Thử cổng và quyền camera"
+  },
+  {
+    "event_id": "TE-015",
+    "ticket_id": "TKT-005",
+    "on": "2026-11-20",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "Thử cổng USB khác, cấp quyền camera; nhận được hình, không đổi hàng."
+  },
+  {
+    "event_id": "TE-016",
+    "ticket_id": "TKT-006",
+    "on": "2026-11-19",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Mic không hoạt động"
+  },
+  {
+    "event_id": "TE-017",
+    "ticket_id": "TKT-006",
+    "on": "2026-11-19",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Kiểm mute, chọn USB headset"
+  },
+  {
+    "event_id": "TE-018",
+    "ticket_id": "TKT-006",
+    "on": "2026-11-19",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "Bỏ mute trên dây, chọn USB headset trong ứng dụng; khách xác nhận."
+  },
+  {
+    "event_id": "TE-019",
+    "ticket_id": "TKT-007",
+    "on": "2026-11-23",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Ổ cắm nóng bất thường"
+  },
+  {
+    "event_id": "TE-020",
+    "ticket_id": "TKT-007",
+    "on": "2026-11-23",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Ngừng dùng, chuyển kỹ thuật"
+  },
+  {
+    "event_id": "TE-021",
+    "ticket_id": "TKT-007",
+    "on": "2026-11-24",
+    "actor": "EMP-007",
+    "event": "resolved",
+    "detail": "Yêu cầu ngừng sử dụng, rút nguồn nếu an toàn; kỹ thuật tiếp nhận kiểm tra, khách xác nhận đã ngừng sử dụng; chưa kết luận lỗi, không xuất thay thế."
+  },
+  {
+    "event_id": "TE-022",
+    "ticket_id": "TKT-008",
+    "on": "2026-11-27",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Bluetooth ngắt quãng"
+  },
+  {
+    "event_id": "TE-023",
+    "ticket_id": "TKT-008",
+    "on": "2026-11-27",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Thiếu pin và OS"
+  },
+  {
+    "event_id": "TE-024",
+    "ticket_id": "TKT-009",
+    "on": "2026-11-29",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "HDMI H02 không lên"
+  },
+  {
+    "event_id": "TE-025",
+    "ticket_id": "TKT-009",
+    "on": "2026-11-29",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "Thiếu model host/DP Alt Mode, màn/cáp"
+  },
+  {
+    "event_id": "TE-026",
+    "ticket_id": "TKT-010",
+    "on": "2026-12-01",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Chưa nhận đơn"
+  },
+  {
+    "event_id": "TE-027",
+    "ticket_id": "TKT-010",
+    "on": "2026-12-01",
+    "actor": "EMP-007",
+    "event": "response_recorded",
+    "detail": "ETA 01/12 đã qua"
+  },
+  {
+    "event_id": "TE-028",
+    "ticket_id": "TKT-011",
+    "on": "2026-12-01",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Đã thanh toán, chưa xuất"
+  },
+  {
+    "event_id": "TE-029",
+    "ticket_id": "TKT-012",
+    "on": "2026-12-02",
+    "actor": "EMP-007",
+    "event": "opened",
+    "detail": "Laptop cần sạc 100 W"
+  }
+]
