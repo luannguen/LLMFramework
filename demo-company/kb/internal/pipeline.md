@@ -1,9 +1,12 @@
 ---
 doc_id: CRM-001
 visibility: internal
-revision: "1.0"
+revision: "2.0"
 as_of: 2026-12-02
-synthetic: true
+status: approved
+owner: EMP-002
+reviewer: EMP-001
+access_policy: pipeline
 ---
 # Pipeline kinh doanh B2B
 

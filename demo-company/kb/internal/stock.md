@@ -1,11 +1,14 @@
 ---
 doc_id: STOCK-001
 visibility: internal
-revision: "1.0"
+revision: "2.0"
 as_of: 2026-12-02
-synthetic: true
+status: approved
+owner: EMP-006
+reviewer: EMP-001
+access_policy: warehouse
 ---
-# Bảng tồn kho WH-001
+# Tồn kho WH-001
 
 Snapshot 2026-12-02; không phải tồn live.
 

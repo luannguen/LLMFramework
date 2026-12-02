@@ -1,13 +1,16 @@
 ---
 doc_id: FIN-001
 visibility: internal
-revision: "1.0"
+revision: "2.0"
 as_of: 2026-12-02
-synthetic: true
+status: approved
+owner: EMP-008
+reviewer: EMP-001
+access_policy: finance
 ---
 # Báo cáo kinh doanh và công nợ
 
-Phạm vi: đơn đặt tháng 11/2026, tình trạng chốt 2026-12-02. Chứng từ thương mại mô phỏng, không phải báo cáo tài chính pháp định. Tổng 30 đơn: 24 đã giao, 2 đang giao, 2 đã xác nhận chưa xuất, 2 đã hủy.
+Phạm vi: đơn đặt tháng 11/2026, tình trạng chốt 2026-12-02. Chứng từ thương mại, không phải báo cáo tài chính pháp định. Tổng 30 đơn: 24 đã giao, 2 đang giao, 2 đã xác nhận chưa xuất, 2 đã hủy.
 
 | Chỉ số | VND |
 |---|---:|
@@ -20,7 +23,7 @@ Phạm vi: đơn đặt tháng 11/2026, tình trạng chốt 2026-12-02. Chứng
 | Phải thu theo chứng từ | 22.939.000 đ |
 | Quá hạn | 7.682.000 đ |
 | Giá vốn hàng đã xuất | 72.860.000 đ |
-| Lãi gộp hàng hóa mô phỏng | 45.561.500 đ |
+| Lãi gộp hàng hóa | 45.561.500 đ |
 
 Đối soát: chứng từ = tiền đã nhận − ứng trước chưa xuất + phải thu. Lãi gộp hàng hóa = tiền hàng sau giảm − giá vốn; không phải lợi nhuận ròng; chưa có lương, thuê kho, phí vận chuyển thực tế, thuế, chi phí marketing hay công nợ nhà cung cấp.
 

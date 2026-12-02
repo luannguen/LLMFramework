@@ -1,0 +1,244 @@
+{
+  "version": "2.0",
+  "effective_from": "2026-12-02",
+  "default": "deny",
+  "rules": {
+    "public": {
+      "view": [
+        "public",
+        "customer",
+        "sales",
+        "sales_manager",
+        "support",
+        "warehouse",
+        "finance",
+        "marketing",
+        "director"
+      ],
+      "edit": [
+        "owner"
+      ],
+      "approve": [
+        "reviewer"
+      ]
+    },
+    "history": {
+      "view": [
+        "public",
+        "customer",
+        "sales",
+        "sales_manager",
+        "support",
+        "warehouse",
+        "finance",
+        "marketing",
+        "director"
+      ],
+      "edit": [],
+      "approve": [],
+      "condition": "explicit historical query only"
+    },
+    "staff": {
+      "view": [
+        "sales",
+        "sales_manager",
+        "support",
+        "warehouse",
+        "finance",
+        "marketing",
+        "director"
+      ],
+      "edit": [
+        "owner"
+      ],
+      "approve": [
+        "reviewer"
+      ]
+    },
+    "crm": {
+      "view": [
+        "sales:assigned",
+        "sales_manager",
+        "director"
+      ],
+      "edit": [
+        "sales:assigned"
+      ],
+      "approve": [
+        "sales_manager"
+      ]
+    },
+    "quote": {
+      "view": [
+        "sales:assigned",
+        "sales_manager",
+        "finance",
+        "director"
+      ],
+      "edit": [
+        "sales:assigned"
+      ],
+      "approve": [
+        "sales_manager"
+      ],
+      "condition": "only draft editable; accepted immutable"
+    },
+    "order": {
+      "view": [
+        "sales:assigned",
+        "sales_manager",
+        "finance",
+        "director"
+      ],
+      "edit": [
+        "sales:assigned"
+      ],
+      "approve": [
+        "sales_manager"
+      ]
+    },
+    "ticket": {
+      "view": [
+        "support",
+        "director"
+      ],
+      "edit": [
+        "support"
+      ],
+      "approve": [
+        "director"
+      ]
+    },
+    "warehouse": {
+      "view": [
+        "warehouse",
+        "sales_manager",
+        "director"
+      ],
+      "edit": [
+        "warehouse"
+      ],
+      "approve": [
+        "director"
+      ]
+    },
+    "purchase": {
+      "view": [
+        "warehouse",
+        "finance",
+        "director"
+      ],
+      "edit": [
+        "warehouse"
+      ],
+      "approve": [
+        "director"
+      ]
+    },
+    "finance": {
+      "view": [
+        "finance",
+        "director"
+      ],
+      "edit": [
+        "finance"
+      ],
+      "approve": [
+        "director"
+      ]
+    },
+    "pipeline": {
+      "view": [
+        "sales_manager",
+        "director"
+      ],
+      "edit": [
+        "sales_manager"
+      ],
+      "approve": [
+        "director"
+      ]
+    },
+    "marketing": {
+      "view": [
+        "marketing",
+        "sales_manager",
+        "director"
+      ],
+      "edit": [
+        "marketing"
+      ],
+      "approve": [
+        "director"
+      ]
+    },
+    "hr": {
+      "view": [
+        "director"
+      ],
+      "edit": [
+        "owner"
+      ],
+      "approve": [],
+      "condition": "independent alternate not configured"
+    },
+    "approval": {
+      "view": [
+        "director",
+        "sales:participant",
+        "sales_manager:participant",
+        "support:participant",
+        "warehouse:participant",
+        "finance:participant",
+        "marketing:participant"
+      ],
+      "edit": [
+        "requester"
+      ],
+      "approve": [
+        "current_approver"
+      ]
+    },
+    "customer_projection": {
+      "view": [
+        "customer:own"
+      ],
+      "edit": [],
+      "approve": []
+    },
+    "support_projection": {
+      "view": [
+        "support",
+        "director"
+      ],
+      "edit": [],
+      "approve": []
+    },
+    "warehouse_projection": {
+      "view": [
+        "warehouse",
+        "director"
+      ],
+      "edit": [],
+      "approve": []
+    }
+  },
+  "scope": {
+    "assigned": "trusted actor_id equals assigned_employee",
+    "own": "trusted customer_id equals document customer_id",
+    "participant": "trusted actor_id in document participants",
+    "owner": "trusted actor_id equals document owner",
+    "reviewer": "trusted actor_id equals reviewer",
+    "requester": "trusted actor_id equals owner",
+    "current_approver": "trusted actor_id equals current_approver"
+  },
+  "global": {
+    "read": "filter before retrieval; repeat before citations; history only explicit; raw data backend only",
+    "edit": "draft only; accepted transactions immutable; new revision for published documents",
+    "approve": "pending or pending_review only; actor must differ from owner and match assigned reviewer/current_approver; independent role grant also required",
+    "publish": "authorized publisher only after approval and effective date; no publisher runtime supplied",
+    "execute": "not provided; approval never implies execution"
+  },
+  "raw_data": "backend_only",
+  "trusted_principal": "derive from authentication, never user text"
+}

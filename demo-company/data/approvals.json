@@ -1,0 +1,105 @@
+[
+  {
+    "approval_id": "APR-001",
+    "type": "quote_exception",
+    "reference": "QT-034",
+    "requester": "EMP-003",
+    "participants": [
+      "EMP-003",
+      "EMP-002"
+    ],
+    "current_approver": "EMP-002",
+    "status": "pending",
+    "amount_vnd": 12480000,
+    "requested_change": "Thêm 1 điểm % chiết khấu trên mức chuẩn; chưa sửa QT-034.",
+    "reason": "Khách cần đồng bộ thiết bị cho đợt mở rộng.",
+    "created_on": "2026-12-02",
+    "executed": false
+  },
+  {
+    "approval_id": "APR-002",
+    "type": "warranty_exchange",
+    "reference": "TKT-009",
+    "requester": "EMP-007",
+    "participants": [
+      "EMP-007",
+      "EMP-001"
+    ],
+    "current_approver": null,
+    "status": "draft",
+    "amount_vnd": 1590000,
+    "requested_change": "Đề nghị kiểm tra điều kiện đổi 1 dock H02; chưa nộp duyệt.",
+    "reason": "Thiếu model host/DP Alt Mode và kết quả xác minh lỗi.",
+    "created_on": "2026-12-02",
+    "executed": false
+  },
+  {
+    "approval_id": "APR-003",
+    "type": "procurement",
+    "reference": "WH-001",
+    "requester": "EMP-006",
+    "participants": [
+      "EMP-006",
+      "EMP-001"
+    ],
+    "current_approver": null,
+    "status": "approved",
+    "amount_vnd": 9400000,
+    "requested_change": "Mua dự phòng 20 W01 với giá tham chiếu 470.000 đ/chiếc.",
+    "reason": "Chuẩn bị nhu cầu tháng 12; tồn chưa chạm điểm đặt lại, đã duyệt ngoại lệ mua dự phòng.",
+    "created_on": "2026-12-02",
+    "executed": false
+  },
+  {
+    "approval_id": "APR-004",
+    "type": "quote_exception",
+    "reference": "QT-032",
+    "requester": "EMP-004",
+    "participants": [
+      "EMP-004",
+      "EMP-002"
+    ],
+    "current_approver": null,
+    "status": "rejected",
+    "amount_vnd": 6600000,
+    "requested_change": "Thêm 2 điểm % chiết khấu.",
+    "reason": "Chưa đủ căn cứ giá cạnh tranh; giữ báo giá chuẩn.",
+    "created_on": "2026-12-02",
+    "executed": false
+  },
+  {
+    "approval_id": "APR-005",
+    "type": "marketing_budget",
+    "reference": "MKT-PLAN-001",
+    "requester": "EMP-009",
+    "participants": [
+      "EMP-009",
+      "EMP-001"
+    ],
+    "current_approver": "EMP-001",
+    "status": "pending",
+    "amount_vnd": 4000000,
+    "requested_change": "Ngân sách hình ảnh và nội dung tháng 12.",
+    "reason": "Chưa phát sinh chi phí.",
+    "created_on": "2026-12-02",
+    "executed": false
+  },
+  {
+    "approval_id": "APR-006",
+    "type": "refund",
+    "reference": "ORD-030",
+    "requester": "EMP-007",
+    "participants": [
+      "EMP-007",
+      "EMP-008",
+      "EMP-001"
+    ],
+    "current_approver": null,
+    "status": "draft",
+    "amount_vnd": 2380000,
+    "requested_change": "Chuẩn bị phương án hoàn tiền nếu khách yêu cầu hủy.",
+    "reason": "Chưa có yêu cầu hủy xác thực; chưa nộp duyệt.",
+    "created_on": "2026-12-02",
+    "executed": false
+  }
+]

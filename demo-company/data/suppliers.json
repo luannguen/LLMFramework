@@ -1,20 +1,32 @@
 [
   {
     "supplier_id": "SUP-001",
-    "name": "Nguồn hàng A (giả lập)",
+    "name": "An Phát Components",
     "lead_days": 7,
-    "terms": "Thanh toán 30 ngày sau nhận hàng"
+    "terms": "Thanh toán 30 ngày sau nhận hàng",
+    "contact_name": "Đinh Quốc Bảo",
+    "email": "supplier1@example.invalid",
+    "phone_display": "09xx xxx 301",
+    "status": "active"
   },
   {
     "supplier_id": "SUP-002",
-    "name": "Nguồn hàng B (giả lập)",
+    "name": "Minh Châu Accessories",
     "lead_days": 10,
-    "terms": "Thanh toán 15 ngày sau nhận hàng"
+    "terms": "Thanh toán 15 ngày sau nhận hàng",
+    "contact_name": "Ngô Mỹ Linh",
+    "email": "supplier2@example.invalid",
+    "phone_display": "09xx xxx 302",
+    "status": "active"
   },
   {
     "supplier_id": "SUP-003",
-    "name": "Nguồn hàng C (giả lập)",
+    "name": "Tân Việt Distribution",
     "lead_days": 5,
-    "terms": "Thanh toán khi nhận hàng"
+    "terms": "Thanh toán khi nhận hàng",
+    "contact_name": "Lý Văn Khang",
+    "email": "supplier3@example.invalid",
+    "phone_display": "09xx xxx 303",
+    "status": "active"
   }
 ]

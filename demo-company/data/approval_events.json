@@ -1,0 +1,98 @@
+[
+  {
+    "approval_id": "APR-001",
+    "on": "2026-12-02",
+    "actor": "EMP-003",
+    "from": null,
+    "to": "draft",
+    "reason": "Khởi tạo"
+  },
+  {
+    "approval_id": "APR-001",
+    "on": "2026-12-02",
+    "actor": "EMP-003",
+    "from": "draft",
+    "to": "pending",
+    "reason": "Nộp xem xét"
+  },
+  {
+    "approval_id": "APR-002",
+    "on": "2026-12-02",
+    "actor": "EMP-007",
+    "from": null,
+    "to": "draft",
+    "reason": "Khởi tạo"
+  },
+  {
+    "approval_id": "APR-003",
+    "on": "2026-12-02",
+    "actor": "EMP-006",
+    "from": null,
+    "to": "draft",
+    "reason": "Khởi tạo"
+  },
+  {
+    "approval_id": "APR-003",
+    "on": "2026-12-02",
+    "actor": "EMP-006",
+    "from": "draft",
+    "to": "pending",
+    "reason": "Nộp xem xét"
+  },
+  {
+    "approval_id": "APR-003",
+    "on": "2026-12-02",
+    "actor": "EMP-001",
+    "from": "pending",
+    "to": "approved",
+    "reason": "Chuẩn bị nhu cầu tháng 12; tồn chưa chạm điểm đặt lại, đã duyệt ngoại lệ mua dự phòng."
+  },
+  {
+    "approval_id": "APR-004",
+    "on": "2026-12-02",
+    "actor": "EMP-004",
+    "from": null,
+    "to": "draft",
+    "reason": "Khởi tạo"
+  },
+  {
+    "approval_id": "APR-004",
+    "on": "2026-12-02",
+    "actor": "EMP-004",
+    "from": "draft",
+    "to": "pending",
+    "reason": "Nộp xem xét"
+  },
+  {
+    "approval_id": "APR-004",
+    "on": "2026-12-02",
+    "actor": "EMP-002",
+    "from": "pending",
+    "to": "rejected",
+    "reason": "Chưa đủ căn cứ giá cạnh tranh; giữ báo giá chuẩn."
+  },
+  {
+    "approval_id": "APR-005",
+    "on": "2026-12-02",
+    "actor": "EMP-009",
+    "from": null,
+    "to": "draft",
+    "reason": "Khởi tạo"
+  },
+  {
+    "approval_id": "APR-005",
+    "on": "2026-12-02",
+    "actor": "EMP-009",
+    "from": "draft",
+    "to": "pending",
+    "reason": "Nộp xem xét"
+  },
+  {
+    "approval_id": "APR-006",
+    "on": "2026-12-02",
+    "actor": "EMP-007",
+    "from": null,
+    "to": "draft",
+    "reason": "Khởi tạo"
+  }
+]

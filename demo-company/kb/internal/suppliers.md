@@ -1,15 +1,18 @@
 ---
 doc_id: PUR-001
 visibility: internal
-revision: "1.0"
+revision: "2.0"
 as_of: 2026-12-02
-synthetic: true
+status: approved
+owner: EMP-006
+reviewer: EMP-001
+access_policy: purchase
 ---
 # Nhà cung cấp và mua hàng
 
-- SUP-001: Nguồn hàng A (giả lập); lead time 7 ngày; Thanh toán 30 ngày sau nhận hàng.
-- SUP-002: Nguồn hàng B (giả lập); lead time 10 ngày; Thanh toán 15 ngày sau nhận hàng.
-- SUP-003: Nguồn hàng C (giả lập); lead time 5 ngày; Thanh toán khi nhận hàng.
+- SUP-001: An Phát Components; lead time 7 ngày; Thanh toán 30 ngày sau nhận hàng.
+- SUP-002: Minh Châu Accessories; lead time 10 ngày; Thanh toán 15 ngày sau nhận hàng.
+- SUP-003: Tân Việt Distribution; lead time 5 ngày; Thanh toán khi nhận hàng.
 
 ### PO-001
 Nhà cung cấp SUP-001; đặt 2026-11-01; nhận 2026-11-08; trạng thái received.
