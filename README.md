@@ -1,6 +1,6 @@
 # LLMFramework
 
-**Trạng thái:** R00 — nghiên cứu vấn đề, chưa phê duyệt kiến trúc hoặc thực thi sản phẩm (2026-12-01).
+**Trạng thái:** R00 — nghiên cứu vấn đề, chưa phê duyệt kiến trúc hoặc thực thi sản phẩm (2026-12-03).
 
 Câu hỏi trung tâm (D04): **Làm thế nào để AI nhận diện đúng vấn đề trong ngữ cảnh thực tế và lựa chọn cách giải quyết bài toán phần mềm tối ưu?** Tối ưu có điều kiện theo mục tiêu, ràng buộc, bằng chứng, chi phí và rủi ro vòng đời; không đồng nhất với sinh code. Có thể không cần thay đổi phần mềm.
 
@@ -21,6 +21,8 @@ Sản phẩm nghiên cứu cần có: nền tảng tri thức versioned, phươn
 **D15 · 2026-12-01.** Chủ dự án xác nhận đích sử dụng là đưa LLMFramework vào tầng cao nhất của các dự án có LLM hỗ trợ sau này, với yêu cầu đáp ứng những tiêu chí đã đặt. L01 là phần đầu tiên đang được phát triển. Dự án có thể tiến hành tự áp dụng, kiểm tra tích hợp và đánh giá có đối chứng ngay trong phạm vi nghiên cứu.
 
 **Cách tích hợp đề xuất.** Chỉ dẫn chung định hướng cách agent hiểu yêu cầu, kiểm tra căn cứ, chọn hoặc bàn giao bước xử lý, quan sát kết quả và mở lại quyết định khi cần. Mỗi dự án tiếp nhận cung cấp mục tiêu nghiệp vụ, nguồn chuẩn, quyền công cụ và quy trình phê duyệt của mình. Hiện đã có [cách gắn L01 ở gốc dự án](docs/usage/L01-field-guide.md) và [đối chiếu tiêu chí với bằng chứng](docs/foundation/L01-evaluation.md#s64--mức-sẵn-sàng-cho-dự-án-tiếp-nhận). D15 xác nhận mục đích sử dụng. Kiến trúc thực thi, ngưỡng nghiệm thu và quyết định phát hành vẫn mở.
+
+**D16 · 2026-12-03.** L02 được định hướng phổ quát hơn phát triển phần mềm. [SDD software execution profile](docs/research/L02-sdd-profile.md) là ứng viên quy trình/công cụ cho case phần mềm, không phải định nghĩa L02 hoặc quyết định chọn runtime. Tiếp tục L01 đến mục tiêu và nghiệm thu theo bằng chứng.
 
 ## Tiếp tục từ checkpoint
 
@@ -65,7 +67,7 @@ Nếu tìm kiếm không trả kết quả, kiểm tra điểm vào này và tre
 - [R00 — So sánh giả thuyết](docs/research/R00-hypotheses.md)
 - [R00 — Bằng chứng và công trình liên quan](docs/research/R00-evidence.md)
 - [R00 — Thiết kế thực nghiệm sơ bộ](docs/research/R00-evaluation.md)
-- Nhật ký thảo luận: [2026-11-29](docs/discussions/2026-11-29.md), [2026-11-30](docs/discussions/2026-11-30.md), [2026-12-01](docs/discussions/2026-12-01.md)
+- Nhật ký thảo luận: [2026-11-29](docs/discussions/2026-11-29.md), [2026-11-30](docs/discussions/2026-11-30.md), [2026-12-01](docs/discussions/2026-12-01.md), [2026-12-03](docs/discussions/2026-12-03.md)
 - [Trạng thái và quyết định](docs/RESEARCH-STATE.md)
 - [Quy tắc đóng góp cho agent](AGENTS.md)
 

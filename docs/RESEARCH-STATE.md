@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
+Ngày: 2026-12-03 | R00 — OPEN | Baseline nghiên cứu v0.66 (draft)
 
-**Checkpoint hiện hành:** [L01-S66](checkpoints/L01-S66.md) — đã quan sát một phiên Codex Work Mode đọc từ chỉ dẫn gốc đến đúng tệp L01 v0.3.1.
+**Checkpoint hiện hành:** [L01-S67](checkpoints/L01-S67.md) — đối chiếu P1 và lưu SDD software execution profile ứng viên.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S66](../research/l01/s66/README.md) đã trả lời câu hỏi tích hợp trong một phiên Work Mode. Dừng nhánh nạp chỉ dẫn tại đây. Tiếp theo, đối chiếu chuẩn chấm P1 hiện có cho hai lỗi dẫn đến hành động sai (tuyên bố đủ căn cứ quá sớm và chặn thừa khi căn cứ vẫn hợp lệ). Ghi đúng phần có thể chấm từ nguồn độc lập và phần cần quyết định của owner trước holdout.
+- **Hành động kế tiếp:** [S67](../research/l01/s67/README.md) đã rerun 15 controls và đối chiếu M04/M05 theo contract SDD bên ngoài; P1 vẫn mở. Ưu tiên ca phân biệt prompt ngắn và L01 trên thay đổi material/irrelevant và action scope, oracle/review độc lập và budget được phép; nếu thiếu, chuẩn bị review packet, không giả lập kết quả model. Không mở L02 runtime hay lặp kiểm client.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
-- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D15 là quyết định đã xác nhận; D15 xác nhận mục tiêu tái sử dụng ở tầng cao nhất, D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+- **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D16 là quyết định đã xác nhận; D15 xác nhận mục tiêu tái sử dụng ở tầng cao nhất, D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S67 — P1 và SDD profile
+- D16: owner định hướng L02 có tính phổ quát; SDD là công cụ/case phần mềm, tiếp tục L01 đến mục tiêu. [Profile ứng viên](research/L02-sdd-profile.md) phân biệt scope, authority, solution selection, thực thi và outcome; chưa chốt kiến trúc hoặc bắt buộc workflow.
+- [RESULT](../research/l01/s67/README.md): S10 15/15 controls chạy lại trong JS isolate, cùng tác giả; đối chiếu tài liệu Spec Kit với sáu tình huống chấm thủ công, không model run. Không thêm metric/skill/runtime. P0–P4/H12 OPEN, E-B paused. E72–E73 là contract tài liệu, không bằng chứng hiệu quả.
 
 ## S66 — Client đọc chỉ dẫn từ gốc dự án
 - [Dấu đọc, phiên bản và câu trả lời](../research/l01/s66/README.md). Trong một phiên mới, agent mở `AGENTS.md` rồi đọc bản L01 v0.3.1 đã đối chiếu Git blob. Agent đưa ra hai nhãn theo đúng quy ước màn hình và giữ yêu cầu chỉ tư vấn.
@@ -180,6 +184,7 @@ Ngày: 2026-12-01 | R00 — OPEN | Baseline nghiên cứu v0.65 (draft)
 - D14: Yêu cầu tích hợp bài học hữu ích sau thảo luận đã được ghi tại S60 và AGENTS §14.
 
 - D15 (2026-12-01): Chủ dự án muốn LLMFramework trở thành nền tảng có thể đặt ở tầng cao nhất của các dự án sau này khi có LLM hỗ trợ, và phải đáp ứng các mục tiêu, tiêu chí đã đặt. Hiện chưa có tác vụ thực tế bên ngoài. Cách cung cấp chỉ dẫn, lựa chọn kiến trúc, số lớp và kết quả nghiệm thu vẫn cần căn cứ riêng.
+- D16 (2026-12-03): Chủ dự án yêu cầu dùng L01 phân tích SDD, đưa vào quy trình thực thi L02 như case phát triển phần mềm; L02 không dừng ở phần mềm, phải hướng tới tính phổ quát. Nếu L01 chưa hoàn thiện, tiếp tục đến mục tiêu. Đây là định hướng phạm vi và nghiên cứu, không nghiệm thu L01, không chốt kiến trúc L02, không cấp quyền production.
 
 ## Chưa quyết định
 Tên sản phẩm ngoài tên repo; phạm vi sản phẩm; kiến trúc, runtime, ngôn ngữ, DSL, registry, MCP, lưu trữ, stack đích, benchmark chính thức, giấy phép, mục tiêu hiệu năng. Không có code sản phẩm hoặc kết quả benchmark LLM; đã có kiểm tra hữu hạn và dry-run công cụ chấm (S08–S10).
