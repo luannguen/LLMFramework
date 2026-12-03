@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as d:
   rows.append({'case':name,'rc':r.returncode,'refs_correct':True})
  for name,other,expected in [('explicit-dependency-valid',a,True),('explicit-dependency-changed',c,False)]:
   git('update-ref',t,a);git('update-ref',u,other)
-  r=subprocess.run(['git','-C',d,'update-ref','--stdin'],input=f'verify {u} {a}\\nupdate {t} {b} {a}\\n',text=True,capture_output=True)
+  r=subprocess.run(['git','-C',d,'update-ref','--stdin'],input=f'verify {u} {a}\nupdate {t} {b} {a}\n',text=True,capture_output=True)
   assert (r.returncode==0)==expected and git('rev-parse',t).stdout.strip()==(b if expected else a) and git('rev-parse',u).stdout.strip()==other
   rows.append({'case':name,'rc':r.returncode,'refs_correct':True})
  print(json.dumps(rows,indent=2))
