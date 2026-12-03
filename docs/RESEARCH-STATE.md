@@ -1,16 +1,20 @@
 # Trạng thái nghiên cứu
 
-Ngày: 2026-12-03 | R00 — OPEN | Baseline nghiên cứu v0.66 (draft)
+Ngày: 2026-12-03 | R00 — OPEN | Baseline nghiên cứu v0.67 (draft)
 
-**Checkpoint hiện hành:** [L01-S67](checkpoints/L01-S67.md) — đối chiếu P1 và lưu SDD software execution profile ứng viên.
+**Checkpoint hiện hành:** [L01-S68](checkpoints/L01-S68.md) — bổ sung coverage L02 SDD, executable oracle và P1 review packet.
 
 ## Bàn giao hiện hành — đọc phần này trước
 - **Mục tiêu:** Đưa LLMFramework vào tầng định hướng cao nhất cho các dự án có LLM theo D15. L01 là phần nhận diện bài toán và readiness. Chọn việc theo các tiêu chí đã đặt ở D04–D10 và Evaluation.
 - **Dùng ngay:** [Agent Skill v0.3.1](../.agents/skills/l01/SKILL.md) và [hướng dẫn cài](usage/L01-field-guide.md), bản thực hành chưa nghiệm thu. [Nguồn chuẩn L01](foundation/L01-problem-foundation.md) chỉ đọc phần liên quan nếu cần giải quyết bất định có ảnh hưởng.
-- **Hành động kế tiếp:** [S67](../research/l01/s67/README.md) đã rerun 15 controls và đối chiếu M04/M05 theo contract SDD bên ngoài; P1 vẫn mở. Ưu tiên ca phân biệt prompt ngắn và L01 trên thay đổi material/irrelevant và action scope, oracle/review độc lập và budget được phép; nếu thiếu, chuẩn bị review packet, không giả lập kết quả model. Không mở L02 runtime hay lặp kiểm client.
+- **Hành động kế tiếp:** [S68](../research/l01/s68/README.md) có 6 ca Git thật và packet đối chứng material/irrelevant/action scope. Cần reviewer và runner model độc lập trong budget được phép để chốt rubric và chạy so sánh; nếu thiếu, tiến hành review phạm vi P0/P1 từ nguồn hiện có, không lặp probe hoặc tạo taxonomy mới. Không tự nghiệm thu hay mở L02 runtime.
 - **Tạm dừng:** pilot Gemini thủ công; E-B còn dở tại [S37](checkpoints/L01-S37.md), L-B và D-pair/independent review còn thiếu. Không yêu cầu user chuyển tiếp kết quả mặc định; chỉ mở lại khi có câu hỏi material hoặc owner yêu cầu.
 - **Giới hạn:** H12/L01 OPEN; không tự phê duyệt kiến trúc, runtime, L02, ngưỡng nghiệm thu, chi phí API hay quyền production. Không coi bản thực hành là đã chứng minh hiệu quả.
 - **Khôi phục:** đọc checkpoint hiện hành liên kết ở trên; phần lịch sử dưới đây là provenance theo thời điểm, không phải danh sách công việc đang chờ chạy. D01–D16 là quyết định đã xác nhận; D15 xác nhận mục tiêu tái sử dụng ở tầng cao nhất, D14 làm rõ tích hợp tri thức (AGENTS §14); D13 chỉ xác nhận phương pháp ra quyết định. Nếu có xung đột hoặc mục tiêu đổi, tra nguồn chuẩn/decision liên quan trước khi sửa.
+
+## S68 — Coverage năng lực và P1
+- [PROPOSAL] [SDD profile §6](research/L02-sdd-profile.md#6-s68--capability-coverage-and-decision-rules-research-candidates): C01–C22, phân bổ L01/L02/shared, adaptive routes, controls và điều kiện bác bỏ. Đối chiếu E74–E79: Spec Kit đã có assessment/bugfix/customization/workflows, cần đối chứng mạnh; NASA/NIST/SRE cung cấp prior art, không bằng chứng ưu thế.
+- [RESULT] [S68](../research/l01/s68/README.md): 6/6 ca Git 2.47.3 tại repo tạm khớp precondition và outcome; packet đối chứng chưa chạy model. Không thêm axiom/metric/skill/runtime. P0–P4/H12 OPEN, E-B paused. D01–D16 giữ nguyên.
 
 ## S67 — P1 và SDD profile
 - D16: owner định hướng L02 có tính phổ quát; SDD là công cụ/case phần mềm, tiếp tục L01 đến mục tiêu. [Profile ứng viên](research/L02-sdd-profile.md) phân biệt scope, authority, solution selection, thực thi và outcome; chưa chốt kiến trúc hoặc bắt buộc workflow.
