@@ -1,4 +1,4 @@
-# MEMORY — M01
+# MEMORY — M02
 
 Cập nhật: 2026-12-10 | Điểm vào duy nhất của trạng thái hiện hành trên main.
 Đây là bản tổng hợp để khôi phục công việc, không phải bằng chứng độc lập.
@@ -13,9 +13,9 @@ Cập nhật: 2026-12-10 | Điểm vào duy nhất của trạng thái hiện h�
 - L01/L02 cũ là tài sản tham chiếu, không phải roadmap hiện hành. Chỉ truy xuất khi giúp giải quyết việc đang làm.
 
 ## Trạng thái và việc tiếp theo
-- Đã đọc M00 trên nhánh thử nghiệm để khôi phục mục tiêu và next action; đây là lần áp dụng đọc bộ nhớ trong một lượt tiếp nối, chưa phải thử nghiệm phiên độc lập.
+- Đã áp dụng đọc M00 trên nhánh thử nghiệm; ngày 2026-12-10, trong cuộc trò chuyện mới, đọc thành công M01 trên main trước AGENTS.md theo chỉ dẫn trực tiếp của chủ dự án. Đã khôi phục mục tiêu, quyết định, trạng thái và bước tiếp theo mà không đọc archive hoặc node dài hạn. Đây là kiểm tra khôi phục có chỉ dẫn, chưa chứng minh tự nạp hay khả năng khôi phục khi không có ngữ cảnh bổ trợ.
 - Main mới được thiết kế gọn với MEMORY, AGENTS, README, chỉ mục và node quyết định. Lịch sử cũ đã được xác minh lưu ở archive/l01-s68 trước khi chuyển main.
-- Next: dùng file này trên yêu cầu thực tế; xác định thông tin cần đọc, thực hiện, cập nhật có chọn lọc rồi kiểm tra khả năng khôi phục bằng phiên mới. Chỉ bổ sung mẫu node/quy tắc truy xuất khi có nhu cầu, không dựng graph runtime trước.
+- Next: xử lý một yêu cầu thực tế của chủ dự án theo MEMORY và AGENTS; chỉ truy xuất node liên quan, thực hiện và hợp nhất bộ nhớ nếu có thay đổi quan trọng. Sau đó kiểm tra khôi phục trong phiên mới, đặc biệt khả năng tự nạp và tiếp tục đúng việc với ít ngữ cảnh bổ trợ. Chỉ bổ sung mẫu node/quy tắc truy xuất khi có nhu cầu, không dựng graph runtime trước.
 - Open: chưa xác nhận tự nạp ở ChatGPT/client khác, chưa đo token/chi phí/chất lượng, chưa kiểm thử đồng thời. Ngân sách file thử nghiệm 1.500–3.000 token, điều chỉnh theo thực tế.
 
 ## Điều hướng
