@@ -1,0 +1,48 @@
+{
+  "package": "LLMFramework Memory Portable",
+  "version": "1.0.0",
+  "sourceRepo": "luannguen/LLMFramework",
+  "sourceCommit": "a89de747139cb464e3dbca1887114d900e2c5997",
+  "semantics": [
+    "ASM/1",
+    "ALG/1",
+    "MEMO/1"
+  ],
+  "profile": "P/1",
+  "sourceBlobs": [
+    {
+      "path": "reference/memory/MODEL.md",
+      "sha": "12e38f05660238991cc59d9299688938252ad9ce"
+    },
+    {
+      "path": "reference/memory/ALGEBRA.md",
+      "sha": "b9e344a1cc0e3c89e4c3b51326b45bfd6c91d8c4"
+    },
+    {
+      "path": "reference/memory/REUSE.md",
+      "sha": "de3e751670279b17fc4cc2c96873531f1ffa240e"
+    },
+    {
+      "path": "reference/memory/decisions/D-0008.md",
+      "sha": "7c29087bde704bacf23b9e5e98b160ed03c29274"
+    },
+    {
+      "path": "reference/tools/CONTEXT.md",
+      "sha": "5d3ab816aaf619085835490c336b7cc05efbb521"
+    },
+    {
+      "path": "reference/tools/RECALL.md",
+      "sha": "dec746f48078aeccc5b58803582a3538ebfbe1c8"
+    },
+    {
+      "path": "reference/tools/context.js",
+      "sha": "16300a0de8077c47ca16be93b9f3099a8b4ed44d"
+    },
+    {
+      "path": "reference/tools/recall.js",
+      "sha": "46136eeba9f206665c72da18939fd9aada9110bb"
+    }
+  ],
+  "seedData": "none",
+  "status": "reference_contract_not_deployed"
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "workId": null,
+  "updatedOn": null,
+  "state": "blocked",
+  "intent": null,
+  "retained": [],
+  "done": [],
+  "open": [],
+  "refs": [],
+  "action": null
+}

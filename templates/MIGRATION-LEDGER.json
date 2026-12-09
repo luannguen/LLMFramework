@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "sourceSnapshot": null,
+  "archiveRef": null,
+  "items": [],
+  "itemFields": [
+    "sourceId",
+    "revision",
+    "digest",
+    "namespace",
+    "access",
+    "type",
+    "disposition",
+    "targetIds",
+    "reason",
+    "status",
+    "verification"
+  ]
+}
