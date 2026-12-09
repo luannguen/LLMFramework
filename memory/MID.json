@@ -7,7 +7,7 @@
       "domain": "memory/llm",
       "state": "in_progress",
       "goal": "Kiểm chứng khả năng tiếp tục công việc qua checkpoint ngữ cảnh",
-      "next": "Chạy thử nghiệm phiên mới chỉ với MEMORY, quy tắc và checkpoint; so sánh quyết định/bằng chứng với mốc trước."
+      "next": "Thử khôi phục khi anh nói tiếp tục; dùng checkpoint để làm hai truy vấn VENA (MID hit và long fallback); ghi nhận mức đủ và nguồn, không gọi cùng chat là phiên sạch."
     },
     {
       "id": "VENA-PRODUCT",

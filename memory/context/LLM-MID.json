@@ -10,7 +10,9 @@
     "Đọc MEMORY trước; không mặc định truy xuất MID entries hoặc dài hạn."
   ],
   "done": [
-    "Thiết kế checkpoint theo work ID và focus của dự án; tạo công cụ resume/plan, không tự thực thi bước kế tiếp."
+    "Đã triển khai context.js resume/plan và focus trong MID.",
+    "Đã chạy live resume đúng work ID, 5 lần gọi GitHub, packet 2.113 ký tự; không đọc dài hạn.",
+    "11/11 test mô phỏng pass; chưa kiểm chứng chat mới."
   ],
   "open": [
     "Chưa kiểm chứng khả năng tiếp tục trong chat mới không dựa vào lịch sử.",
@@ -28,12 +30,12 @@
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "3765141a6ab28037854a1218ff6085529c9434de",
-      "path": "MEMORY.md"
+      "commit": "b7ce07392a23ad2630219ee8ff3c4ba22b3577b0",
+      "path": "tools/context.js"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "b3187e4248178b468e400d8abea47fb829095189",
+      "commit": "459b8216458f20374d526a7115f5d34516477276",
       "path": "LESSONS.md"
     }
   ]
