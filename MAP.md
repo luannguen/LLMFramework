@@ -6,7 +6,10 @@ Cập nhật 2026-12-10. Chỉ đọc leaf liên quan. Không đọc toàn nhán
 | VENA là gì, FMS khác VENA thế nào | IDENTITY.md |
 | Mô hình kinh doanh, seller, nguồn thu, ký gửi | BUSINESS.md |
 | Field Sales, CTV, điểm bán | SALES.md |
-| FarmMap, QR, SKU, câu chuyện sản phẩm | PRODUCT.md |
+| FarmMap, ảnh vùng trồng | PRODUCT.md · P-FARM |
+| QR, SKU, thông tin sản phẩm | PRODUCT.md · P-QR |
+| Câu chuyện sản phẩm và mua nhanh | PRODUCT.md · P-STORY |
+| Liên kết dữ liệu Farm đến lô hàng | PRODUCT.md · P-LINK |
 | Gói dịch vụ, quyền lợi, giá | SUBSCRIPTION.md |
 | Connect, bảo mật, release, trạng thái kiểm chứng | GOVERNANCE.md |
 
