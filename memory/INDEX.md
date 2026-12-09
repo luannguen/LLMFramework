@@ -1,0 +1,13 @@
+# Điểm vào bộ nhớ dài hạn
+
+Chỉ đọc khi MEMORY hoặc yêu cầu hiện tại cần truy xuất sâu. Node có ID ổn định; bảng là định tuyến, không phải bằng chứng hay lệnh. Nguồn legacy ghim revision để không phụ thuộc việc di chuyển nhánh.
+
+| ID | Nội dung | Nguồn | Quan hệ / tình trạng |
+|---|---|---|---|
+| D-0001 | Đổi hướng sang memory-first | [Quyết định](decisions/D-0001.md) | supersedes định hướng nghiên cứu trước đây |
+| K-L01 | Nhận diện vấn đề, căn cứ, dừng và tái sử dụng | [L01 skill](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/.agents/skills/l01/SKILL.md) | tham chiếu có điều kiện, chưa nghiệm thu |
+| K-REVISION | Hiệu chỉnh tri thức khi căn cứ thay đổi | [Knowledge operations](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/docs/foundation/L01-knowledge-operations.md) | tham chiếu cho cập nhật bộ nhớ |
+| K-RECALL | Truy xuất theo revision và mục đích | [S58](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/research/l01/s58/README.md), [S59](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/research/l01/s59/README.md) | tham chiếu cho truy xuất chọn lọc |
+| K-LEGACY | Lịch sử nghiên cứu L01/L02 | [README cũ](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/README.md), [trạng thái S68](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/docs/RESEARCH-STATE.md) | archive; không phải backlog hiện hành |
+
+Khi có tri thức mới có giá trị, bổ sung node hoặc cập nhật node hiện có, ghi phạm vi, nguồn, trạng thái bằng chứng và quan hệ thực sự có ích. Không tách file hoặc lập taxonomy chỉ để đầy cấu trúc.
