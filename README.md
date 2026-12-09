@@ -6,6 +6,6 @@ Hệ thống phụ trợ nhận thức cho LLM có sẵn. Mục tiêu là duy tr
 
 Hướng nghiên cứu cũ L01/L02 được bảo toàn tại [archive/l01-s68](https://github.com/luannguen/LLMFramework/tree/archive/l01-s68), cố định ở commit `8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb`. Không tiếp tục roadmap hoặc pilot cũ theo mặc định. Truy xuất thành quả cũ khi có nhu cầu thực tế.
 
-Chỉ main là nhánh phát triển hiện hành. Bản file-first đang được sử dụng thử, chưa có bảo đảm tự nạp trong mọi client hoặc bằng chứng cải thiện chất lượng LLM. Không mặc định cần database, embedding, runtime hay agent phụ.
+Main là nhánh điều phối và phát triển hiện hành. Các nhánh `memory/<domain>` lưu tri thức theo miền, không merge vào main; xem INDEX để chọn MAP, leaf và record. [Recall](tools/RECALL.md) hướng dẫn truy xuất chọn lọc bằng GitHub connector, lọc dữ liệu trước khi trả về LLM. Bản file-first đang được sử dụng thử, chưa có bảo đảm tự nạp trong mọi client hoặc bằng chứng cải thiện chất lượng LLM. Không mặc định cần database, embedding, runtime hay agent phụ.
 
-Repo công khai: không lưu secrets, dữ liệu cá nhân, dữ liệu khách hàng hoặc tài liệu không được phép công bố.
+Repo đã được xác minh private ngày 10/12/2026. Vẫn không lưu secrets hoặc dữ liệu cá nhân không cần thiết; nhánh không phải ranh giới quyền truy cập. Không giả định có thể xóa context đã nạp của ChatGPT.

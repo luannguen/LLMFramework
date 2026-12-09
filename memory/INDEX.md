@@ -5,6 +5,7 @@ Chỉ đọc khi MEMORY hoặc yêu cầu hiện tại cần truy xuất sâu. N
 | ID | Nội dung | Nguồn | Quan hệ / tình trạng |
 |---|---|---|---|
 | D-0001 | Đổi hướng sang memory-first | [Quyết định](decisions/D-0001.md) | supersedes định hướng nghiên cứu trước đây |
+| D-0002 | Phân nhánh tri thức, truy xuất record và giới hạn context | [Quyết định](decisions/D-0002.md) | hiệu lực hiện hành |
 | K-L01 | Nhận diện vấn đề, căn cứ, dừng và tái sử dụng | [L01 skill](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/.agents/skills/l01/SKILL.md) | tham chiếu có điều kiện, chưa nghiệm thu |
 | K-REVISION | Hiệu chỉnh tri thức khi căn cứ thay đổi | [Knowledge operations](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/docs/foundation/L01-knowledge-operations.md) | tham chiếu cho cập nhật bộ nhớ |
 | K-RECALL | Truy xuất theo revision và mục đích | [S58](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/research/l01/s58/README.md), [S59](https://github.com/luannguen/LLMFramework/blob/8a0c71d36c4a931b07c4beb24b4c4cad8248f7fb/research/l01/s59/README.md) | tham chiếu cho truy xuất chọn lọc |
