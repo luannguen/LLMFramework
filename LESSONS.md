@@ -1,8 +1,15 @@
-# K-LLM — kinh nghiệm đã quan sát
-- M01→M02: đọc GitHub theo chỉ dẫn trực tiếp, khôi phục mục tiêu và ghi lại thành công; chưa chứng minh auto-load ở phiên mới không có chỉ dẫn.
-- M02→M03: dùng GitHub đọc sáu tài liệu canonical VENA, nhận diện repo FMS khác runtime Base44, lưu tri thức và xác minh đọc lại. Đã phát hiện bản hồi tưởng chứa một số nhận định chưa có bằng chứng trực tiếp; cần phân biệt source, user report, proposed, unverified.
-- M03→M04: repo đã được GitHub xác nhận private. Kiến trúc tách main điều phối và nhánh tri thức giúp định tuyến và giới hạn dữ liệu đọc; không tạo ranh giới ACL theo nhánh. Không lưu secret.
-- Giới hạn: ChatGPT không có API trong cuộc trò chuyện để xóa tool output hoặc reset cửa sổ ngữ cảnh. Có thể lọc trước khi trả tool result, tạo packet mới và không mang raw history sang request mới nếu client kiểm soát input. Chưa đo token nội bộ hay hiệu quả chất lượng.
-- Bài học: bộ nhớ là bản hồi tưởng có nguồn, không phải quyền thực thi hay bằng chứng độc lập. Cần dừng truy xuất khi đủ, ghi lại quyết định và điều chưa biết, không lưu log vô hạn.
+# K-LLM — kinh nghiệm thực tế (hợp nhất 2026-12-10)
 
-- M04 thử thực tế trên GitHub: câu hỏi về QR/SKU chỉ định tuyến vào VENA/PRODUCT.md; lần đầu cả leaf 888 ký tự, packet 1.303 ký tự. Sau khi tách P-QR, packet còn 829 ký tự, evidence 402, leaf 1.102, dữ liệu điều phối 5.475 không text() ra. Node nguyên khối cũ 6.163 ký tự. Đây là số ký tự JS, không phải số token hay đo chất lượng; chưa kiểm chứng phiên sạch. Lần đầu dùng URL branch mã hóa slash bị 400, đã chuyển sang git/ref/heads/<branch> và truy xuất thành công.
+## Khôi phục và học
+- M01→M03: đọc GitHub theo chỉ dẫn, khôi phục mục tiêu, đọc sáu canonical VENA, phân biệt FMS với Base44, lưu và kiểm chứng đọc lại. Phân loại source/user report/proposed/unverified; không lấy hồi tưởng làm bằng chứng độc lập hoặc quyền thực thi.
+- M04–M05: repo private, main điều phối và nhánh tri thức theo miền; nhánh không tạo ACL. Truy xuất QR/SKU: node cũ 6.163 ký tự; leaf packet 1.303; record packet 829, evidence 402; 5.475 ký tự điều phối không trả ra. URL branch mã hóa slash bị 400, dùng git/ref/heads/<branch> thành công. Nguồn: main c3e8685a95475b865944ab69555f33c0f6e5f74f.
+
+## Bộ nhớ trung hạn
+- M06 ngày 10/12: tạo bản chiếu từ 3 record dài hạn VENA đã commit, loại 1 lựa chọn địa chỉ trùng, 2 mục công việc; MID 2.712 ký tự. Các giới hạn thử nghiệm 8 entries/4 active/6.000 ký tự, review 7 ngày. Không coi review là hạn đúng của sự thật.
+- Chạy đúng script từ GitHub main 537aa06831c70bdb79ff49d19b52c20d0b91086b. Live QR P-QR: MID hit, 5 lần gọi GitHub trong recall (3 file, 2 ref), không đọc INDEX/MAP/PRODUCT; packet 908 ký tự, evidence 402. Live P-LINK: miss, 8 lần gọi (6 file, 2 ref), long fallback, giữ [PROPOSED], packet 741, evidence 229. Không tính lần tải script để chạy; không so chất lượng hai câu hỏi như cùng một benchmark.
+- 8/8 kiểm thử IO mô phỏng từ fixture GitHub: review_due, revision_changed, source_required, explicit_bypass, budget reject, duplicate key reject, unknown record reject, planMid dedup. Revision_changed là mô phỏng, không phải thay đổi ref live. requireSource chỉ báo cần truy xuất canonical tiếp, chưa tự đọc canonical. Nguồn script cùng revision ở trên.
+- VENA MAP 6f256baf7d05ce628de18dca88f69b2382a7ef70 có 8 cạnh theo điều kiện và mức HIGH/MEDIUM; không tự duyệt đồ thị, chưa đo chất lượng xếp hạng. Semantic dedup/hiệu chỉnh do LLM thực hiện theo nguồn, code dedup theo địa chỉ.
+
+## Giới hạn và cách cải tiến
+- Không thể buộc xóa tool output/context đã nạp của ChatGPT; lọc trước khi trả dữ liệu, tạo packet nhỏ, nếu client kiểm soát input thì dùng request mới bỏ raw history. Chưa kiểm chứng phiên sạch, auto-load, token nội bộ, chất lượng tổng thể hoặc ghi đồng thời.
+- Không ghi mọi log; giữ quyết định, bằng chứng, điều chưa biết, công việc chưa xong. Khi cần nâng cấp, thử theo nhiệm vụ thực tế và dừng khi đủ.
