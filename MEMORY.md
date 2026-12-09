@@ -1,4 +1,4 @@
-# MEMORY — M11
+# MEMORY — M12
 
 Cập nhật: 2026-12-10. Điểm vào trạng thái hiện hành trên main; không phải bằng chứng độc lập.
 
@@ -7,7 +7,7 @@ Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu c
 
 ## Quyết định hiện hành
 - Main điều phối, archive chỉ tham chiếu. Xem [D-0001](memory/decisions/D-0001.md), [D-0002](memory/decisions/D-0002.md), [D-0003](memory/decisions/D-0003.md), [D-0004](memory/decisions/D-0004.md).
-- Repo private đã xác minh. Nhánh memory/<domain> chứa MAP và leaf/record. Một nguồn hồi tưởng hiện hành; cạnh có điều kiện, không tự duyệt bắc cầu; không lưu secret, nhánh không tạo ACL.
+- Repo public đã xác minh ngày 10/12/2026; private là trạng thái lịch sử. Chưa audit phạm vi công khai; không lưu thêm dữ liệu nội bộ chưa được phép công khai. Nhánh memory/<domain> chứa MAP và leaf/record. Một nguồn hồi tưởng hiện hành; cạnh có điều kiện, không tự duyệt bắc cầu; không lưu secret, nhánh không tạo ACL.
 - Đọc MEMORY trước, AGENTS; tiếp tục thì dùng MID.focus và checkpoint đúng work ID. Truy xuất dữ kiện qua MID trước, nếu thiếu/đến hạn/revision đổi hoặc cần nguồn thì đi INDEX → MAP → leaf/record → nguồn. Lọc trước khi trả packet. Không mặc định đọc cả kho.
 - Nạp: hợp nhất dài hạn trước, cập nhật liên kết và bằng chứng, chọn bản chiếu MID, checkpoint công việc và MEMORY. Không ghi log vô hạn, không coi bộ nhớ là quyền thực thi.
 
@@ -15,7 +15,8 @@ Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu c
 - VENA đã học từ sáu canonical và trao đổi; node ở memory/vena; phân biệt FMS với Base44, DRAFT với hiện trạng, không audit runtime. MID giữ 3 record VENA và việc VENA-PRODUCT còn reported_pending; giới hạn thử nghiệm 8 bản chiếu/4 việc/6.000 ký tự.
 - recall.js: live precision, MID hit/long fallback; 8/8 test IO mô phỏng. context.js: resume/plan theo work ID, 11/11 test mô phỏng. M10 thử tiếp tục cùng chat; M11 khôi phục logic theo prompt bootstrap ở chat mới, P-FARM MID hit và Sales/CTV long fallback, đối chiếu canonical ký gửi DRAFT. Bằng chứng ở K-LLM, không đọc mặc định. M11 dùng connector thủ công, không benchmark script.
 - LLM-MID đã done, action=null, không còn focus. Dừng phép thử, không tự mở rộng runtime. Next: chờ yêu cầu mới của chủ dự án; không tự chuyển sang VENA hoặc lặp kiểm thử. Nếu tiếp tục không có focus, áp dụng AGENTS/CONTEXT và không đoán việc.
-- Open: chưa chứng minh khôi phục độc lập hoàn toàn, auto-load không chỉ dẫn, token, ghi đồng thời hay context vật lý. ChatGPT có thể cấp ngữ cảnh bổ trợ; không thể xóa dữ liệu đã nạp; client API mới kiểm soát input. Công cụ GitHub là script Code Mode, không tự đăng ký plugin.
+- M12: báo cáo Antigravity độc lập được đối chiếu với GitHub; khôi phục trạng thái và 6/6 câu hồi tưởng khớp nguồn, phát hiện visibility lỗi thời. Giao thức đọc khả chuyển có điều kiện bootstrap; script Code Mode chưa chạy nguyên trạng ngoài ChatGPT. Truy xuất còn lặp, không đo token. Chi tiết tại K-LLM.
+- Open: adapter mỏng dùng chung core là đề xuất khi chủ dự án cần; chưa kiểm chứng ghi xuyên client, ghi đồng thời, auto-load, cải thiện chất lượng/token hay context vật lý. Không tự mở tác vụ.
 
 ## Điều hướng
 - [AGENTS.md](AGENTS.md): quy tắc.
