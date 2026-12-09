@@ -35,14 +35,15 @@ async function longRead(io,base,target,domainRef){
  const ref=domainRef||await io.head(target.branch);
  const map=(await io.read(ref,"MAP.md")).content;
  if(!map.includes(target.record?target.leaf+" · "+target.record:target.leaf))throw Error("Target not registered in MAP");
- let leaf,rangeUsed=false;
+ let leaf,rangeUsed=false,rangeFallback=null;
  // A range is optional and must be bound to the expected blob, heading and next heading.
  // Last record / missing or stale locator falls back to full fetch; never trust an unbounded slice.
  const loc=target.locator;
  if(target.record&&loc&&isSha(loc.blob)&&Number.isInteger(loc.start)&&Number.isInteger(loc.end)&&loc.start>0&&loc.end>loc.start){
   try{const part=await io.read(ref,target.leaf,{start:loc.start,end:loc.end});const ls=part.content.trimEnd().split("\n");
    if(part.sha===loc.blob&&ls[0].trim()==="## "+target.record&&/^#{1,2} /.test(ls[ls.length-1])&&!ls.slice(1,-1).some(x=>/^#{1,2} /.test(x))){leaf=part;rangeUsed=true;}
-  }catch(e){/* fallback reads canonical full record; no partial evidence is served */}
+  else rangeFallback="blob_or_boundary_mismatch";
+  }catch(e){rangeFallback="range_read_error";/* fallback reads canonical full record; no partial evidence is served */}
  }
  if(!leaf)leaf=await io.read(ref,target.leaf);
  let evidence=leaf.content;
@@ -54,7 +55,7 @@ async function longRead(io,base,target,domainRef){
   evidence=lines.slice(starts[0],end<0?lines.length:end).join("\n").trim();
   if(!evidence.includes("Nguồn:"))throw Error("Record missing source");
  }
- return {key,source:{repo:"luannguen/LLMFramework",branch:target.branch,commit:ref,path:target.leaf,record:target.record||null,blob:leaf.sha},evidence,readMode:rangeUsed?"range":"full"};
+ return {key,source:{repo:"luannguen/LLMFramework",branch:target.branch,commit:ref,path:target.leaf,record:target.record||null,blob:leaf.sha},evidence,readMode:rangeUsed?"range":"full",...(rangeFallback?{rangeFallback}:{})};
 }
 function checkedEntry(mid,key){
  const matches=mid.entries.filter(e=>e.key===key);
@@ -66,11 +67,11 @@ function checkedEntry(mid,key){
  return e;
 }
 async function recall(io,request){
- const base=await baseState(io,true,request.bootstrap);
+ const base=await baseState(io,!request.bypassMid&&!request.requireSource,request.bootstrap);
  const key=keyOf(request);checkDate(request.asOf);
  if(!Number.isInteger(request.maxChars)||request.maxChars<1||request.maxChars>30000)throw Error("Invalid packet budget");
  const ref=await io.head(request.branch);
- const e=checkedEntry(base.mid,key);
+ const e=base.mid?checkedEntry(base.mid,key):null;
  let data,route,reason;
  if(request.requireSource){reason="source_required";}
  else if(request.bypassMid){reason="explicit_bypass";}
@@ -79,7 +80,7 @@ async function recall(io,request){
  else if(request.asOf<e.savedOn||request.asOf>=e.reviewAfter){reason="review_due";}
  else{data=e;route="mid";reason="exact_address_and_revision";}
  if(!data){data=await longRead(io,base,request,ref);route="long";}
- const packet={task:request.task,route,reason,memory_revision:base.memory.sha,source:data.source,evidence:data.evidence,read_mode:data.readMode||"mid",source_verification_required:!!request.requireSource,rule:"Memory is not canonical evidence; preserve uncertainty and verify current source when required."};
+ const packet={task:request.task,route,reason,memory_revision:base.memory.sha,source:data.source,evidence:data.evidence,read_mode:data.readMode||"mid",...(data.rangeFallback?{range_fallback:data.rangeFallback}:{}),source_verification_required:!!request.requireSource,rule:"Memory is not canonical evidence; preserve uncertainty and verify current source when required."};
  const chars=JSON.stringify(packet).length;
  if(chars>request.maxChars)throw Error("Packet exceeds budget; choose smaller record");
  return {packet,metrics:{packet_chars:chars,evidence_chars:data.evidence.length}};
@@ -95,7 +96,7 @@ async function planMid(io,request){
  const memo=new Map(),heads=new Map();
  const cachedIo={read:async(ref,path)=>{const k=ref+"|"+path;if(!memo.has(k))memo.set(k,await io.read(ref,path));return memo.get(k);},head:async branch=>{if(!heads.has(branch))heads.set(branch,await io.head(branch));return heads.get(branch);}};
  const entries=[];
- for(const t of unique.values()){const data=await longRead(cachedIo,base,t);entries.push({...data,savedOn:request.asOf,reviewAfter:request.reviewAfter});}
+ for(const t of unique.values()){const data=await longRead(cachedIo,base,t);entries.push({key:data.key,source:data.source,evidence:data.evidence,savedOn:request.asOf,reviewAfter:request.reviewAfter});}
  const mid={schema:1,updatedOn:request.asOf,active:request.active,entries};
  const content=JSON.stringify(mid,null,2)+"\n";
  if(content.length>6000)throw Error("MID file exceeds 6000 chars; consolidate explicitly");
