@@ -6,8 +6,8 @@
       "id": "LLM-MID",
       "domain": "memory/llm",
       "state": "in_progress",
-      "goal": "Kiểm chứng bộ nhớ trung hạn trong công việc thực tế",
-      "next": "Đã kiểm thử live hit/miss/active view và 8/8 mô phỏng; tiếp theo thử phiên sạch, nhiều câu hỏi, kiểm chứng lựa chọn và đo token khi có client."
+      "goal": "Kiểm chứng khả năng tiếp tục công việc qua checkpoint ngữ cảnh",
+      "next": "Chạy thử nghiệm phiên mới chỉ với MEMORY, quy tắc và checkpoint; so sánh quyết định/bằng chứng với mốc trước."
     },
     {
       "id": "VENA-PRODUCT",
@@ -60,5 +60,6 @@
       "savedOn": "2026-12-10",
       "reviewAfter": "2026-12-17"
     }
-  ]
+  ],
+  "focus": "LLM-MID"
 }

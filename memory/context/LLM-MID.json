@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "workId": "LLM-MID",
+  "updatedOn": "2026-12-10",
+  "state": "ready",
+  "intent": "Chủ dự án muốn chỉ nói tiếp tục để khôi phục công việc, không phải đọc lại lịch sử.",
+  "retained": [
+    "M07 đã kiểm chứng MID hit/miss/active view trên GitHub; 8/8 kiểm thử IO mô phỏng.",
+    "ChatGPT không cho xóa context đã nạp. Checkpoint giúp khôi phục logic; chat mới là phép thử độc lập tương đối, không bảo đảm chỉ có packet.",
+    "Đọc MEMORY trước; không mặc định truy xuất MID entries hoặc dài hạn."
+  ],
+  "done": [
+    "Thiết kế checkpoint theo work ID và focus của dự án; tạo công cụ resume/plan, không tự thực thi bước kế tiếp."
+  ],
+  "open": [
+    "Chưa kiểm chứng khả năng tiếp tục trong chat mới không dựa vào lịch sử.",
+    "Chưa đo token thực tế, tự nạp mọi client hay kiểm soát context vật lý."
+  ],
+  "action": {
+    "kind": "read_and_test",
+    "description": "Trong lượt tiếp theo, khôi phục checkpoint bằng context.js hoặc GitHub; kiểm tra đúng mục tiêu và bước kế tiếp; thử một câu hỏi VENA bằng MID và một câu hỏi cần dài hạn. Ghi nhận đường đọc, mức đủ và sai lệch; không tự coi là phiên sạch nếu vẫn cùng chat.",
+    "acceptance": [
+      "Khôi phục đúng workId, mục tiêu và bước tiếp theo, không nạp toàn MID.",
+      "Giữ nguồn và mức xác nhận; phân biệt kiểm thử live và mô phỏng.",
+      "Báo rõ chat mới hay cùng chat; không khẳng định reset context."
+    ]
+  },
+  "refs": [
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "3765141a6ab28037854a1218ff6085529c9434de",
+      "path": "MEMORY.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "b3187e4248178b468e400d8abea47fb829095189",
+      "path": "LESSONS.md"
+    }
+  ]
+}
