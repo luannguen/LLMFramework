@@ -11,7 +11,8 @@ Nguồn: E-PLAN-OLD [UNVERIFIED] node hồi tưởng trước đó, V5.1 ngày 0
 
 ## U-DESIGN
 ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | nguồn ID
-- U-DESIGN.1 | Subscription | distinct_from | entitlement, quota, permission, commission | design;+;baseline VENA;-;- | E-PLAN-DESIGN
+Q: @Q1 = design;+;baseline VENA;-;-
+- U-DESIGN.1 | Subscription | distinct_from | entitlement, quota, permission, commission | @Q1 | E-PLAN-DESIGN
 - U-DESIGN.2 | Subscription | is | phí gia nhập để được hưởng hoa hồng | design;-;baseline VENA;-;- | E-PLAN-DESIGN
-- U-DESIGN.3 | quyền chào bán/B2B/UGC | requires | đối chiếu mô hình seller và Connect đã duyệt | design;+;baseline VENA;-;- | E-PLAN-DESIGN
+- U-DESIGN.3 | quyền chào bán/B2B/UGC | requires | đối chiếu mô hình seller và Connect đã duyệt | @Q1 | E-PLAN-DESIGN
 Nguồn: E-PLAN-DESIGN [DESIGN/DRAFT] canonical VENA-00,01,03,11; node hồi tưởng trước đó, chưa xác nhận chính sách hiện hành

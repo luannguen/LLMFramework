@@ -11,8 +11,9 @@ Nguồn: E-GOVERNANCE [DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4c
 
 ## G-CONTROL
 ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | nguồn ID
-- G-CONTROL.1 | Server | requires | deny-by-default; quyền theo mục đích/phạm vi; audit, idempotency, đối soát | design;+;baseline VENA;2026-11-24;- | E-GOVERNANCE
-- G-CONTROL.2 | Implementation | requires | kế thừa module hiện có, không tạo entity trùng | design;+;baseline VENA;2026-11-24;- | E-GOVERNANCE
+Q: @Q1 = design;+;baseline VENA;2026-11-24;-
+- G-CONTROL.1 | Server | requires | deny-by-default; quyền theo mục đích/phạm vi; audit, idempotency, đối soát | @Q1 | E-GOVERNANCE
+- G-CONTROL.2 | Implementation | requires | kế thừa module hiện có, không tạo entity trùng | @Q1 | E-GOVERNANCE
 - G-CONTROL.3 | Agent | must_not_modify | production | guard;+;VENA;-;chỉ dựa trên DRAFT | E-GOVERNANCE
 Nguồn: E-GOVERNANCE [DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbfe85, baseline 1.0.0-rc1, 24/11/2026, DRAFT; mô hình mục tiêu, không xác nhận triển khai/phê duyệt; canonical/docs/VENA-00-PRODUCT-CONSTITUTION.md, VENA-11-VENA-CONNECT.md, VENA-18-PRODUCTION-READINESS.md, README.md
 

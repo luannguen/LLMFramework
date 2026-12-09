@@ -11,17 +11,19 @@ Nguồn: E-FARM [USER_REPORTED] yêu cầu FarmMap 07/12/2026 của chủ dự �
 
 ## P-QR
 ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | nguồn ID
+Q: @Q1 = unknown;?;Base44;2026-12-08/09;-
 - P-QR.1 | VENA | has | tạo QR sản phẩm + hệ thống SKU liên kết sản phẩm | report;+;Base44;2026-12-08/09;- | E-QR
 - P-QR.2 | Sản phẩm bánh bò | requires | ảnh + thông tin chi tiết; giá 20.000 đồng/hộp | requirement;+;VENA;2026-12-08/09;- | E-QR
 - P-QR.3 | Agent | must_not_invent | thành phần, hạn sử dụng, nơi sản xuất, chứng nhận | guard;+;yêu cầu sản phẩm;2026-12-08/09;thiếu dữ liệu thật | E-QR
-- P-QR.4 | VENA | published | sản phẩm bánh bò | unknown;?;Base44;2026-12-08/09;- | E-QR
-- P-QR.5 | QR | traces | xuyên suốt từ vùng trồng | unknown;?;Base44;2026-12-08/09;- | E-QR
+- P-QR.4 | VENA | published | sản phẩm bánh bò | @Q1 | E-QR
+- P-QR.5 | QR | traces | xuyên suốt từ vùng trồng | @Q1 | E-QR
 Nguồn: E-QR [USER_REPORTED] yêu cầu QR/SKU sản phẩm 08–09/12/2026 của chủ dự án; chưa audit Base44
 
 ## P-STORY
 ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | nguồn ID
-- P-STORY.1 | ProductStory | prioritizes | storytelling | decision;+;thiết kế VENA;2026-12-08;- | E-STORY
-- P-STORY.2 | QuickBuy | prioritizes | hiển thị sản phẩm để mua; vai trò khác ProductStory | decision;+;thiết kế VENA;2026-12-08;- | E-STORY
+Q: @Q1 = decision;+;thiết kế VENA;2026-12-08;-
+- P-STORY.1 | ProductStory | prioritizes | storytelling | @Q1 | E-STORY
+- P-STORY.2 | QuickBuy | prioritizes | hiển thị sản phẩm để mua; vai trò khác ProductStory | @Q1 | E-STORY
 Nguồn: E-STORY [USER_DECISION] phản hồi thiết kế trang VENA 08/12/2026 của chủ dự án
 
 ## P-LINK

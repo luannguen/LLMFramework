@@ -39,5 +39,17 @@ HIGH/MEDIUM chỉ là ưu tiên định tính. Chỉ mở khi thiếu dữ kiệ
 
 Dừng khi đủ; không duyệt bắc cầu, chống vòng theo địa chỉ ghim revision. Mở nguồn canonical nếu yêu cầu trạng thái mới hoặc thiếu chứng cứ. Không biến ưu tiên truy xuất thành độ tin cậy.
 
+## Đại số hồi tưởng (ALG/1)
+View là hàm lấy tham chiếu, không là mệnh đề mới hoặc bản sao nội dung. Chỉ mở nếu nhu cầu khớp và MID chưa đủ; mỗi REF phải giải ra claim + qualifier + E ở revision miền đã ghim. Chọn subset đủ trả lời, không bắt buộc nạp hết view. Ký hiệu REF, UNION, FILTER và CHECK theo main:memory/ALGEBRA.md. Không suy diễn production từ design/proposed. Mọi view sau là chỉ mục dẫn xuất, không cấp quyền.
+| View | Khi nào dùng | Biểu thức |
+|---|---|---|
+| V-QR-COMMISSION | QR scan, căn cứ hoa hồng | UNION(REF(S-ATTR.2), REF(S-ATTR.1)); nếu cần quản trị thêm REF(G-CONTROL.1); nếu hỏi runtime, CHECK nguồn |
+| V-TRACE | mô hình vùng trồng tới QR, bằng chứng triển khai | UNION(REF(P-LINK.1), REF(P-LINK.2)); nếu hỏi hiện trạng thêm REF(P-QR.5), REF(I-EVIDENCE.2) |
+| V-CONSIGN-RELEASE | điều kiện mở ký gửi, quản trị và tồn | UNION(REF(S-ATTR.3), REF(B-CONSIGN.3), REF(G-CONTROL.1), REF(G-RELEASE.1)); chỉ là tập điều kiện thiết kế, không đủ để duyệt release |
+| V-REVENUE-ACTUAL | số liệu thực tế, phạm vi production | UNION(REF(B-REVENUE.2), REF(G-RELEASE.1)); CHECK nguồn số liệu, nếu không có -> UNKNOWN, không trả 0 |
+| V-ROLE | phân biệt Field Sales và CTV | UNION(REF(S-ROLE.2), REF(S-ROLE.3), REF(S-ROLE.5)); nếu hỏi nhận thức chủ dự án thêm REF(S-ROLE.1) |
+| V-FARM-PHOTO | hiện trạng, yêu cầu và ảnh FarmMap | UNION(REF(P-FARM.1), REF(P-FARM.2), REF(P-FARM.3)); nếu MID đủ dùng MID, không đọc lại |
+REF(ID) định vị bằng tiền tố record và bảng Concept; KEYS chỉ dùng nếu chưa rõ địa chỉ, không đọc hash mặc định. Không lưu kết quả view như tri thức mới. Rule duy nhất được chấp nhận ở phạm vi mô hình: R-ID-SYM (main ALGEBRA.md) cho strict same_as, đảo hai toán hạng và giữ nguyên dấu/mode/scope/time/condition/E; không áp dụng cho alias/related_to. Không cho phép nối transitive mặc định.
+
 ## Dòng dõi
 Chuyển biểu diễn từ commit 6f256baf7d05ce628de18dca88f69b2382a7ef70; 6 leaf trước migration vẫn truy cập theo commit cũ. Nguồn hồi tưởng cũ hơn: luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md. Đây là lịch sử, không là nguồn hồi tưởng thứ hai. Giữ địa chỉ P-FARM/P-QR/P-STORY/P-LINK; các địa chỉ leaf không đổi. Không thêm dữ kiện nghiệp vụ mới.
