@@ -3,3 +3,4 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 - `LESSONS.md`: bài học từ các lượt sử dụng bộ nhớ thực tế, giới hạn bằng chứng. Quy tắc hiện hành vẫn ở main/AGENTS.md.
 - `ASSOCIATIVE-MEMORY.md`: nghiên cứu M13 về biểu diễn mã, nén/giải nén, liên kết ngữ nghĩa có điều kiện; thực nghiệm cấu trúc nhỏ và giả thuyết kiến trúc. Chỉ mở khi nghiên cứu tối ưu mô hình bộ nhớ.
 - `ALGEBRA-RESEARCH.md`: M15, cơ sở đại số quan hệ, logic nhiều trạng thái, factorization, provenance, graph thưa và bằng chứng áp dụng; quy ước hiện hành ở main:memory/ALGEBRA.md.
+- `REUSE-RESEARCH.md`: M16 về procedural knowledge, memoization, materialized view, dependency và giới hạn; chỉ đọc khi nghiên cứu hoặc nghiệm thu cơ chế tái sử dụng.
