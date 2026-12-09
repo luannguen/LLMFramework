@@ -1,4 +1,4 @@
-# MEMORY — M12
+# MEMORY — M13
 
 Cập nhật: 2026-12-10. Điểm vào trạng thái hiện hành trên main; không phải bằng chứng độc lập.
 
@@ -16,7 +16,8 @@ Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu c
 - recall.js: live precision, MID hit/long fallback; 8/8 test IO mô phỏng. context.js: resume/plan theo work ID, 11/11 test mô phỏng. M10 thử tiếp tục cùng chat; M11 khôi phục logic theo prompt bootstrap ở chat mới, P-FARM MID hit và Sales/CTV long fallback, đối chiếu canonical ký gửi DRAFT. Bằng chứng ở K-LLM, không đọc mặc định. M11 dùng connector thủ công, không benchmark script.
 - LLM-MID đã done, action=null, không còn focus. Dừng phép thử, không tự mở rộng runtime. Next: chờ yêu cầu mới của chủ dự án; không tự chuyển sang VENA hoặc lặp kiểm thử. Nếu tiếp tục không có focus, áp dụng AGENTS/CONTEXT và không đoán việc.
 - M12: báo cáo Antigravity độc lập được đối chiếu với GitHub; khôi phục trạng thái và 6/6 câu hồi tưởng khớp nguồn, phát hiện visibility lỗi thời. Giao thức đọc khả chuyển có điều kiện bootstrap; script Code Mode chưa chạy nguyên trạng ngoài ChatGPT. Truy xuất còn lặp, không đo token. Chi tiết tại K-LLM.
-- Open: adapter mỏng dùng chung core là đề xuất khi chủ dự án cần; chưa kiểm chứng ghi xuyên client, ghi đồng thời, auto-load, cải thiện chất lượng/token hay context vật lý. Không tự mở tác vụ.
+- M13: chủ dự án chưa cần xây công cụ; ưu tiên nghiên cứu khả thi và tối ưu mô hình. Đề xuất associative semantic memory: concept + qualified claim + evidence + typed routing edge; hash chỉ identity/integrity/dedup, không mang nghĩa hoặc giải nén. Thử nghiệm Python offline trên fixture giả: giữ 36/36 claim-source duy nhất, graph 6/6 tập dữ kiện khi seed/intent gán trước, giảm 51,75% byte so full-leaf nhưng ngang exact-record oracle. Dictionary có overhead ở packet nhỏ, không mặc định áp dụng. Nghiên cứu, số liệu, giới hạn và nguồn ở memory/llm → ASSOCIATIVE-MEMORY.md. Chưa thay schema/runtime.
+- Open: kiểm chứng đối chứng LLM đọc/ghi biểu diễn compact, chống trùng ngữ nghĩa và liên kết có điều kiện trước khi nâng cấp kiến trúc. Chưa đo token thực, ghi xuyên client/đồng thời, auto-load hay context vật lý. Adapter chỉ khi có nhu cầu sau nghiên cứu; không tự mở tác vụ.
 
 ## Điều hướng
 - [AGENTS.md](AGENTS.md): quy tắc.
