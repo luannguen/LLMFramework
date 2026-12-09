@@ -1,5 +1,5 @@
 // Code Mode: paste this script and adjust request/mode. No auto registration.
-const mode="recall"; // planMid returns a proposed replacement, never commits.
+const mode="recall"; // planMid proposes a replacement; midView returns only selected work/address candidates.
 const request={task:"VENA có QR/SKU chưa?",branch:"memory/vena",leaf:"PRODUCT.md",record:"P-QR",asOf:"2026-12-10",maxChars:1800};
 const repo="luannguen/LLMFramework";
 const io={read:async(ref,path)=>(await tools.mcp__GitHub__fetch_file({repository_full_name:repo,ref,path})).result,head:async branch=>JSON.parse((await tools.mcp__GitHub__fetch({url:"https://api.github.com/repos/"+repo+"/git/ref/heads/"+branch})).result.content).object.sha};
@@ -83,4 +83,14 @@ async function planMid(io,request){
  if(content.length>6000)throw Error("MID file exceeds 6000 chars; consolidate explicitly");
  return {baseRef:base.ref,mid,content,metrics:{entries:entries.length,duplicate_selections_removed:request.select.length-unique.size,mid_chars:content.length}};
 }
-text(await (mode==="planMid"?planMid(io,request):recall(io,request)));
+async function midView(io,request){
+ const base=await baseState(io);
+ if(!Number.isInteger(request.maxChars)||request.maxChars<1||request.maxChars>6000)throw Error("Invalid view budget");
+ if(request.domain!=null&&!/^memory\/[a-z0-9-]+$/.test(request.domain))throw Error("Invalid domain");
+ const active=base.mid.active.filter(a=>(!request.domain||a.domain===request.domain)&&(!request.id||a.id===request.id));
+ const addresses=base.mid.entries.filter(e=>!request.domain||e.source.branch===request.domain).map(e=>({key:e.key,reviewAfter:e.reviewAfter}));
+ const view={active,addresses:request.id?[]:addresses,rule:"Work state is a remembered checkpoint; addresses are candidates, use recall to verify revision and freshness."};
+ if(JSON.stringify(view).length>request.maxChars)throw Error("View too large; select domain or active id");
+ return view;
+}
+text(await (mode==="planMid"?planMid(io,request):mode==="midView"?midView(io,request):recall(io,request)));
