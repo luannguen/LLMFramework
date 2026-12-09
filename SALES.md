@@ -8,6 +8,7 @@ ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | n
 - S-ROLE.2 | CTV | role | giới thiệu, hỗ trợ khách | design;+;baseline VENA;2026-11-24;- | E-BUSINESS
 - S-ROLE.3 | FieldSales | same_as | CTV | design;-;baseline VENA;2026-11-24;- | E-SALES-DESIGN
 - S-ROLE.4 | Điểm thị trường | same_as | Shop | design;-;baseline VENA;2026-11-24;- | E-SALES-DESIGN
+- S-ROLE.5 | FieldSales | role | phát triển thị trường | design;+;baseline VENA;2026-11-24;- | E-BUSINESS
 Nguồn: E-SALES-REPORT [REPORTED] trao đổi 07/12/2026 và trước đó; yêu cầu tổng hợp nghiệp vụ Field Sales cho BA/PO và Base44
 Nguồn: E-BUSINESS [DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbfe85, baseline 1.0.0-rc1, 24/11/2026, DRAFT; mô hình mục tiêu, không xác nhận triển khai/phê duyệt; canonical/docs/VENA-00-PRODUCT-CONSTITUTION.md, VENA-01-BUSINESS-MODEL.md, VENA-10-DISTRIBUTION-CONSIGNMENT.md
 Nguồn: E-SALES-DESIGN [DESIGN/DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbfe85, baseline 1.0.0-rc1, 24/11/2026, DRAFT; mô hình mục tiêu, không xác nhận triển khai/phê duyệt; canonical/docs/VENA-10-DISTRIBUTION-CONSIGNMENT.md; lịch sử yêu cầu Field Sales 07/12; chưa xác minh blueprint gốc/chính sách/runtime đầy đủ
@@ -26,4 +27,4 @@ ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | n
 - S-ATTR.2 | QRScan | auto_grants | Commission | design;-;baseline VENA;2026-11-24;chỉ quét QR | E-SALES-DESIGN
 - S-ATTR.3 | Consignment release | requires | kiểm chứng quyền, tồn, chống oversell và đối soát | design;+;baseline VENA;2026-11-24;trước mở ký gửi | E-SALES-DESIGN
 Nguồn: E-SALES-DESIGN [DESIGN/DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbfe85, baseline 1.0.0-rc1, 24/11/2026, DRAFT; mô hình mục tiêu, không xác nhận triển khai/phê duyệt; canonical/docs/VENA-10-DISTRIBUTION-CONSIGNMENT.md; lịch sử yêu cầu Field Sales 07/12; chưa xác minh blueprint gốc/chính sách/runtime đầy đủ
-Tham chiếu (không nhân bản mệnh đề): Không tạo giao dịch giả: BUSINESS.md · B-REVENUE, B-REVENUE.3.
+Tham chiếu (không nhân bản mệnh đề): Không tạo giao dịch giả: BUSINESS.md · B-REVENUE, B-REVENUE.4.

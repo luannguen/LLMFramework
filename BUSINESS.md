@@ -22,7 +22,9 @@ Nguồn: E-BUSINESS [DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbf
 ASM/1: ID | chủ thể | quan hệ | đối tượng | mode;pol;scope;at;if | nguồn ID
 - B-REVENUE.1 | VENA | target_revenue | bán hàng mua đứt; thù lao đại lý/ủy thác theo hợp đồng; dịch vụ đủ điều kiện | design;+;baseline VENA;2026-11-24;- | E-BUSINESS
 - B-REVENUE.2 | Agent | must_not_infer | doanh số, GMV, margin, tỷ lệ hoa hồng thực tế | guard;+;số liệu vận hành;-;chỉ có mô hình mục tiêu | E-BUSINESS
-- B-REVENUE.3 | VENA | allows | ví/thu hộ độc lập; thưởng tuyển người/tuyến dưới; giao dịch/đánh giá giả | design;-;baseline VENA;2026-11-24;- | E-BUSINESS,E-SALES-DESIGN
+- B-REVENUE.3 | VENA | allows | ví/thu hộ độc lập; thưởng tuyển người/tuyến dưới | design;-;baseline VENA;2026-11-24;- | E-BUSINESS
+- B-REVENUE.4 | VENA | allows | giao dịch giả | design;-;baseline VENA;2026-11-24;- | E-BUSINESS,E-SALES-DESIGN
+- B-REVENUE.5 | VENA | allows | đánh giá giả | design;-;baseline VENA;2026-11-24;- | E-BUSINESS
 Nguồn: E-BUSINESS [DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbfe85, baseline 1.0.0-rc1, 24/11/2026, DRAFT; mô hình mục tiêu, không xác nhận triển khai/phê duyệt; canonical/docs/VENA-00-PRODUCT-CONSTITUTION.md, VENA-01-BUSINESS-MODEL.md, VENA-10-DISTRIBUTION-CONSIGNMENT.md
 Nguồn: E-SALES-DESIGN [DESIGN/DRAFT] luannguen/vena@fb16c5fadb33e4f2d4c4102447362f79e4cbfe85, baseline 1.0.0-rc1, 24/11/2026, DRAFT; mô hình mục tiêu, không xác nhận triển khai/phê duyệt; canonical/docs/VENA-10-DISTRIBUTION-CONSIGNMENT.md; lịch sử yêu cầu Field Sales 07/12; chưa xác minh blueprint gốc/chính sách/runtime đầy đủ
 Tham chiếu (không nhân bản mệnh đề): Gói dịch vụ: SUBSCRIPTION.md · U-DESIGN.
