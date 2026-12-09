@@ -1,16 +1,15 @@
-# Recall — công cụ truy xuất chọn lọc M04
-
-Main → INDEX → nhánh memory/<domain>/MAP.md → leaf → nguồn canonical khi cần. LLM chọn nhánh và leaf theo ý nghĩa câu hỏi, không dựa vào từ khóa cứng. Nếu chưa biết leaf, đọc MAP của miền và chọn. Nếu đã biết chính xác, dùng recall.js để kiểm tra route/map và ghim commit trước khi đọc.
+# Recall + consolidation (M06)
+Đọc MEMORY trước. Nếu cần, dùng MID; LLM chọn địa chỉ bằng nghĩa câu hỏi, không phải matching tự động. Active work chỉ trả phần cần tiếp tục. Nếu chưa biết địa chỉ, lấy key/active liên quan hoặc INDEX/MAP tối thiểu. Mid-hit chỉ khi địa chỉ đúng, nội dung đủ, asOf trước reviewAfter, branch head khớp. Nếu cần trạng thái hiện tại từ nguồn, đặt requireSource=true và đọc canonical tiếp; revision GitHub không chứng minh nguồn ngoài repo chưa đổi.
 
 ## Code Mode
-Chạy script recall.js trong functions.exec với connector GitHub được cấp quyền, thay request.task, branch, leaf, record (tùy chọn) và maxChars. Với record, MAP phải có hàng `LEAF.md · RECORD-ID`; leaf chứa `## RECORD-ID` duy nhất, nguồn và mức xác nhận ngay trong mục. Script chỉ trả mục đó, không đưa các mục khác vào LLM. Script dùng MEMORY đầu tiên, kiểm revision main, đọc INDEX/MAP trong tool, chỉ trả packet leaf/record và số ký tự. Chưa phải plugin tự đăng ký. Nếu không có Code Mode, gọi GitHub fetch_file theo quy tắc AGENTS.md. Nếu cần nhiều leaf, chỉ đọc những leaf có lý do; không mặc định lặp toàn bộ.
+Chạy recall.js với request {task,branch,leaf,record?,asOf,maxChars,bypassMid?,requireSource?}. Ngày ISO hiện tại do client cung cấp. Packet trả route, reason, provenance, evidence, cờ source_verification_required. Ký tự không phải token. Chưa tự đăng ký plugin.
 
-## Quay lui và giải phóng
-- Route/map và dữ liệu trung gian không được text() ra khi đã đủ leaf.
-- Packet là dữ kiện tạm thời theo câu hỏi; không mặc định ghi mọi packet vào MEMORY.
-- Khi đọc nguồn dài, có thể dùng start_line/end_line của fetch_file để lấy đoạn đúng, giữ nguồn và điều kiện; không dùng bản tóm tắt thiếu căn cứ.
-- Khi client kiểm soát API input: bắt đầu request mới với chỉ MEMORY + quy tắc cần thiết + task + packet + dữ kiện user cần, không gửi raw history. Đây là cách thay thế ngữ cảnh thực sự ở tầng client; chưa triển khai adapter API vì chưa có yêu cầu client cụ thể.
-- ChatGPT hiện tại: không thể buộc xóa nội dung đã nạp hoặc biết số token context nội bộ. Lọc trước tool output giảm phần dữ liệu đưa vào, không chứng minh đã giải phóng context cũ.
+## Nạp hai chiều
+1. Xác định claim, phạm vi, thời điểm, nguồn và mức xác nhận; chỉ lưu khi có giá trị tái sử dụng hoặc cần tiếp tục việc.
+2. Đọc record gần nhất, chọn new/revise/duplicate/conflict/retire. Duplicate cùng nghĩa/phạm vi không tạo record; revision giữ ID; conflict giữ nguồn và trạng thái chưa giải quyết; retire không xóa bằng chứng. Số lần nhắc không tăng độ tin cậy.
+3. Lưu ở nhánh miền, cập nhật MAP/cạnh có loại, điều kiện, relevance HIGH/MEDIUM. Dùng địa chỉ nguồn thay copy record. Kiểm head, commit, đọc lại. Chỉ đi cạnh có ích, không traversal tự động.
+4. Đổi mode thành planMid; request {asOf,reviewAfter,active:[{id,domain,state,goal,next}],select:[{branch,leaf,record?}]}. Chọn toàn bộ tập bản chiếu muốn giữ. Script đọc lại từ long-term đã commit, dedup địa chỉ, giới hạn 8 entries/4 active/6000 ký tự. Trả proposal, không ghi; duyệt phần bị loại, giữ việc chưa xong. Nếu quá budget, chọn lại, không cắt nguồn.
+5. Commit MID.json và MEMORY cùng một main commit với expected head = baseRef. Nếu head đổi, lập plan lại. Nếu long-term đổi sau plan, mid-hit bị vô hiệu. Không atomic xuyên nhánh: ghi long-term trước, cache sau. Nếu fail báo rõ và retry từ nguồn.
 
-## Budget
-maxChars là giới hạn thử nghiệm của packet, không phải token. Nếu vượt thì lỗi thay vì cắt ngầm; chia nhỏ leaf hoặc chọn range có nghĩa. Không loại nguồn, mức xác nhận, xung đột. Mọi kết luận runtime cần bằng chứng runtime nếu quan trọng.
+## Quên
+Bỏ bản chiếu không cần thiết khỏi MID, không xóa record nguồn. Packet chỉ trả nội dung cần; dữ liệu trung gian không text() ra. ChatGPT không thể xóa context đã nạp; client/API mới có thể dựng request không kèm raw history.
