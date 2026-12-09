@@ -13,3 +13,7 @@
 ## Giới hạn và cách cải tiến
 - Không thể buộc xóa tool output/context đã nạp của ChatGPT; lọc trước khi trả dữ liệu, tạo packet nhỏ, nếu client kiểm soát input thì dùng request mới bỏ raw history. Chưa kiểm chứng phiên sạch, auto-load, token nội bộ, chất lượng tổng thể hoặc ghi đồng thời.
 - Không ghi mọi log; giữ quyết định, bằng chứng, điều chưa biết, công việc chưa xong. Khi cần nâng cấp, thử theo nhiệm vụ thực tế và dừng khi đủ.
+
+## Checkpoint ngữ cảnh theo công việc
+- M08: MID.focus định tuyến work ID, checkpoint riêng giữ intent, dữ kiện chọn lọc, kết quả, bất định, refs và next action có tiêu chí. Chỉ ghi đè sau bước thực chất; khi hoàn tất đặt done, xóa focus; không ghi transcript hay tự cấp quyền. MID vẫn giữ trạng thái tổng; không sao chép toàn kho.
+- Live trên main b7ce07392a23ad2630219ee8ff3c4ba22b3577b0: context.js resume chọn LLM-MID, packet 2.113 ký tự, 5 lần gọi GitHub trong resume (không tính đọc script/AGENTS), không đọc INDEX/MAP/leaf hoặc trả toàn MID. 11/11 test IO mô phỏng pass: no focus, done, blocked, missing checkpoint, main changed, unknown/invalid ID, budget, invalid state/action, plan done clears focus, plan preserves other work/entries. Chưa thử chat mới; mô phỏng không thay kiểm chứng xuyên phiên. Focus là cấp dự án, không phải session ID. Nếu nhiều phiên đồng thời thì cần chọn rõ work ID và kiểm head.
