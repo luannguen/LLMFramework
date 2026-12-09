@@ -1,32 +1,43 @@
-# K-VENA — định tuyến tri thức
-Cập nhật 2026-12-10. Chỉ đọc leaf liên quan. Không đọc toàn nhánh. Mỗi leaf tự mang nguồn, thời điểm và mức xác nhận.
+# K-VENA — định tuyến ASM/1
+Cập nhật 2026-12-10. Leaf/record là nguồn hồi tưởng hiện hành, không phải runtime. Chỉ đọc nhóm/claim cần thiết. Schema main:memory/MODEL.md. Canonical/evidence giữ trong nhóm record; Git blob xác thực phiên bản. KEYS.md chỉ dành cho chống trùng chính xác sau chuẩn hóa, không mở khi đọc.
 
-| Nhu cầu | Leaf |
-|---|---|
-| VENA là gì, FMS khác VENA thế nào | IDENTITY.md |
-| Mô hình kinh doanh, seller, nguồn thu, ký gửi | BUSINESS.md |
-| Field Sales, CTV, điểm bán | SALES.md |
-| FarmMap, ảnh vùng trồng | PRODUCT.md · P-FARM |
-| QR, SKU, thông tin sản phẩm | PRODUCT.md · P-QR |
-| Câu chuyện sản phẩm và mua nhanh | PRODUCT.md · P-STORY |
-| Liên kết dữ liệu Farm đến lô hàng | PRODUCT.md · P-LINK |
-| Gói dịch vụ, quyền lợi, giá | SUBSCRIPTION.md |
-| Connect, bảo mật, release, trạng thái kiểm chứng | GOVERNANCE.md |
+## Khái niệm (ID có nghĩa; alias định tuyến, không khẳng định đồng nhất ngoài miền)
+| Concept | Alias/từ gợi nhớ | Địa chỉ |
+|---|---|---|
+| VENA, Base44, FMS | vena.asia, workspace, nền tảng, pháp nhân | IDENTITY.md · I-PLATFORM; IDENTITY.md · I-EVIDENCE |
+| FarmMap, Farm | bản đồ, vùng trồng, ảnh farm | PRODUCT.md · P-FARM |
+| QR, SKU | mã QR, mã sản phẩm, bánh bò | PRODUCT.md · P-QR |
+| ProductStory, QuickBuy | kể chuyện, storytelling, mua nhanh | PRODUCT.md · P-STORY |
+| Traceability, ProductLot | truy xuất nguồn gốc, lô, batch, thu hoạch | PRODUCT.md · P-LINK |
+| Seller, Supplier, Điểm bán | mô hình kinh doanh, kênh phân phối | BUSINESS.md · B-MODEL |
+| Consignment | ký gửi, tồn, owner, custodian | BUSINESS.md · B-CONSIGN |
+| Revenue | nguồn thu, doanh thu, GMV, margin, giao dịch giả | BUSINESS.md · B-REVENUE |
+| FieldSales, CTV | sales thị trường, cộng tác viên, điểm thị trường | SALES.md · S-ROLE; SALES.md · S-FLOW |
+| Attribution, Commission, QRScan | ghi nhận, thù lao, hoa hồng | SALES.md · S-ATTR |
+| VENAConnect | nội dung, đào tạo, UGC, ticket | GOVERNANCE.md · G-CONNECT |
+| Authorization, Audit, Idempotency | phân quyền, kiểm toán, đối soát | GOVERNANCE.md · G-CONTROL |
+| Release | production, kiểm chứng, test, gate | GOVERNANCE.md · G-RELEASE |
+| Subscription | gói, giá, quyền lợi | SUBSCRIPTION.md · U-REQUEST; SUBSCRIPTION.md · U-DESIGN |
 
-Nguồn hồi tưởng cũ: `luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md`. Bản đó là lịch sử; các leaf ở nhánh này thay thế làm nguồn hồi tưởng. Canonical VENA vẫn nằm ở repo nguồn; nếu cần quyết định hiện hành, kiểm tra revision mới nhất tại nguồn.
-
-## Liên kết tri thức theo ngữ cảnh (không tự mở tất cả)
-Địa chỉ dùng leaf/record ID ổn định; cùng miền không phải tự động liên quan. Mức liên quan là thứ tự định tính cho mục đích ghi ở cột cuối, không phải điểm xác suất đo được. Mức HIGH = có thể cần để trả lời mục đích; MEDIUM = chỉ mở khi câu hỏi bao gồm điều kiện; không có cạnh = không mặc định đọc. Quan hệ này là định tuyến, không chứng minh chức năng đã triển khai.
-
-| Từ | Quan hệ | Đến | Mức | Khi nào đi tiếp |
+## Recall edges (không phải knowledge claims)
+HIGH/MEDIUM chỉ là ưu tiên định tính. Chỉ mở khi thiếu dữ kiện + khớp điều kiện; nếu đủ thì dừng. Các cạnh cụ thể hóa đường dẫn cũ hoặc đề xuất mới; chưa benchmark sau migration.
+| Từ | Quan hệ | Đến | Mức | Điều kiện |
 |---|---|---|---|---|
-| PRODUCT.md · P-QR | related_to | PRODUCT.md · P-LINK | HIGH | hỏi truy xuất vùng trồng đến lô/QR; P-LINK là thiết kế đề xuất |
-| PRODUCT.md · P-FARM | related_to | PRODUCT.md · P-LINK | HIGH | hỏi liên kết Farm với thu hoạch/lô |
-| PRODUCT.md · P-STORY | related_to | PRODUCT.md · P-QR | MEDIUM | hỏi thông tin hiển thị từ QR trên trang câu chuyện |
-| SALES.md | constrained_by | BUSINESS.md | HIGH | thiết kế bán hàng, ký gửi, vai trò seller |
-| SALES.md | constrained_by | GOVERNANCE.md | HIGH | thiết kế phân quyền, thù lao, release |
-| SUBSCRIPTION.md | constrained_by | GOVERNANCE.md | HIGH | quyền lợi liên quan Connect, giao dịch hoặc truy cập |
-| SUBSCRIPTION.md | constrained_by | BUSINESS.md | HIGH | mô hình nguồn thu, chào bán và seller |
-| BUSINESS.md | context_from | IDENTITY.md | MEDIUM | cần phân biệt VENA/Base44 với FMS |
+| PRODUCT.md · P-QR | related_to | PRODUCT.md · P-LINK | HIGH | hỏi truy xuất vùng trồng đến lô/QR |
+| PRODUCT.md · P-FARM | related_to | PRODUCT.md · P-LINK | HIGH | hỏi Farm với thu hoạch/lô |
+| PRODUCT.md · P-STORY | related_to | PRODUCT.md · P-QR | MEDIUM | hỏi thông tin QR trên trang chuyện |
+| PRODUCT.md · P-LINK | context_from | IDENTITY.md · I-EVIDENCE | HIGH | hỏi bằng chứng triển khai thực tế |
+| SALES.md · S-ROLE | constrained_by | BUSINESS.md · B-MODEL | HIGH | thiết kế bán hàng/role seller |
+| BUSINESS.md · B-MODEL | role_reference | SALES.md · S-ROLE | HIGH | hỏi CTV/Field Sales |
+| SALES.md · S-ATTR | constrained_by | BUSINESS.md · B-CONSIGN | HIGH | thiết kế ký gửi/tồn/owner |
+| SALES.md · S-ATTR | constrained_by | GOVERNANCE.md · G-CONTROL | HIGH | hỏi kiểm soát thù lao, quyền hoặc đối soát |
+| SALES.md · S-ATTR | policy_reference | BUSINESS.md · B-REVENUE | HIGH | hỏi giao dịch giả/doanh thu |
+| SUBSCRIPTION.md · U-DESIGN | constrained_by | GOVERNANCE.md · G-CONNECT | HIGH | quyền lợi liên quan Connect/UGC |
+| SUBSCRIPTION.md · U-DESIGN | constrained_by | BUSINESS.md · B-MODEL | HIGH | quyền chào bán/seller |
+| BUSINESS.md · B-MODEL | context_from | IDENTITY.md · I-PLATFORM | MEDIUM | phân biệt VENA/Base44 và FMS |
+| BUSINESS.md · B-REVENUE | context_from | GOVERNANCE.md · G-RELEASE | HIGH | hỏi số liệu production hoặc bằng chứng release |
 
-Không suy ra tính bắc cầu hoặc đọc hàng xóm chỉ vì có cạnh. LLM chọn cạnh theo intent, ưu tiên trực tiếp, giữ tập địa chỉ đã đọc để tránh lặp/vòng. Kiểm nguồn canonical khi quyết định phụ thuộc trạng thái mới.
+Dừng khi đủ; không duyệt bắc cầu, chống vòng theo địa chỉ ghim revision. Mở nguồn canonical nếu yêu cầu trạng thái mới hoặc thiếu chứng cứ. Không biến ưu tiên truy xuất thành độ tin cậy.
+
+## Dòng dõi
+Chuyển biểu diễn từ commit 6f256baf7d05ce628de18dca88f69b2382a7ef70; 6 leaf trước migration vẫn truy cập theo commit cũ. Nguồn hồi tưởng cũ hơn: luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md. Đây là lịch sử, không là nguồn hồi tưởng thứ hai. Giữ địa chỉ P-FARM/P-QR/P-STORY/P-LINK; các địa chỉ leaf không đổi. Không thêm dữ kiện nghiệp vụ mới.
