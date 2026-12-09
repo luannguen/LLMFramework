@@ -51,5 +51,15 @@ View là hàm lấy tham chiếu, không là mệnh đề mới hoặc bản sao
 | V-FARM-PHOTO | hiện trạng, yêu cầu và ảnh FarmMap | UNION(REF(P-FARM.1), REF(P-FARM.2), REF(P-FARM.3)); nếu MID đủ dùng MID, không đọc lại |
 REF(ID) định vị bằng tiền tố record và bảng Concept; KEYS chỉ dùng nếu chưa rõ địa chỉ, không đọc hash mặc định. Không lưu kết quả view như tri thức mới. Rule duy nhất được chấp nhận ở phạm vi mô hình: R-ID-SYM (main ALGEBRA.md) cho strict same_as, đảo hai toán hạng và giữ nguyên dấu/mode/scope/time/condition/E; không áp dụng cho alias/related_to. Không cho phép nối transitive mặc định.
 
+## Tri thức thủ tục (MEMO/1)
+Chỉ mở thủ tục khi intent khớp và cần một cách làm tái sử dụng hoặc memo chưa đủ. Không đọc toàn PROCEDURES.md mặc định.
+| Intent | Thủ tục |
+|---|---|
+| Thiết kế kiểm soát ký gửi / kiểm readiness | PROCEDURES.md · PROC-CONSIGN-REVIEW |
+| Số liệu ký gửi thực tế | PROCEDURES.md · PROC-REVENUE-CHECK |
+| Phân biệt hoặc đảo thứ tự Sales/CTV | PROCEDURES.md · PROC-ROLE-EXPLAIN |
+
+Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kết quả dẫn xuất được khai triển khi cần; memo nếu có nằm ở main MID, không phải fact. Không copy kết quả vào miền.
+
 ## Dòng dõi
 Chuyển biểu diễn từ commit 6f256baf7d05ce628de18dca88f69b2382a7ef70; 6 leaf trước migration vẫn truy cập theo commit cũ. Nguồn hồi tưởng cũ hơn: luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md. Đây là lịch sử, không là nguồn hồi tưởng thứ hai. Giữ địa chỉ P-FARM/P-QR/P-STORY/P-LINK; các địa chỉ leaf không đổi. Không thêm dữ kiện nghiệp vụ mới.
