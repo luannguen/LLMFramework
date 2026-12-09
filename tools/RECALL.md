@@ -1,8 +1,8 @@
-# Recall + consolidation (M06)
+# Recall + consolidation (M07)
 Đọc MEMORY trước. Nếu cần, dùng MID; LLM chọn địa chỉ bằng nghĩa câu hỏi, không phải matching tự động. Active work chỉ trả phần cần tiếp tục. Nếu chưa biết địa chỉ, lấy key/active liên quan hoặc INDEX/MAP tối thiểu. Mid-hit chỉ khi địa chỉ đúng, nội dung đủ, asOf trước reviewAfter, branch head khớp. Nếu cần trạng thái hiện tại từ nguồn, đặt requireSource=true và đọc canonical tiếp; revision GitHub không chứng minh nguồn ngoài repo chưa đổi.
 
 ## Code Mode
-Chạy recall.js với request {task,branch,leaf,record?,asOf,maxChars,bypassMid?,requireSource?}. Ngày ISO hiện tại do client cung cấp. Packet trả route, reason, provenance, evidence, cờ source_verification_required. Ký tự không phải token. Chưa tự đăng ký plugin.
+Chạy recall.js với request {task,branch,leaf,record?,asOf,maxChars,bypassMid?,requireSource?}. Ngày ISO hiện tại do client cung cấp. Packet trả route, reason, provenance, evidence, cờ source_verification_required. Ký tự không phải token. Chưa tự đăng ký plugin. Để khôi phục công việc hoặc tìm địa chỉ trong MID, đổi mode thành midView; request {id?,domain?,maxChars}. id chỉ trả công việc khớp; domain lọc công việc và địa chỉ, không trả nội dung evidence. Đây là checkpoint nhớ lại, không phải xác nhận runtime.
 
 ## Nạp hai chiều
 1. Xác định claim, phạm vi, thời điểm, nguồn và mức xác nhận; chỉ lưu khi có giá trị tái sử dụng hoặc cần tiếp tục việc.

@@ -6,8 +6,8 @@
       "id": "LLM-MID",
       "domain": "memory/llm",
       "state": "in_progress",
-      "goal": "Kiểm chứng bộ nhớ trung hạn và luồng học hai chiều",
-      "next": "Kiểm thử hit/miss/revision/expiry/budget; thử phiên sạch, chưa có reset context."
+      "goal": "Kiểm chứng bộ nhớ trung hạn trong công việc thực tế",
+      "next": "Đã kiểm thử live hit/miss/active view và 8/8 mô phỏng; tiếp theo thử phiên sạch, nhiều câu hỏi, kiểm chứng lựa chọn và đo token khi có client."
     },
     {
       "id": "VENA-PRODUCT",

@@ -1,4 +1,4 @@
-# MEMORY — M06
+# MEMORY — M07
 
 Cập nhật: 2026-12-10. Điểm vào trạng thái hiện hành trên main; không phải bằng chứng độc lập.
 
@@ -14,8 +14,8 @@ Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu c
 - Đã học VENA từ sáu tài liệu canonical và trao đổi; chuyển node cũ thành các leaf trên `memory/vena`. Node cũ tại repo VENA là lịch sử. Đã hiệu chỉnh mức xác nhận cho giá gói, báo cáo test và nhận định truy cập website thiếu bằng chứng.
 - `memory/llm` lưu bài học thực tế về trí nhớ LLM; quy tắc hoạt động nằm trên main/AGENTS.md.
 - Công cụ thử nghiệm [recall.js](tools/recall.js) dùng GitHub connector trong Code Mode, lọc kết quả leaf/record trước khi đưa vào LLM, ghim commit/blob, giới hạn ký tự. Đã kiểm chứng live trên GitHub với VENA/PRODUCT.md/P-QR: evidence 402 ký tự, packet 829 (node cũ 6.163); 5.475 ký tự điều phối không trả ra. Không phải số token. Chi tiết xem K-LLM. Không tự đăng ký công cụ trong ChatGPT.
-- MID có 3 record VENA, 2 mục công việc; giới hạn thử nghiệm 8 bản chiếu, 4 việc, 6.000 ký tự. MAP VENA có cạnh định tính theo intent. recall.js hỗ trợ mid-hit và planMid; đang kiểm thử.
-- Next: kiểm thử hit/miss/expiry/revision/budget, sau đó thử phiên mới chỉ nạp MEMORY + quy tắc + packet và dữ kiện người dùng cần thiết; đánh giá tính đúng và mức đủ của recall trên nhiều câu hỏi, đo token nếu client cho phép. Chỉ xây runtime quản lý context bên ngoài khi cần kiểm soát input thật.
+- MID có 3 record VENA, 2 mục công việc; giới hạn thử nghiệm 8 bản chiếu, 4 việc, 6.000 ký tự. MAP VENA có 8 cạnh định tính theo intent. Live: P-QR hit không đọc INDEX/MAP/leaf (5 lần gọi GitHub), P-LINK miss đọc dài hạn (8 lần gọi); midView chọn đúng công việc VENA. 8/8 test IO mô phỏng pass, gồm revision/expiry/budget/dedup. Chi tiết K-LLM. Hợp nhất bài học dài hạn trước cập nhật MID.
+- Next: thử phiên mới chỉ nạp MEMORY + quy tắc + packet và dữ kiện người dùng cần thiết; đánh giá tính đúng, mức đủ, chọn miền/record và lợi ích cache trên nhiều câu hỏi, đo token nếu client cho phép. Chỉ xây runtime quản lý context bên ngoài khi cần kiểm soát input thật.
 - Open: chưa kiểm chứng tự nạp ở mọi phiên, token nội bộ, chất lượng qua phiên sạch, ghi đồng thời. Mục tiêu thử nghiệm MEMORY 1.500–3.000 token tối đa, ưu tiên ngắn hơn; packet theo độ phức tạp, không cắt mất nguồn hoặc bất định.
 
 ## Điều hướng
