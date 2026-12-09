@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "updatedOn": "2026-12-10",
+  "active": [
+    {
+      "id": "LLM-MID",
+      "domain": "memory/llm",
+      "state": "in_progress",
+      "goal": "Kiểm chứng bộ nhớ trung hạn và luồng học hai chiều",
+      "next": "Kiểm thử hit/miss/revision/expiry/budget; thử phiên sạch, chưa có reset context."
+    },
+    {
+      "id": "VENA-PRODUCT",
+      "domain": "memory/vena",
+      "state": "reported_pending",
+      "goal": "FarmMap ảnh, QR/SKU và trang câu chuyện theo yêu cầu gần đây",
+      "next": "Xác minh Base44 khi cần; chưa xác nhận hoàn tất."
+    }
+  ],
+  "entries": [
+    {
+      "key": "memory/vena|PRODUCT.md|P-QR",
+      "source": {
+        "repo": "luannguen/LLMFramework",
+        "branch": "memory/vena",
+        "commit": "6f256baf7d05ce628de18dca88f69b2382a7ef70",
+        "path": "PRODUCT.md",
+        "record": "P-QR",
+        "blob": "cc57ce348d53cc06766fd07ef2ffc90449179393"
+      },
+      "evidence": "## P-QR\n[USER_REPORTED 08–09/12/2026] VENA đã có tạo QR sản phẩm và hệ thống SKU liên kết sản phẩm. Yêu cầu chuẩn bị sản phẩm bánh bò, giá 20.000 đồng/hộp, cần ảnh và thông tin chi tiết. Không tự bịa thành phần, hạn sử dụng, nơi sản xuất, chứng nhận. Chưa xác nhận sản phẩm đã đăng hoặc QR đã truy xuất xuyên suốt từ vùng trồng.\nNguồn: yêu cầu QR/SKU sản phẩm 08–09/12 của chủ dự án; chưa audit Base44.",
+      "savedOn": "2026-12-10",
+      "reviewAfter": "2026-12-17"
+    },
+    {
+      "key": "memory/vena|PRODUCT.md|P-FARM",
+      "source": {
+        "repo": "luannguen/LLMFramework",
+        "branch": "memory/vena",
+        "commit": "6f256baf7d05ce628de18dca88f69b2382a7ef70",
+        "path": "PRODUCT.md",
+        "record": "P-FARM",
+        "blob": "cc57ce348d53cc06766fd07ef2ffc90449179393"
+      },
+      "evidence": "## P-FARM\n[USER_REPORTED 07/12/2026] FarmMap trên Base44 đã có bản đồ và dữ liệu vùng trồng. Yêu cầu tiếp: cập nhật ảnh theo farm, bấm farm trên bản đồ để hiển thị ảnh. Chưa xác nhận đã triển khai ảnh.\nNguồn: yêu cầu FarmMap 07/12 của chủ dự án.",
+      "savedOn": "2026-12-10",
+      "reviewAfter": "2026-12-17"
+    },
+    {
+      "key": "memory/vena|PRODUCT.md|P-STORY",
+      "source": {
+        "repo": "luannguen/LLMFramework",
+        "branch": "memory/vena",
+        "commit": "6f256baf7d05ce628de18dca88f69b2382a7ef70",
+        "path": "PRODUCT.md",
+        "record": "P-STORY",
+        "blob": "cc57ce348d53cc06766fd07ef2ffc90449179393"
+      },
+      "evidence": "## P-STORY\n[USER_DECISION 08/12/2026] Trang câu chuyện ưu tiên storytelling, khác tab mua nhanh chuyên hiển thị sản phẩm để mua.\nNguồn: phản hồi thiết kế trang VENA 08/12 của chủ dự án.",
+      "savedOn": "2026-12-10",
+      "reviewAfter": "2026-12-17"
+    }
+  ]
+}
