@@ -3,7 +3,7 @@
 Main → INDEX → nhánh memory/<domain>/MAP.md → leaf → nguồn canonical khi cần. LLM chọn nhánh và leaf theo ý nghĩa câu hỏi, không dựa vào từ khóa cứng. Nếu chưa biết leaf, đọc MAP của miền và chọn. Nếu đã biết chính xác, dùng recall.js để kiểm tra route/map và ghim commit trước khi đọc.
 
 ## Code Mode
-Chạy script recall.js trong functions.exec với connector GitHub được cấp quyền, thay request.task, branch, leaf và maxChars. Script dùng MEMORY đầu tiên, kiểm revision main, đọc INDEX/MAP trong tool, chỉ trả packet leaf và số ký tự. Chưa phải plugin tự đăng ký. Nếu không có Code Mode, gọi GitHub fetch_file theo quy tắc AGENTS.md. Nếu cần nhiều leaf, chỉ đọc những leaf có lý do; không mặc định lặp toàn bộ.
+Chạy script recall.js trong functions.exec với connector GitHub được cấp quyền, thay request.task, branch, leaf, record (tùy chọn) và maxChars. Với record, MAP phải có hàng `LEAF.md · RECORD-ID`; leaf chứa `## RECORD-ID` duy nhất, nguồn và mức xác nhận ngay trong mục. Script chỉ trả mục đó, không đưa các mục khác vào LLM. Script dùng MEMORY đầu tiên, kiểm revision main, đọc INDEX/MAP trong tool, chỉ trả packet leaf/record và số ký tự. Chưa phải plugin tự đăng ký. Nếu không có Code Mode, gọi GitHub fetch_file theo quy tắc AGENTS.md. Nếu cần nhiều leaf, chỉ đọc những leaf có lý do; không mặc định lặp toàn bộ.
 
 ## Quay lui và giải phóng
 - Route/map và dữ liệu trung gian không được text() ra khi đã đủ leaf.
