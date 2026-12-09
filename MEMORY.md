@@ -1,4 +1,4 @@
-# MEMORY — M10
+# MEMORY — M11
 
 Cập nhật: 2026-12-10. Điểm vào trạng thái hiện hành trên main; không phải bằng chứng độc lập.
 
@@ -12,10 +12,9 @@ Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu c
 - Nạp: hợp nhất dài hạn trước, cập nhật liên kết và bằng chứng, chọn bản chiếu MID, checkpoint công việc và MEMORY. Không ghi log vô hạn, không coi bộ nhớ là quyền thực thi.
 
 ## Trạng thái và bước tiếp theo
-- VENA đã học từ sáu canonical và trao đổi; node ở memory/vena; phân biệt FMS với Base44, DRAFT với hiện trạng, không audit runtime. MID có 3 record, 2 việc; giới hạn thử nghiệm 8 bản chiếu/4 việc/6.000 ký tự.
-- recall.js: live precision, MID hit/long fallback; 8/8 test IO mô phỏng. context.js: resume/plan theo work ID, 11/11 test mô phỏng. Chi tiết/bằng chứng ở K-LLM, không đọc mặc định.
-- M09→M10: yêu cầu "tiếp tục" thật trong cùng chat đã khôi phục checkpoint và hoàn thành hai truy vấn VENA theo kế hoạch, giữ nguồn/mức xác nhận. Không phải kiểm chứng chat mới; kết quả ở K-LLM.
-- Next: khôi phục checkpoint hiện hành khi chủ dự án mở chat mới và nói tiếp tục; thực hiện phép thử được lưu tại checkpoint, báo đường đọc, nguồn và mức đủ, không chủ động truy xuất lịch sử. Sau đó cập nhật kết quả và dừng nếu đủ. Không cần xây runtime mới.
+- VENA đã học từ sáu canonical và trao đổi; node ở memory/vena; phân biệt FMS với Base44, DRAFT với hiện trạng, không audit runtime. MID giữ 3 record VENA và việc VENA-PRODUCT còn reported_pending; giới hạn thử nghiệm 8 bản chiếu/4 việc/6.000 ký tự.
+- recall.js: live precision, MID hit/long fallback; 8/8 test IO mô phỏng. context.js: resume/plan theo work ID, 11/11 test mô phỏng. M10 thử tiếp tục cùng chat; M11 khôi phục logic theo prompt bootstrap ở chat mới, P-FARM MID hit và Sales/CTV long fallback, đối chiếu canonical ký gửi DRAFT. Bằng chứng ở K-LLM, không đọc mặc định. M11 dùng connector thủ công, không benchmark script.
+- LLM-MID đã done, action=null, không còn focus. Dừng phép thử, không tự mở rộng runtime. Next: chờ yêu cầu mới của chủ dự án; không tự chuyển sang VENA hoặc lặp kiểm thử. Nếu tiếp tục không có focus, áp dụng AGENTS/CONTEXT và không đoán việc.
 - Open: chưa chứng minh khôi phục độc lập hoàn toàn, auto-load không chỉ dẫn, token, ghi đồng thời hay context vật lý. ChatGPT có thể cấp ngữ cảnh bổ trợ; không thể xóa dữ liệu đã nạp; client API mới kiểm soát input. Công cụ GitHub là script Code Mode, không tự đăng ký plugin.
 
 ## Điều hướng

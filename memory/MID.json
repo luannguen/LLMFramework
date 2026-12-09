@@ -3,13 +3,6 @@
   "updatedOn": "2026-12-10",
   "active": [
     {
-      "id": "LLM-MID",
-      "domain": "memory/llm",
-      "state": "in_progress",
-      "goal": "Kiểm chứng khôi phục công việc qua hội thoại mới",
-      "next": "Khôi phục từ MEMORY/AGENTS và checkpoint; thử đọc VENA bằng câu hỏi mới, chọn địa chỉ theo nghĩa; báo đường truy xuất, bằng chứng, mức đủ và giới hạn."
-    },
-    {
       "id": "VENA-PRODUCT",
       "domain": "memory/vena",
       "state": "reported_pending",
@@ -60,6 +53,5 @@
       "savedOn": "2026-12-10",
       "reviewAfter": "2026-12-17"
     }
-  ],
-  "focus": "LLM-MID"
+  ]
 }

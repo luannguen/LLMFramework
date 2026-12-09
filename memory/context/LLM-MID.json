@@ -2,47 +2,30 @@
   "schema": 1,
   "workId": "LLM-MID",
   "updatedOn": "2026-12-10",
-  "state": "ready",
+  "state": "done",
   "intent": "Kiểm chứng khả năng dùng bộ nhớ ngoài để tiếp tục công việc qua hội thoại mới mà không cần người dùng nhắc lại trạng thái hoặc chủ động đọc lịch sử.",
   "retained": [
-    "M09: Context Checkpoint, MID và long-term hoạt động trên GitHub. Cùng chat, yêu cầu tiếp tục thật đã khôi phục đúng việc và thực hiện hai truy vấn; chưa phải thử nghiệm xuyên chat.",
-    "Chỉ dùng dữ liệu cần cho nhiệm vụ. MID không chứng minh runtime hiện tại; khi thiếu, truy xuất dài hạn, giữ nguồn và mức xác nhận.",
-    "ChatGPT có thể tự cấp ngữ cảnh bổ trợ; không có quyền reset context vật lý hay đo token nội bộ."
+    "Khôi phục logic qua hội thoại mới theo bootstrap đã đạt; không chứng minh đầu vào sạch hoặc tự nạp.",
+    "P-FARM MID hit; Sales/CTV long fallback; canonical DRAFT đã đối chiếu; không audit runtime hoặc sửa VENA."
   ],
   "done": [
-    "Resume cùng chat: 5 lần gọi GitHub, packet 2.270 ký tự.",
-    "P-QR MID hit: 5 lần gọi, packet 954; P-LINK long miss: 8 lần gọi, packet 755. Giữ mức USER_REPORTED/PROPOSED.",
-    "11/11 test context và 8/8 test MID mô phỏng trước đó; không lặp lại để tăng phiên bản."
+    "Đọc MEMORY trước AGENTS, chọn MID.focus và checkpoint đúng work ID; hoàn thành hai truy vấn mới.",
+    "Hợp nhất bằng chứng M11 tại memory/llm/LESSONS.md; dùng Code Mode thủ công, không đo token hoặc benchmark script."
   ],
   "open": [
-    "Khôi phục từ chat mới chưa kiểm chứng.",
-    "Chưa đo lựa chọn địa chỉ theo nghĩa trên câu hỏi mới, token nội bộ, tự nạp không có chỉ dẫn hoặc context vật lý."
+    "Auto-load không chỉ dẫn, context vật lý, token nội bộ, độc lập hoàn toàn, ghi đồng thời chưa xác minh."
   ],
-  "action": {
-    "kind": "read_and_test",
-    "description": "Nếu chủ dự án mở hội thoại mới và yêu cầu tiếp tục: trước tiên báo Work ID, mục tiêu, kết quả đã làm, bước tiếp theo từ checkpoint (không truy xuất lịch sử). Sau đó thử hai câu hỏi mới: (1) Khi bấm Farm trên FarmMap thì ảnh đã có chưa hay mới là yêu cầu? (2) Vì sao không nên đồng nhất Sales với CTV và phải kiểm soát những gì khi ký gửi? Tự chọn địa chỉ theo nghĩa từ MID trước rồi INDEX/MAP nếu thiếu, không đọc cả nhánh. Đối chiếu nguồn và điều chưa kiểm chứng, ghi nhận route và số lần gọi/packet nếu đo được. Không sửa VENA. Sau đó hợp nhất kết quả, cập nhật checkpoint; dừng nếu đủ nghiệm thu, không tự mở rộng framework.",
-    "acceptance": [
-      "Từ prompt chỉ bootstrap, khôi phục đúng công việc và tiến độ mà không chủ động đọc lịch sử.",
-      "Trả lời hai câu hỏi theo nguồn; phân biệt user reported, proposed, draft và runtime chưa kiểm chứng.",
-      "Ghi lại route, địa chỉ và revision; nếu không dùng được script thì báo fallback; không bịa số token.",
-      "Báo rõ đây là chat mới theo người dùng hay cùng chat; không tuyên bố context sạch hoặc tự nạp không chỉ dẫn."
-    ]
-  },
+  "action": null,
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "eeae61454b04ae8a7b1cae252e9838107b26d79c",
-      "path": "tools/context.js"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "eeae61454b04ae8a7b1cae252e9838107b26d79c",
-      "path": "tools/recall.js"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "7dfe81c87a4b99acb062b520f84dd2018901d539",
+      "commit": "78664862682780760d2296b05300c9c28809659b",
       "path": "LESSONS.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "e2a2711a29e4e51bdc7768fdb23d12bf6b0f475b",
+      "path": "memory/context/LLM-MID.json"
     }
   ]
 }
