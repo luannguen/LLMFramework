@@ -1,29 +1,26 @@
-# MEMORY — M03
+# MEMORY — M04
 
-Cập nhật: 2026-12-10 | Điểm vào duy nhất của trạng thái hiện hành trên main.
-Đây là bản tổng hợp để khôi phục công việc, không phải bằng chứng độc lập.
+Cập nhật: 2026-12-10. Điểm vào trạng thái hiện hành trên main; không phải bằng chứng độc lập.
 
-## Mục đích và ràng buộc cốt lõi
-- Xây hệ phụ trợ cho LLM mạnh có sẵn: nhớ xuyên phiên, truy xuất đúng lúc, hiệu chỉnh tri thức và học kinh nghiệm; không xây lại khả năng suy luận.
-- Bộ nhớ ngắn hạn có giới hạn; bộ nhớ dài hạn tổ chức thành node liên kết, chỉ đọc khi cần. Không nghiên cứu kéo dài hoặc tạo công cụ khi chưa có giá trị thực tế.
-- Phân biệt yêu cầu, quyết định, giả thuyết và kết quả kiểm chứng. Không tự cấp quyền; không ghi bí mật hoặc dữ liệu riêng tư vào repo công khai.
+## Mục tiêu
+Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu chỉnh và học kinh nghiệm. Không xây lại suy luận. Duy trì không gian cho suy luận bằng truy xuất chọn lọc, không nạp cả kho.
 
-## Quyết định đang hiệu lực
-- Chủ dự án yêu cầu chuyển hướng memory-first, lưu main cũ ở nhánh khác, dùng hướng mới làm main và áp dụng bộ nhớ ngay. Xem [D-0001](memory/decisions/D-0001.md).
-- L01/L02 cũ là tài sản tham chiếu, không phải roadmap hiện hành. Chỉ truy xuất khi giúp giải quyết việc đang làm.
+## Quyết định hiện hành
+- Main điều phối, archive chỉ tham chiếu. Xem [D-0001](memory/decisions/D-0001.md).
+- Repository đã được GitHub xác nhận private. Mỗi miền tri thức có nhánh `memory/<domain>`, file MAP.md và leaf nhỏ; một nguồn hồi tưởng hiện hành cho mỗi node. Nhánh không phải ranh giới bảo mật; không lưu secret, kiểm quyền dữ liệu khi chuyển nguồn.
+- Truy xuất: xác định câu hỏi → định tuyến INDEX → MAP → leaf → nguồn gốc nếu cần → packet đủ dùng. Khi quay lui, giữ packet và provenance, bỏ nội dung trung gian khỏi đầu ra/phiên mới; không hứa xóa context đã nạp của ChatGPT.
 
-## Trạng thái và việc tiếp theo
-- Đã áp dụng đọc M00 trên nhánh thử nghiệm; ngày 2026-12-10, trong cuộc trò chuyện mới, đọc thành công M01 trên main trước AGENTS.md theo chỉ dẫn trực tiếp của chủ dự án. Đã khôi phục mục tiêu, quyết định, trạng thái và bước tiếp theo mà không đọc archive hoặc node dài hạn. Đây là kiểm tra khôi phục có chỉ dẫn, chưa chứng minh tự nạp hay khả năng khôi phục khi không có ngữ cảnh bổ trợ.
-- Main mới được thiết kế gọn với MEMORY, AGENTS, README, chỉ mục và node quyết định. Lịch sử cũ đã được xác minh lưu ở archive/l01-s68 trước khi chuyển main.
-- Đã thực hiện một nhiệm vụ học tri thức dự án ngoài framework: tổng hợp tài liệu có thẩm quyền và dữ kiện gần đây, phân biệt mục tiêu với triển khai; lưu bản chi tiết trong kho riêng có quyền truy cập, kiểm tra đọc lại thành công. Xem K-VENA trong INDEX khi có yêu cầu liên quan; không nạp chi tiết mặc định.
-- Next: thử khôi phục và sử dụng node theo yêu cầu thực tế ở phiên mới, so sánh nguồn khi dữ kiện thay đổi. Không dựng graph runtime trước.
-- Không đưa tri thức nội bộ từ repo private vào main công khai. Chỉ giữ định tuyến tối thiểu; đọc node chi tiết bằng kết nối đã được cấp quyền.
-- Open: chưa xác nhận tự nạp ở ChatGPT/client khác, chưa đo token/chi phí/chất lượng, chưa kiểm thử đồng thời. Ngân sách file thử nghiệm 1.500–3.000 token, điều chỉnh theo thực tế.
+## Hiện trạng và việc tiếp theo
+- Đã học VENA từ sáu tài liệu canonical và trao đổi; chuyển node cũ thành các leaf trên `memory/vena`. Node cũ tại repo VENA là lịch sử. Có hiệu chỉnh mức xác nhận cho dữ kiện thiếu nguồn.
+- `memory/llm` lưu bài học thực tế về trí nhớ LLM; quy tắc hoạt động nằm trên main/AGENTS.md.
+- Công cụ thử nghiệm [recall.js](tools/recall.js) dùng GitHub connector trong Code Mode, lọc kết quả trước khi đưa vào LLM, ghim commit/blob, giới hạn ký tự. Không tự đăng ký công cụ trong ChatGPT.
+- Next: kiểm chứng truy xuất chọn lọc bằng yêu cầu thực tế, so sánh packet với đọc node toàn phần; thử phiên mới chỉ nạp MEMORY + packet và dữ kiện người dùng cần thiết. Chỉ xây runtime quản lý context bên ngoài nếu cần reset thực sự.
+- Open: chưa kiểm chứng tự nạp ở mọi phiên, token nội bộ, chất lượng qua phiên sạch, ghi đồng thời. Mục tiêu thử nghiệm MEMORY 1.500–3.000 token tối đa, ưu tiên ngắn hơn; packet theo độ phức tạp, không cắt mất nguồn hoặc bất định.
 
 ## Điều hướng
-- [AGENTS.md](AGENTS.md): quy trình đọc–làm–hợp nhất–quên–ghi.
-- [memory/INDEX.md](memory/INDEX.md): điểm vào đồ thị dài hạn và tài sản cũ.
-- [D-0001](memory/decisions/D-0001.md): quyết định đổi hướng và lưu trữ baseline.
+- [AGENTS.md](AGENTS.md): đọc–làm–hợp nhất–quên–ghi.
+- [memory/INDEX.md](memory/INDEX.md): định tuyến nhánh tri thức và archive.
+- [tools/RECALL.md](tools/RECALL.md): cách dùng công cụ và giới hạn.
 
-## Cách làm mới
-Sau công việc có thay đổi quan trọng: ghi tri thức có giá trị vào đúng nguồn, xác minh liên kết, rồi thay nội dung MEMORY bằng trạng thái mới. Loại việc đã xong, trùng lặp và chi tiết có thể truy xuất khỏi ngữ cảnh nóng; không xóa bằng chứng. Không cập nhật chỉ để tăng phiên bản. Nếu ghi thất bại, báo rõ.
+## Làm mới
+Sau thay đổi quan trọng, cập nhật leaf đúng nguồn, xác minh ref, viết lại MEMORY ngắn gọn. Giữ bằng chứng; loại chi tiết đã xong hoặc dư khỏi ngữ cảnh nóng, không xóa lịch sử. Nếu thất bại, báo rõ.
