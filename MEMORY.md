@@ -1,30 +1,27 @@
-# MEMORY — M09
+# MEMORY — M10
 
 Cập nhật: 2026-12-10. Điểm vào trạng thái hiện hành trên main; không phải bằng chứng độc lập.
 
 ## Mục tiêu
-Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu chỉnh và học kinh nghiệm. Không xây lại suy luận. Duy trì không gian cho suy luận bằng truy xuất chọn lọc, không nạp cả kho.
+Hỗ trợ LLM hiện có nhớ xuyên phiên, truy xuất đúng lúc, hiệu chỉnh và học kinh nghiệm; không xây lại suy luận. Giữ ngữ cảnh làm việc đủ nhỏ, có căn cứ.
 
 ## Quyết định hiện hành
-- Main điều phối, archive chỉ tham chiếu. Xem [D-0001](memory/decisions/D-0001.md) và [D-0002](memory/decisions/D-0002.md), [D-0003](memory/decisions/D-0003.md), [D-0004](memory/decisions/D-0004.md).
-- Repository đã được GitHub xác nhận private. Mỗi miền tri thức có nhánh `memory/<domain>`, file MAP.md và leaf nhỏ (có record ID khi cần); một nguồn hồi tưởng hiện hành cho mỗi node. Nhánh không phải ranh giới bảo mật; không lưu secret, kiểm quyền dữ liệu khi chuyển nguồn.
-- Truy xuất: MEMORY → MID (đúng địa chỉ, đủ nghĩa, revision/hạn review hợp lệ) → nếu thiếu INDEX → MAP → leaf/record → nguồn khi cần → packet đủ dùng. Nạp ngược: dài hạn → hợp nhất và quan hệ → MID chọn lọc → MEMORY. Khi quay lui, giữ packet và provenance, bỏ nội dung trung gian khỏi đầu ra/phiên mới; không hứa xóa context đã nạp của ChatGPT.
+- Main điều phối, archive chỉ tham chiếu. Xem [D-0001](memory/decisions/D-0001.md), [D-0002](memory/decisions/D-0002.md), [D-0003](memory/decisions/D-0003.md), [D-0004](memory/decisions/D-0004.md).
+- Repo private đã xác minh. Nhánh memory/<domain> chứa MAP và leaf/record. Một nguồn hồi tưởng hiện hành; cạnh có điều kiện, không tự duyệt bắc cầu; không lưu secret, nhánh không tạo ACL.
+- Đọc MEMORY trước, AGENTS; tiếp tục thì dùng MID.focus và checkpoint đúng work ID. Truy xuất dữ kiện qua MID trước, nếu thiếu/đến hạn/revision đổi hoặc cần nguồn thì đi INDEX → MAP → leaf/record → nguồn. Lọc trước khi trả packet. Không mặc định đọc cả kho.
+- Nạp: hợp nhất dài hạn trước, cập nhật liên kết và bằng chứng, chọn bản chiếu MID, checkpoint công việc và MEMORY. Không ghi log vô hạn, không coi bộ nhớ là quyền thực thi.
 
-## Hiện trạng và việc tiếp theo
-- Đã học VENA từ sáu tài liệu canonical và trao đổi; chuyển node cũ thành các leaf trên `memory/vena`. Node cũ tại repo VENA là lịch sử. Đã hiệu chỉnh mức xác nhận cho giá gói, báo cáo test và nhận định truy cập website thiếu bằng chứng.
-- `memory/llm` lưu bài học thực tế về trí nhớ LLM; quy tắc hoạt động nằm trên main/AGENTS.md.
-- Công cụ thử nghiệm [recall.js](tools/recall.js) dùng GitHub connector trong Code Mode, lọc kết quả leaf/record trước khi đưa vào LLM, ghim commit/blob, giới hạn ký tự. Đã kiểm chứng live trên GitHub với VENA/PRODUCT.md/P-QR: evidence 402 ký tự, packet 829 (node cũ 6.163); 5.475 ký tự điều phối không trả ra. Không phải số token. Chi tiết xem K-LLM. Không tự đăng ký công cụ trong ChatGPT.
-- MID có 3 record VENA, 2 mục công việc; giới hạn thử nghiệm 8 bản chiếu, 4 việc, 6.000 ký tự. MAP VENA có 8 cạnh định tính theo intent. Live: P-QR hit không đọc INDEX/MAP/leaf (5 lần gọi GitHub), P-LINK miss đọc dài hạn (8 lần gọi); midView chọn đúng công việc VENA. 8/8 test IO mô phỏng pass, gồm revision/expiry/budget/dedup. Chi tiết K-LLM. Hợp nhất bài học dài hạn trước cập nhật MID.
-- Context checkpoint theo work ID; MID.focus định tuyến việc tiếp tục. Công cụ context.js chọn đúng packet, plan checkpoint; khi nói tiếp tục đọc MEMORY, AGENTS rồi checkpoint, không nạp cả MID. Live resume đã chọn đúng LLM-MID, packet 2.113 ký tự, 5 lần gọi GitHub (không tính tải script/AGENTS), không đọc INDEX/MAP/leaf; 11/11 test IO mô phỏng pass. Chưa kiểm chứng chat mới. Kinh nghiệm lưu K-LLM.
-- Next: thử phiên mới chỉ nạp MEMORY + quy tắc + packet và dữ kiện người dùng cần thiết; đánh giá tính đúng, mức đủ, chọn miền/record và lợi ích cache trên nhiều câu hỏi, đo token nếu client cho phép. Chỉ xây runtime quản lý context bên ngoài khi cần kiểm soát input thật.
-- Open: chưa kiểm chứng tự nạp ở mọi phiên, token nội bộ, chất lượng qua phiên sạch, ghi đồng thời. Mục tiêu thử nghiệm MEMORY 1.500–3.000 token tối đa, ưu tiên ngắn hơn; packet theo độ phức tạp, không cắt mất nguồn hoặc bất định.
+## Trạng thái và bước tiếp theo
+- VENA đã học từ sáu canonical và trao đổi; node ở memory/vena; phân biệt FMS với Base44, DRAFT với hiện trạng, không audit runtime. MID có 3 record, 2 việc; giới hạn thử nghiệm 8 bản chiếu/4 việc/6.000 ký tự.
+- recall.js: live precision, MID hit/long fallback; 8/8 test IO mô phỏng. context.js: resume/plan theo work ID, 11/11 test mô phỏng. Chi tiết/bằng chứng ở K-LLM, không đọc mặc định.
+- M09→M10: yêu cầu "tiếp tục" thật trong cùng chat đã khôi phục checkpoint và hoàn thành hai truy vấn VENA theo kế hoạch, giữ nguồn/mức xác nhận. Không phải kiểm chứng chat mới; kết quả ở K-LLM.
+- Next: khôi phục checkpoint hiện hành khi chủ dự án mở chat mới và nói tiếp tục; thực hiện phép thử được lưu tại checkpoint, báo đường đọc, nguồn và mức đủ, không chủ động truy xuất lịch sử. Sau đó cập nhật kết quả và dừng nếu đủ. Không cần xây runtime mới.
+- Open: chưa chứng minh khôi phục độc lập hoàn toàn, auto-load không chỉ dẫn, token, ghi đồng thời hay context vật lý. ChatGPT có thể cấp ngữ cảnh bổ trợ; không thể xóa dữ liệu đã nạp; client API mới kiểm soát input. Công cụ GitHub là script Code Mode, không tự đăng ký plugin.
 
 ## Điều hướng
-- [AGENTS.md](AGENTS.md): đọc–làm–hợp nhất–quên–ghi.
-- [memory/MID.json](memory/MID.json): công việc hiện tại và bản chiếu chọn lọc; không mặc định nạp toàn file.
-- [memory/INDEX.md](memory/INDEX.md): định tuyến nhánh tri thức và archive.
-- [tools/CONTEXT.md](tools/CONTEXT.md): khôi phục/checkpoint cho yêu cầu tiếp tục.
-- [tools/RECALL.md](tools/RECALL.md): cách dùng công cụ và giới hạn.
+- [AGENTS.md](AGENTS.md): quy tắc.
+- [memory/MID.json](memory/MID.json): focus, việc đang làm và bản chiếu chọn lọc.
+- [tools/CONTEXT.md](tools/CONTEXT.md), [tools/context.js](tools/context.js): checkpoint/tiếp tục.
+- [memory/INDEX.md](memory/INDEX.md), [tools/RECALL.md](tools/RECALL.md), [tools/recall.js](tools/recall.js): hồi tưởng.
 
-## Làm mới
-Sau thay đổi quan trọng, cập nhật leaf đúng nguồn, xác minh ref, viết lại MEMORY ngắn gọn. Giữ bằng chứng; loại chi tiết đã xong hoặc dư khỏi ngữ cảnh nóng, không xóa lịch sử. Nếu thất bại, báo rõ.
+Sau việc thực chất: lưu tri thức có giá trị và checkpoint mới, kiểm head, commit không force, đọc lại. Báo rõ nếu ghi lỗi.

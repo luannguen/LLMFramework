@@ -6,8 +6,8 @@
       "id": "LLM-MID",
       "domain": "memory/llm",
       "state": "in_progress",
-      "goal": "Kiểm chứng khả năng tiếp tục công việc qua checkpoint ngữ cảnh",
-      "next": "Thử khôi phục khi anh nói tiếp tục; dùng checkpoint để làm hai truy vấn VENA (MID hit và long fallback); ghi nhận mức đủ và nguồn, không gọi cùng chat là phiên sạch."
+      "goal": "Kiểm chứng khôi phục công việc qua hội thoại mới",
+      "next": "Khôi phục từ MEMORY/AGENTS và checkpoint; thử đọc VENA bằng câu hỏi mới, chọn địa chỉ theo nghĩa; báo đường truy xuất, bằng chứng, mức đủ và giới hạn."
     },
     {
       "id": "VENA-PRODUCT",

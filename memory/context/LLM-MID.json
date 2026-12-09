@@ -3,39 +3,45 @@
   "workId": "LLM-MID",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Chủ dự án muốn chỉ nói tiếp tục để khôi phục công việc, không phải đọc lại lịch sử.",
+  "intent": "Kiểm chứng khả năng dùng bộ nhớ ngoài để tiếp tục công việc qua hội thoại mới mà không cần người dùng nhắc lại trạng thái hoặc chủ động đọc lịch sử.",
   "retained": [
-    "M07 đã kiểm chứng MID hit/miss/active view trên GitHub; 8/8 kiểm thử IO mô phỏng.",
-    "ChatGPT không cho xóa context đã nạp. Checkpoint giúp khôi phục logic; chat mới là phép thử độc lập tương đối, không bảo đảm chỉ có packet.",
-    "Đọc MEMORY trước; không mặc định truy xuất MID entries hoặc dài hạn."
+    "M09: Context Checkpoint, MID và long-term hoạt động trên GitHub. Cùng chat, yêu cầu tiếp tục thật đã khôi phục đúng việc và thực hiện hai truy vấn; chưa phải thử nghiệm xuyên chat.",
+    "Chỉ dùng dữ liệu cần cho nhiệm vụ. MID không chứng minh runtime hiện tại; khi thiếu, truy xuất dài hạn, giữ nguồn và mức xác nhận.",
+    "ChatGPT có thể tự cấp ngữ cảnh bổ trợ; không có quyền reset context vật lý hay đo token nội bộ."
   ],
   "done": [
-    "Đã triển khai context.js resume/plan và focus trong MID.",
-    "Đã chạy live resume đúng work ID, 5 lần gọi GitHub, packet 2.113 ký tự; không đọc dài hạn.",
-    "11/11 test mô phỏng pass; chưa kiểm chứng chat mới."
+    "Resume cùng chat: 5 lần gọi GitHub, packet 2.270 ký tự.",
+    "P-QR MID hit: 5 lần gọi, packet 954; P-LINK long miss: 8 lần gọi, packet 755. Giữ mức USER_REPORTED/PROPOSED.",
+    "11/11 test context và 8/8 test MID mô phỏng trước đó; không lặp lại để tăng phiên bản."
   ],
   "open": [
-    "Chưa kiểm chứng khả năng tiếp tục trong chat mới không dựa vào lịch sử.",
-    "Chưa đo token thực tế, tự nạp mọi client hay kiểm soát context vật lý."
+    "Khôi phục từ chat mới chưa kiểm chứng.",
+    "Chưa đo lựa chọn địa chỉ theo nghĩa trên câu hỏi mới, token nội bộ, tự nạp không có chỉ dẫn hoặc context vật lý."
   ],
   "action": {
     "kind": "read_and_test",
-    "description": "Trong lượt tiếp theo, khôi phục checkpoint bằng context.js hoặc GitHub; kiểm tra đúng mục tiêu và bước kế tiếp; thử một câu hỏi VENA bằng MID và một câu hỏi cần dài hạn. Ghi nhận đường đọc, mức đủ và sai lệch; không tự coi là phiên sạch nếu vẫn cùng chat.",
+    "description": "Nếu chủ dự án mở hội thoại mới và yêu cầu tiếp tục: trước tiên báo Work ID, mục tiêu, kết quả đã làm, bước tiếp theo từ checkpoint (không truy xuất lịch sử). Sau đó thử hai câu hỏi mới: (1) Khi bấm Farm trên FarmMap thì ảnh đã có chưa hay mới là yêu cầu? (2) Vì sao không nên đồng nhất Sales với CTV và phải kiểm soát những gì khi ký gửi? Tự chọn địa chỉ theo nghĩa từ MID trước rồi INDEX/MAP nếu thiếu, không đọc cả nhánh. Đối chiếu nguồn và điều chưa kiểm chứng, ghi nhận route và số lần gọi/packet nếu đo được. Không sửa VENA. Sau đó hợp nhất kết quả, cập nhật checkpoint; dừng nếu đủ nghiệm thu, không tự mở rộng framework.",
     "acceptance": [
-      "Khôi phục đúng workId, mục tiêu và bước tiếp theo, không nạp toàn MID.",
-      "Giữ nguồn và mức xác nhận; phân biệt kiểm thử live và mô phỏng.",
-      "Báo rõ chat mới hay cùng chat; không khẳng định reset context."
+      "Từ prompt chỉ bootstrap, khôi phục đúng công việc và tiến độ mà không chủ động đọc lịch sử.",
+      "Trả lời hai câu hỏi theo nguồn; phân biệt user reported, proposed, draft và runtime chưa kiểm chứng.",
+      "Ghi lại route, địa chỉ và revision; nếu không dùng được script thì báo fallback; không bịa số token.",
+      "Báo rõ đây là chat mới theo người dùng hay cùng chat; không tuyên bố context sạch hoặc tự nạp không chỉ dẫn."
     ]
   },
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "b7ce07392a23ad2630219ee8ff3c4ba22b3577b0",
+      "commit": "eeae61454b04ae8a7b1cae252e9838107b26d79c",
       "path": "tools/context.js"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "459b8216458f20374d526a7115f5d34516477276",
+      "commit": "eeae61454b04ae8a7b1cae252e9838107b26d79c",
+      "path": "tools/recall.js"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "7dfe81c87a4b99acb062b520f84dd2018901d539",
       "path": "LESSONS.md"
     }
   ]
