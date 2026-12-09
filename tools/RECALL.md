@@ -1,4 +1,4 @@
-# Recall + consolidation (M14)
+# Recall + consolidation (M15)
 Đọc MEMORY trước. Nếu cần, dùng MID; LLM chọn địa chỉ bằng nghĩa câu hỏi, không phải matching tự động. Active work chỉ trả phần cần tiếp tục. Nếu chưa biết địa chỉ, lấy key/active liên quan hoặc INDEX/MAP tối thiểu. Mid-hit chỉ khi địa chỉ đúng, nội dung đủ, asOf trước reviewAfter, branch head khớp. Nếu cần trạng thái hiện tại từ nguồn, đặt requireSource=true và đọc canonical tiếp; revision GitHub không chứng minh nguồn ngoài repo chưa đổi.
 
 ## Schema MID (v1)
@@ -6,6 +6,9 @@
 
 ## ASM/1 (M14)
 Theo [MODEL](../memory/MODEL.md). Record heading và Nguồn: giữ tương thích cú pháp v1; chọn claim và E trước khi trả packet, không đọc KEYS cho recall. `MID.routes` tùy chọn (tối đa 4, chung budget), chỉ gợi ý có điều kiện/revision. Script hiện tại chưa hiểu claim-level, codec hoặc route; record mode vẫn trả cả record. Dùng công cụ sẵn có để lọc/giải mã theo MODEL. Sau planMid, duyệt lại route hints còn hợp lệ từ MID cũ (nếu có) rồi tính lại budget; script cũ không tự giữ routes. Không coi việc đọc được ASM là đã nghiệm thu.
+
+## ALG/1 (M15)
+Theo [ALGEBRA](../memory/ALGEBRA.md); nếu cần dùng view/REF, FILTER, UNION, JOIN có type/scope; CHECK nguồn. @Q là binding local, expand trước fingerprint/DCT, giữ definition khi cắt record hoặc expand. Hash/KEYS tính trên tuple mở rộng. Unknown/conflict theo support context; rule/proof mới chỉ có căn cứ, không suy diễn từ recall edge. MAP là sparse edge list, không cần dense matrix. View không copy fact, cache/hint kiểm revision; cập nhật dependency trước MID. Công cụ cũ chỉ trả record text, Agent xử lý ALG/1 bằng công cụ hiện có; chưa chạy kiểm thử tương thích/hành vi.
 
 ## Code Mode
 Chạy recall.js với request {task,branch,leaf,record?,asOf,maxChars,bypassMid?,requireSource?}. Ngày ISO hiện tại do client cung cấp. Packet trả route, reason, provenance, evidence, cờ source_verification_required. Ký tự không phải token. Chưa tự đăng ký plugin. Để khôi phục công việc hoặc tìm địa chỉ trong MID, đổi mode thành midView; request {id?,domain?,maxChars}. id chỉ trả công việc khớp; domain lọc công việc và địa chỉ, không trả nội dung evidence. Đây là checkpoint nhớ lại, không phải xác nhận runtime.
