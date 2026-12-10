@@ -10,6 +10,7 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 |---|---|---|
 | Nghiên cứu học phương pháp, tránh lặp lỗi, case-based reasoning, meta-learning | EXPERIENCE-RESEARCH.md · R-EXPERIENCE | external evidence; không là benchmark nội bộ |
 | Checkpoint/record không tương thích consumer, lỗi schema, bài học từ M18 | CASES.md · C-CONTRACT-CONSUMER | verified trong phạm vi artifact M18–M20 |
+| Blind Test, chuyển giao bộ nhớ xuyên client, chất lượng vs context, cache revision | CASES.md · C-CROSS-CLIENT-BLIND-01 | observed_partial; nguồn report + kiểm Git/consumer, không phải benchmark độc lập |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | GEN/1 v2 candidate; principle-first; kiểm điều kiện đích; read-only |
 
 ## Mã sinh và trừu tượng hóa
