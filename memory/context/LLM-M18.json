@@ -2,7 +2,7 @@
   "schema": 1,
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
-  "state": "active",
+  "state": "ready",
   "intent": "Phát triển bộ nhớ tự duy trì và ghi nhận kinh nghiệm từ ý tưởng tới kết quả, không benchmark lại theo yêu cầu chủ dự án.",
   "retained": [
     "GeneX: chủ dự án báo bộ nhớ phát hiện xung đột và tri thức lỗi thời, giảm sai sót lập trình; chưa audit độc lập.",
@@ -20,7 +20,10 @@
   ],
   "action": {
     "description": "M19: chọn xung đột thật có nguồn, xác định scope/hiệu lực/authority, lập read-only impact packet, giữ UNKNOWN nếu thiếu bằng chứng; không sửa code nghiệp vụ khi chưa có căn cứ.",
-    "acceptance": "Có hai nguồn ghim revision hoặc nêu rõ thiếu; phân biệt policy/code/test; đề xuất action, quyền, dependency và verification; cập nhật memory nếu có delta."
+    "acceptance": [
+      "Có hai nguồn ghim revision hoặc nêu rõ thiếu; phân biệt policy/code/test; đề xuất action, quyền, dependency và verification; cập nhật memory nếu có delta."
+    ],
+    "kind": "analyze"
   },
   "refs": [
     {
