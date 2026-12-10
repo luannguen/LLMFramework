@@ -67,5 +67,12 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 | FarmMap, bản đồ vùng trồng, học cách triển khai bản đồ | CASES.md · C-FARMMAP | observed_partial; chỉ mở khi cần lịch sử lựa chọn, bằng chứng và khả năng reuse; hiện trạng nghiệp vụ vẫn REF(P-FARM) |
 | Quản lý user, nhân viên, khách hàng, chuyên gia, HTX, xã viên, identity/account/role/membership reuse | CASES.md · C-IDENTITY-REUSE | idea; capability/schema Base44 chưa xác minh; mở G-CONTROL và I-PLATFORM theo nhu cầu |
 
+## Chiến lược thị trường (đề xuất, không phải runtime)
+| Intent | Record | Guard |
+|---|---|---|
+| Xu thế thị trường, kinh tế chú ý, thị trường hàng địa phương | MARKET.md · M-THESIS | nguồn ngoài có thời điểm; hypothesis VENA |
+| Năng lực thị trường, nội dung, niềm tin, Field Sales, nhu cầu và mua lại | MARKET.md · M-CAPABILITIES | đề xuất; tái sử dụng P-STORY/P-QR/P-FARM, S-FLOW/S-ATTR, B-MODEL, G-CONNECT/G-CONTROL |
+| Roadmap, pilot, BA/PO, Base44, metric, vai trò | MARKET.md · M-PILOT | đề xuất; cần inventory Base44 thật, approval/baseline; không tự mở rộng |
+
 ## Dòng dõi
 Chuyển biểu diễn từ commit 6f256baf7d05ce628de18dca88f69b2382a7ef70; 6 leaf trước migration vẫn truy cập theo commit cũ. Nguồn hồi tưởng cũ hơn: luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md. Đây là lịch sử, không là nguồn hồi tưởng thứ hai. Giữ địa chỉ P-FARM/P-QR/P-STORY/P-LINK; các địa chỉ leaf không đổi. Không thêm dữ kiện nghiệp vụ mới.
