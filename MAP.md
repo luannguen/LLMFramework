@@ -61,5 +61,10 @@ Chỉ mở thủ tục khi intent khớp và cần một cách làm tái sử d�
 
 Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kết quả dẫn xuất được khai triển khi cần; memo nếu có nằm ở main MID, không phải fact. Không copy kết quả vào miền.
 
+## Hồ sơ kinh nghiệm (CASE/1)
+| Intent | Record | Guard |
+|---|---|---|
+| FarmMap, bản đồ vùng trồng, học cách triển khai bản đồ | CASES.md · C-FARMMAP | observed_partial; chỉ mở khi cần lịch sử lựa chọn, bằng chứng và khả năng reuse; hiện trạng nghiệp vụ vẫn REF(P-FARM) |
+
 ## Dòng dõi
 Chuyển biểu diễn từ commit 6f256baf7d05ce628de18dca88f69b2382a7ef70; 6 leaf trước migration vẫn truy cập theo commit cũ. Nguồn hồi tưởng cũ hơn: luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md. Đây là lịch sử, không là nguồn hồi tưởng thứ hai. Giữ địa chỉ P-FARM/P-QR/P-STORY/P-LINK; các địa chỉ leaf không đổi. Không thêm dữ kiện nghiệp vụ mới.
