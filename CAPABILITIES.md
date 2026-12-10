@@ -9,8 +9,8 @@ Chỉ là locator có nguồn, không phải code, không là inventory đầy �
 Nguồn: Git source ghim trên; D-0010, D-0013.
 ## CAP-KNOWLEDGE-RECALL
 - intent: tìm memory record, xem chọn lọc MID, đọc section, chuẩn bị consolidation, kiểm memo.
-- existing: tools/recall.js — recall, midView, section, planMid, memoRecall; caller chọn address theo ngữ nghĩa. Không là semantic search engine tự động, không tự commit; không dùng cho khôi phục work checkpoint thay context.js.
+- existing: tools/recall.js — recall, midView, section, planMid, memoRecall, recallMany, preflight, refreshMid; caller chọn address theo ngữ nghĩa. Không là semantic search engine tự động, không tự commit; không dùng cho khôi phục work checkpoint thay context.js.
 - contract locator: tools/RECALL.md. Exact address + revision/freshness/guard; source mới cần CHECK; không dùng read thành quyền ghi.
-- source: main@6a60db835789595e443eedc8431e4f76dfdc9db6:tools/recall.js blob 46136eeba9f206665c72da18939fd9aada9110bb; tools/RECALL.md blob dec746f48078aeccc5b58803582a3538ebfbe1c8. Đã kiểm file/source 10/12/2026.
+- source: main@3ae5403c6cae2d7db04d289ec6d3dfc9f8475cf0:tools/recall.js blob e089df288deb0b199007702f48392d77952b760c; tools/RECALL.md blob 160e4e6bb9fe19d21c1bb9ab11af3b37256eff78. M25 D-0016; local adapter shares core, no network/write, not host-verified. Đã kiểm file/source 10/12/2026.
 - reuse: kiểm modes hiện có trước khi viết tool retrieval mới; chỉ đọc source liên quan nếu task cần sửa hoặc kiểm hành vi. Không cache locator khi target ref/blob không khớp mà chưa review.
 Nguồn: Git source ghim trên, D-0008, D-0012. Không xác nhận toàn bộ codebase hay runtime.
