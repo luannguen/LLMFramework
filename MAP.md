@@ -9,7 +9,7 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Intent | Record | Guard |
 |---|---|---|
 | Nghiên cứu học phương pháp, tránh lặp lỗi, case-based reasoning, meta-learning | EXPERIENCE-RESEARCH.md · R-EXPERIENCE | external evidence; không là benchmark nội bộ |
-| Checkpoint/record không tương thích consumer, lỗi schema, bài học từ M18 | CASES.md · C-CONTRACT-CONSUMER | verified trong phạm vi artifact M18 |
+| Checkpoint/record không tương thích consumer, lỗi schema, bài học từ M18 | CASES.md · C-CONTRACT-CONSUMER | verified trong phạm vi artifact M18–M20 |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | GEN/1 v2 candidate; principle-first; kiểm điều kiện đích; read-only |
 
 ## Mã sinh và trừu tượng hóa
@@ -20,3 +20,4 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Tạo bootstrap theo repo, bind template | PROCEDURES.md · PROC-BOOTSTRAP-BIND | candidate; không cấp quyền, kiểm target |
 
 | LLM native reasoning, skill overhead, nguyên lý thay hướng dẫn chi li | GENERATIVE-RESEARCH.md · R-NATIVE-REASONING | nghiên cứu và quyết định; không là benchmark nội bộ |
+| Tò mò chức năng, giả thuyết, khái quát, consolidation và quên sau nâng cấp | GENERATIVE-RESEARCH.md · R-DISCOVERY-CONSOLIDATION | nguồn công khai và định hướng; không là benchmark nội bộ |
