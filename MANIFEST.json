@@ -44,5 +44,20 @@
     }
   ],
   "seedData": "none",
-  "status": "reference_contract_not_deployed"
+  "status": "reference_contract_not_deployed",
+  "addons": {
+    "chatgpt": {
+      "version": "1.0.0",
+      "sourceCommit": "b82b421639f6f8a891ddea069a2997c5c10c0187",
+      "profile": "manual-starter",
+      "path": "chatgpt",
+      "seedData": "none",
+      "status": "prepared_not_independently_installed",
+      "derivedFiles": [
+        "memory/MODEL.md",
+        "memory/ALGEBRA.md",
+        "memory/REUSE.md"
+      ]
+    }
+  }
 }

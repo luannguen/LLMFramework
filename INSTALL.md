@@ -5,3 +5,5 @@
 4. Use MIGRATION to convert legacy content with provenance. Shadow read and compare; no automatic replacement if unsupported. Run tests/ACCEPTANCE.md. Use one feature flag/switch per audience; rollback must restore data/config, not only code. Remove obsolete active paths only after passing and archive verification.
 5. Keep one tiny trusted bootstrap (BOOTSTRAP.md adapted to platform); keep platform-required config and actual executable tools. Register recall tools; demonstrate real calls on fresh sessions, otherwise mark bootstrap integration BLOCKED. A builder that cannot call a tool must receive an equivalent authorized narrow file/packet route, not claim automatic injection.
 6. Measure total input tokens if available (include bootstrap, tool output, history); otherwise NOT_MEASURED plus bytes/calls. Separate cold vs warm, independent sessions, same answers/evidence. Do not use bytes as token count. Prefer no new infrastructure until warranted.
+
+For ChatGPT account setup, use [chatgpt/INSTALL.md](chatgpt/INSTALL.md) instead of the host-adapter migration path.
