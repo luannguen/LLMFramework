@@ -66,6 +66,7 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 |---|---|---|
 | FarmMap, bản đồ vùng trồng, học cách triển khai bản đồ | CASES.md · C-FARMMAP | observed_partial; chỉ mở khi cần lịch sử lựa chọn, bằng chứng và khả năng reuse; hiện trạng nghiệp vụ vẫn REF(P-FARM) |
 | Quản lý user, nhân viên, khách hàng, chuyên gia, HTX, xã viên, identity/account/role/membership reuse | CASES.md · C-IDENTITY-REUSE | idea; capability/schema Base44 chưa xác minh; mở G-CONTROL và I-PLATFORM theo nhu cầu |
+| API economy, API hóa năng lực, unified API, kết nối đối tác, API product | CASES.md · C-API-ECONOMY | idea; chưa audit, không cấp quyền dữ liệu hoặc thay chính sách; mở M-MAPS-FIRST/M-FREE-TRANSACTIONS khi cần |
 
 ## Chiến lược thị trường (đề xuất, không phải runtime)
 | Intent | Record | Guard |
