@@ -1,0 +1,15 @@
+# Nghiên cứu học phương pháp hình thành tri thức — 2026-12-10
+## R-EXPERIENCE
+Nguồn: các trang abstract/ấn phẩm chính thức được đọc ngày 10/12/2026. Không nhập kết quả nghiên cứu thành hiệu quả đã đạt của LLMFramework. Không sao chép implementation hoặc full trajectory.
+| Công trình | Điều có thể học | Quyết định áp dụng |
+|---|---|---|
+| Aamodt & Plaza, Case-Based Reasoning (1994), https://doi.org/10.3233/AIC-1994-7104 | Retrieve, reuse, revise, retain; case mang ngữ cảnh | Dùng CASE/1; kiểm phù hợp trước reuse, sửa/lưu delta sau kết quả |
+| Reflexion, NeurIPS 2023, https://papers.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html | Feedback thành bài học bằng ngôn ngữ | Lưu failure + bằng chứng + cách phòng tránh có scope; self-review không là kiểm chứng độc lập |
+| ExpeL, AAAI 2024, https://arxiv.org/abs/2308.10144 | Rút insight từ kinh nghiệm và hồi tưởng khi cần, không cập nhật trọng số | Tách case và procedure; rút phần bất biến, không lưu transcript |
+| AWM, ICML 2025, https://proceedings.mlr.press/v267/wang25bx.html | Học workflow có thể tái sử dụng và chọn lọc khi truy xuất | Dùng procedure contract MEMO/1 có trigger, conditions, stop, verification |
+| ReasoningBank, ICLR 2026 theo Google Research, https://www.research.google/blog/reasoningbank-enabling-agents-to-learn-from-experience/ | Học từ cả thành công và thất bại, so sánh những đường giải khác nhau | So sánh có kiểm soát khi có evidence thật; không chủ động nhân nhiều lần gọi model chỉ để sinh bài học; không dùng judge LLM làm ground truth |
+| CLIN, COLM 2024, https://proceedings.colm.cc/paper_files/paper/2024/hash/a49dfdb099b89a6e701e07188e8399bf-Abstract-Conference.html | Abstraction về cơ chế/quan hệ nguyên nhân thay cho gợi ý rời rạc | Ghi điều kiện và cơ chế giả định; phân biệt liên hệ quan sát với causality có kiểm chứng |
+| When Continual Learning Moves to Memory, preprint 29/04/2026, https://arxiv.org/abs/2604.27003 | Trên ALFWorld/BabyAI, procedure khái quát chuyển giao tốt hơn trajectory chi tiết; có negative transfer và forgetting | Giữ negative-transfer guard, không nạp toàn case; đánh giá utility tại môi trường đích |
+| From Raw Experience to Skill Consumption, preprint 22/05/2026, https://arxiv.org/abs/2605.23899 | Nghiên cứu 5 miền báo lợi ích trung bình nhưng có negative transfer; chất lượng extractor khác consumer | Kiểm chính consumer/contract; rút procedure có precondition, stop, verification và giới hạn; không coi case verified đồng nghĩa skill phổ quát |
+| Argyris, double-loop learning, https://doi.org/10.1002/9781118785317.weom110140 | Sửa cả giả định và quy tắc ra quyết định, không chỉ sửa lỗi đầu ra | Khi có lỗi lặp, review phương pháp; kiến trúc/quyền chỉ đổi khi có phê duyệt |
+Giới hạn: các phương pháp tham chiếu không chứng minh hiệu quả tại GeneX/VENA; không chạy benchmark theo yêu cầu chủ dự án. Dùng bằng chứng công việc thực tế để promote/retire; không tạo memory engine mới. Quy tắc canonical main:memory/REUSE.md §8.

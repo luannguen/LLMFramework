@@ -4,3 +4,10 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 - `ASSOCIATIVE-MEMORY.md`: nghiên cứu M13 về biểu diễn mã, nén/giải nén, liên kết ngữ nghĩa có điều kiện; thực nghiệm cấu trúc nhỏ và giả thuyết kiến trúc. Chỉ mở khi nghiên cứu tối ưu mô hình bộ nhớ.
 - `ALGEBRA-RESEARCH.md`: M15, cơ sở đại số quan hệ, logic nhiều trạng thái, factorization, provenance, graph thưa và bằng chứng áp dụng; quy ước hiện hành ở main:memory/ALGEBRA.md.
 - `REUSE-RESEARCH.md`: M16 về procedural knowledge, memoization, materialized view, dependency và giới hạn; chỉ đọc khi nghiên cứu hoặc nghiệm thu cơ chế tái sử dụng.
+
+## Học phương pháp và chuyển giao
+| Intent | Record | Guard |
+|---|---|---|
+| Nghiên cứu học phương pháp, tránh lặp lỗi, case-based reasoning, meta-learning | EXPERIENCE-RESEARCH.md · R-EXPERIENCE | external evidence; không là benchmark nội bộ |
+| Checkpoint/record không tương thích consumer, lỗi schema, bài học từ M18 | CASES.md · C-CONTRACT-CONSUMER | verified trong phạm vi artifact M18 |
+| Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | candidate; kiểm điều kiện đích; read-only |
