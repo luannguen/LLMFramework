@@ -74,5 +74,12 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 | Năng lực thị trường, nội dung, niềm tin, Field Sales, nhu cầu và mua lại | MARKET.md · M-CAPABILITIES | đề xuất; tái sử dụng P-STORY/P-QR/P-FARM, S-FLOW/S-ATTR, B-MODEL, G-CONNECT/G-CONTROL |
 | Roadmap, pilot, BA/PO, Base44, metric, vai trò | MARKET.md · M-PILOT | đề xuất; cần inventory Base44 thật, approval/baseline; không tự mở rộng |
 
+## Định hướng CTO Maps-first (10/12/2026; chưa phê duyệt BGĐ)
+| Intent | Record | Guard |
+|---|---|---|
+| VENA Maps, một chạm, voice action, QR, TMĐT/bán trước | MARKET.md · M-MAPS-FIRST | CTO direction/report + proposal; chưa audit |
+| Miễn phí user, phí giao dịch, thị phần/thu hút vốn | MARKET.md · M-FREE-TRANSACTIONS | đối chiếu U-REQUEST/U-DESIGN và B-MODEL; chưa duyệt |
+| Farm/BĐS dòng tiền, hồ sơ tài sản, hệ sinh thái đầu tư | MARKET.md · M-FARM-CASHFLOW | mục tiêu/đề xuất; không xác nhận quyền đất/dòng tiền |
+
 ## Dòng dõi
 Chuyển biểu diễn từ commit 6f256baf7d05ce628de18dca88f69b2382a7ef70; 6 leaf trước migration vẫn truy cập theo commit cũ. Nguồn hồi tưởng cũ hơn: luannguen/vena@0148b7dd677ba8db9541b1e901c4f787642f1875:llmframework-memory/K-VENA.md. Đây là lịch sử, không là nguồn hồi tưởng thứ hai. Giữ địa chỉ P-FARM/P-QR/P-STORY/P-LINK; các địa chỉ leaf không đổi. Không thêm dữ kiện nghiệp vụ mới.
