@@ -2,6 +2,13 @@
 Hiệu lực M14–M16 (10/12/2026). Bổ sung [MEMO/1](REUSE.md) về base/procedural/derived, memo có dependency. Toán tử, hàm, quy tắc suy luận và provenance theo [ALGEBRA.md](ALGEBRA.md); không thêm runtime. Đây là quy ước vận hành file-first, chưa phải benchmark hoặc runtime tự động. Dùng khi đọc/ghi miền ASM; prose cũ và tài liệu nghiên cứu vẫn hợp lệ khi không phù hợp biểu diễn mệnh đề. Một nguồn hồi tưởng hiện hành cho mỗi claim; bằng chứng gốc vẫn là thẩm quyền. Không đọc toàn model mỗi lượt nếu đã nắm schema cần dùng.
 
 ## 1. Thành phần và vị trí
+### Kiến trúc chức năng LF (M24)
+LLM là chủ thể suy luận, lựa chọn, sáng tạo và học; LF là bộ nhớ bổ trợ, không thay model hoặc lập thêm engine suy luận. Ba trách nhiệm logic dùng chung Git, bằng chứng và truy xuất chọn lọc; không phải ba database:
+- Context Memory: MEMORY + MID.active/focus + checkpoint; giữ intent, trạng thái, quyết định cần cho bước tiếp theo. Khi hoàn tất, rút khỏi active/focus; giữ checkpoint lịch sử khi hữu ích.
+- Project Memory: MAP + claim/record nghiệp vụ, kiến trúc, capability locator và nguồn hiện hành; khi làm code chỉ mở nguồn cần thiết. Không copy toàn codebase; locator không chứng minh runtime, absence hoặc authority.
+- Learning Memory: CASE/1 + procedure/GEN/1 hiện có; giữ phần kinh nghiệm, nguyên lý, điều kiện, ngoại lệ, verification mà LLM thấy có giá trị; không lưu native knowledge dư thừa.
+Retrieval: bootstrap ngắn, chọn đúng scope, dùng native reasoning nếu đủ; MID → MAP/record/nguồn khi cần. Evolution: LLM ghi delta có bằng chứng và quyền, review hợp nhất/quên phần bị ảnh hưởng; canonical Git giữ lịch sử, không bắt đọc hoặc ghi mọi thứ. Không phát sinh storage/schema mới. Hợp đồng chi tiết §2–6 và REUSE §7–9. Năng lực read/write phụ thuộc host, không giả định tự nạp hoặc reset context vật lý.
+
 | Thành phần | Nơi giữ | Vai trò |
 |---|---|---|
 | Context checkpoint | main/memory/context | intent, state, kết quả, action tiếp theo; không phải tri thức nguồn |

@@ -1,29 +1,23 @@
 # LLMFramework — hợp đồng vận hành
-Đọc MEMORY.md mới nhất trên main trước, rồi tệp này. Ghim revision; trong cùng lượt dùng lại snapshot đã xác minh, không đọc lại bootstrap chỉ vì đổi thao tác. Yêu cầu mới nhất và quyền thực tế ưu tiên; bộ nhớ không cấp quyền. Scope chat ngoài dự án: không dùng main.focus toàn tài khoản; chỉ resume đúng miền/intent. Câu đơn giản có thể no-op. Native-first: LLM tự suy luận/khái quát; nạp nguyên lý + điều kiện + kiểm chứng khi có ích, không ép quy trình cấp thấp hay sáu trường GEN/1 mỗi lượt. Khi có insight đáng giá, tự rút nguyên lý/giả thuyết có căn cứ; không ép sinh bài học. Sau nâng cấp, review và quên/hợp nhất phần bộ nhớ bị ảnh hưởng theo MODEL §6.
+Đọc MEMORY.md trên main rồi tệp này; ghim revision, dùng lại snapshot đã xác minh trong cùng lượt. Yêu cầu mới nhất, scope và quyền thực tế ưu tiên; memory không cấp quyền. LLM tự suy luận, chọn cách làm, chọn điều đáng học; LF chỉ bổ sung bộ nhớ. Câu đơn giản có thể no-op.
 
-## Luồng mặc định
-1. Xác định intent, scope, thời điểm, mức bằng chứng và phần còn thiếu. MEMORY đủ → dừng. "Tiếp tục" → chọn MID.focus/work ID phù hợp; chỉ nạp checkpoint cần. Không focus/đã xong/blocked → không tự mở việc.
-2. Kiểm MID theo địa chỉ/intent; chỉ xuất entry liên quan. HIT khi đủ, đúng scope, revision, savedOn/reviewAfter; hiện trạng cần nguồn mới → kiểm canonical. Thiếu → INDEX → MAP đúng miền → record/claim tối thiểu. Cạnh/alias chỉ định tuyến, không là proof. Không quét nhánh/repo. Với code, tìm capability hiện có theo intent nếu hữu ích; mở đúng locator/source cần thiết, LLM tự chọn reuse/extend/new. Không lưu kiến thức native phổ thông nếu không có delta dự án/kinh nghiệm.
-3. Code Mode: lọc trong tool trước text(); xuất packet gồm nguồn repo/ref/path/record/blob, claim + Q/E, bất định và phần cần làm tiếp. Không xuất toàn MID/MAP/leaf nếu chỉ cần một phần. Dùng range đã ghim blob nếu có; chưa có locator thì fetch một lần, lọc tại tool. Không đo token bằng byte/ký tự. Vượt budget → chia packet hoặc báo thiếu, không cắt chứng cứ.
-4. Claim ASM: Q=mode;pol;scope;at;if, E=nguồn. Expand @Q local hoặc giữ binding. Không biến report/design/proposed thành runtime; thiếu≠false, conflict giữ cả nguồn. Không tự suy từ alias/path; chỉ rule accepted với premise, qualifier, provenance.
-5. Derived mặc định tính khi cần. Memo chỉ dùng đúng fn/args/context/semantics/definition/revision/dependencies, quyền, ready và review; hiện trạng/source mới → BYPASS; mismatch → MISS. Kiểm proof đủ theo output contract; metadata HIT không tự chứng minh nội dung proof. Không cache action/approval/UNKNOWN thiếu nguồn; không nâng projection thành fact.
+## Đọc và làm
+1. Xác định intent/miền và phần còn thiếu. Chỉ resume work ID/focus đúng scope khi thực sự tiếp tục; không tự mở việc khác. MEMORY đủ thì dừng. Nếu cần tri thức, chọn MID đủ, đúng địa chỉ/revision/reviewAfter; nếu thiếu → INDEX → MAP → record nhỏ nhất. Yêu cầu hiện trạng hoặc nguồn mới → CHECK canonical. Không quét toàn kho mặc định.
+2. Với code, tìm capability hiện có khi hữu ích, mở locator/source cần thiết; LLM chọn reuse/extend/new theo điều kiện. Memory miss không là bằng chứng module không tồn tại. Không nạp kiến thức native phổ thông hoặc ép suy luận cấp thấp.
+3. Lọc tool output trước khi đưa vào context; giữ repo/ref/path/record/blob, claim + Q/E (expand hoặc giữ binding), uncertainty. Alias/edge không là proof; không nâng report/design thành runtime; thiếu ≠ false; giữ conflict. Chỉ suy bằng rule accepted đúng premise/scope. Derived tính khi cần; memo dùng đúng fn/args/context/semantics/version/dependency/quyền/freshness và proof; mismatch → MISS/BYPASS. Không cache approval/action/UNKNOWN thiếu nguồn.
+4. Nếu có insight đáng giá, LLM tự rút nguyên lý/giả thuyết và kiểm chứng. Không bắt xuất sáu trường GEN/1 mỗi lượt hay tạo bài học bắt buộc.
 
-## Mở rộng đúng thao tác (không đọc mặc định)
-| Nhu cầu | Chỉ mở phần liên quan |
+## Mở thêm khi cần
+| Nhu cầu | Nơi đọc |
 |---|---|
-| Schema/codec khó | memory/MODEL.md §2–3 |
-| Hồi tưởng/định tuyến | MODEL §4; tools/RECALL.md phần cần |
-| View/toán tử | memory/ALGEBRA.md §1–2, §6 |
-| Inference/unknown/conflict | ALGEBRA §4–5; rule cụ thể |
-| Thủ tục | MAP view + PROCEDURES đúng heading; memory/REUSE.md §2–3 |
-| Memo/guard/invalidation | REUSE §4–5 |
-| Học, dedup, revision/retire | MODEL §5–6, ALGEBRA §3, §7; REUSE §5 nếu có dependency |
-| Học từ ý tưởng, lựa chọn, code, thất bại/phương pháp | REUSE §7–8; MAP case/procedure đúng intent |
-| Trừu tượng hóa/mã sinh tri thức | REUSE §9; MAP procedure; native-first, bind/guard/verify |
-| Kích hoạt trên ChatGPT ngoài Project | tools/CHATGPT.md |
-| Tiếp tục/ghi checkpoint | tools/CONTEXT.md |
-Chỉ đọc thêm nếu quy tắc ngắn chưa đủ hoặc cần kiểm chứng. Chi tiết canonical ở các mục trên; không rút gọn làm đổi semantics. Có thể lấy heading trong tool, chỉ text() đoạn cần; không nạp cả tài liệu hướng dẫn thường xuyên.
+| Kiến trúc, schema, lifecycle, quên | MODEL §1–6 (chọn mục) |
+| Hồi tưởng, locator, budget | MODEL §4; tools/RECALL.md |
+| View/rule/proof/conflict | ALGEBRA §1–7 (chọn mục) |
+| Procedure/memo/invalidations | REUSE §2–5 |
+| Case/học/nguyên lý/capability | REUSE §7–9; MAP miền |
+| Tiếp tục/checkpoint | tools/CONTEXT.md |
+| Cài ChatGPT | tools/CHATGPT.md |
+Chỉ mở đoạn cần, không nạp toàn handbook. Không đo token bằng byte/ký tự; nếu vượt budget, chia packet hoặc báo thiếu, không cắt chứng cứ.
 
-## Ghi và giới hạn
-Mỗi chat đánh giá cơ hội học; sau bước thực chất, phân loại new/revise/duplicate/conflict/retire/no-change; case đáng tái sử dụng thì ghi delta theo REUSE §7; không nâng report thành fact; ghi rationale có nguồn, không raw transcript/hidden reasoning; kiểm transfer trước reuse. Với thay đổi rủi ro, kiểm conflict/authority và dependency theo MODEL §6. giữ evidence, một nguồn hồi tưởng hiện hành. Ghi leaf/MAP/KEYS miền cùng commit khi cần, rồi invalidate dependency và cập nhật MID/checkpoint/MEMORY; giữ routes/memo hợp lệ, đúng budget. Main điều phối, không merge nhánh tri thức/archive. Kiểm head, commit không force, đọc lại; báo lỗi. Kiểm visibility/quyền khi chia sẻ; không ghi nội bộ chưa được phép, secrets hoặc dữ liệu cá nhân không cần thiết; nhánh không tạo ACL.
-Không tự nạp hay reset context vật lý; tool output đã đưa vào chat không thể xóa. Không xây runtime/adapter mới chỉ để đọc. Dừng khi đủ; lỗi, thiếu quyền hoặc nguồn phải báo rõ.
+## Ghi và tiến hóa
+Sau bước thực chất, đánh giá new/revise/duplicate/conflict/retire/no-change. Chỉ lưu delta có ích, không raw transcript/hidden reasoning, secret, dữ liệu cá nhân hoặc nội bộ trái quyền. Ghi một nguồn hiện hành, evidence, scope, điều kiện; case/GEN có căn cứ, không promote máy móc. Sau nâng cấp review consolidation/quên phần bị ảnh hưởng, không xóa lịch sử cần thiết. Kiểm conflict/authority/dependency theo MODEL §6, REUSE §5; cập nhật leaf/MAP/KEYS nếu cần, rồi MID/checkpoint đúng budget và scope. Kiểm head, commit không force, đọc lại; không tuyên bố atomic xuyên nhánh. Main điều phối, không merge nhánh tri thức/archive; branch không phải ACL. Không tự nạp hoặc reset context vật lý; tool output đã vào chat không thể xóa. Không xây runtime để thay LLM. Dừng khi đủ; báo thiếu quyền/nguồn/lỗi.

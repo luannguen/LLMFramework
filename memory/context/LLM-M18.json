@@ -2,44 +2,31 @@
   "schema": 1,
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
-  "state": "ready",
-  "intent": "LF là bộ nhớ bổ trợ LLM xuyên phiên và codebase; học nguyên lý/delta có ích và tự consolidation, tránh tái xây suy luận.",
+  "state": "done",
+  "intent": "Hoàn thiện kiến trúc bộ nhớ LF M18–M24 trong phạm vi policy và pilot, chuyển sang VENA theo yêu cầu chủ dự án.",
   "retained": [
-    "LLM tự quyết định cần nhớ/đọc gì, reuse/extend/new; LF giữ căn cứ, locator, điều kiện và kinh nghiệm không có trong native knowledge; không ép checklist.",
-    "CASE/1 + GEN/1 theo REUSE; quên/consolidation theo MODEL §6. Repo map chỉ định tuyến; code/DB/policy hiện hành là nguồn kiểm chứng.",
-    "VENA identity reuse là idea chưa kiểm Base44; FMS repo khác theo I-PLATFORM. Không migration hay gộp entity mặc định."
+    "Native-first: LLM tự quyết định, LF giữ context/project/learning memory, truy xuất và tiến hóa bằng Git/evidence.",
+    "M23 capability pilot đã truy xuất source thật; CASE/GEN/MID không đổi schema. Giữ lịch sử M18–M23 ở INDEX."
   ],
   "done": [
-    "M21–M22: native-first, nguyên lý consumer preflight v2 candidate, khám phá và consolidation; lịch sử D-0012/D-0013.",
-    "M23: CAP-WORK-CONTEXT và CAP-KNOWLEDGE-RECALL ghim source thật, C-IDENTITY-REUSE tại đúng miền, nghiên cứu Aider/RepoCoder/SWE-agent. Refresh 3 MID projections từ PRODUCT không đổi."
+    "Chốt kiến trúc chức năng tại MODEL §1, hợp nhất AGENTS; không thêm engine/storage.",
+    "Hoàn thành bounded work kiến trúc, rút LLM-M18 khỏi MID.active/focus để chuyển VENA."
   ],
   "open": [
-    "Chưa kiểm chat độc lập ngoài Project, transfer liên dự án/model, token/latency, auto-enforcement hoặc nén tổng quát.",
-    "Chưa có source/schema Base44 identity; FarmMap observed_partial. Portable M19 và GeneX/VENA runtime chưa nâng."
+    "Chưa nghiệm thu ngoài Project, tự động enforcement, transfer liên dự án/model, đo token/latency hoặc runtime GeneX/Base44. Đây là giới hạn, không phải task tự chạy.",
+    "Portable manual M19 chưa đồng bộ các thay đổi mới; không thay package trong lượt này."
   ],
-  "action": {
-    "kind": "analyze",
-    "description": "Khi có task thật, dùng bộ nhớ năng lực hiện hữu và nguồn cần thiết trước khi chọn reuse/extend/new; LLM tự thực hiện; ghi delta có căn cứ và consolidate phần bị ảnh hưởng. Không tự mở việc.",
-    "acceptance": [
-      "Phân biệt locator, decision, current source, runtime; không đoán path/schema khi thiếu.",
-      "Giữ quyền/scope, evidence, guard; no-change hợp lệ, không ép lưu kiến thức phổ thông."
-    ]
-  },
+  "action": null,
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "e7cbffed69e128e90063e4e04068eb3583576bf1",
-      "path": "CAPABILITIES.md"
+      "commit": "b20f5136f18efacf5b86ea531bccb8816076afdb",
+      "path": "memory/decisions/D-0014.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "e7cbffed69e128e90063e4e04068eb3583576bf1",
-      "path": "GENERATIVE-RESEARCH.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "152c8963ae4d2ff98cebfd4fb55af4050f456e47",
-      "path": "CASES.md"
+      "commit": "b20f5136f18efacf5b86ea531bccb8816076afdb",
+      "path": "memory/MODEL.md"
     }
   ]
 }
