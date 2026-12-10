@@ -3,28 +3,34 @@
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Phát triển bộ nhớ tự duy trì và ghi nhận kinh nghiệm từ ý tưởng tới kết quả, không benchmark lại theo yêu cầu chủ dự án.",
+  "intent": "Phát triển bộ nhớ tự duy trì, học phương pháp hình thành tri thức và áp dụng xuyên chat; ưu tiên việc thực tế, không benchmark lại.",
   "retained": [
     "GeneX: chủ dự án báo bộ nhớ phát hiện xung đột và tri thức lỗi thời, giảm sai sót lập trình; chưa audit độc lập.",
     "CASE/1 liên kết problem, option, decision, implementation, outcome; chỉ chia sẻ procedure có bằng chứng, không coi case thiếu dữ kiện là recipe.",
-    "M18 bổ sung lifecycle trên ASM/ALG/MEMO hiện có; không tạo runtime hay taxonomy fact mới."
+    "M18 bổ sung lifecycle trên ASM/ALG/MEMO hiện có; không tạo runtime hay taxonomy fact mới.",
+    "USER_DECISION: áp dụng LLMFramework cả trong/ngoài Project, học phương pháp và tránh lặp sai; mỗi chat đánh giá delta, no-change nếu không có tri thức giá trị."
   ],
   "done": [
     "Đọc bootstrap M17 và revision thực tế; ghi D-0009, chuẩn CASE/1 và C-FARMMAP observed_partial.",
     "Đối chiếu visibility hiện tại private; sửa hiện trạng public lỗi thời trong bootstrap, giữ lịch sử và guard chia sẻ.",
     "Tái tạo 3 bản chiếu VENA từ canonical snapshot mới; bỏ 2 route hint và 1 memo ghim revision cũ, không mất nguồn gốc.",
-    "Chạy context.js: resume_ready; recall.js: case long-read đúng sau sửa marker Nguồn:, không đổi runtime."
+    "Chạy context.js: resume_ready; recall.js: case long-read đúng sau sửa marker Nguồn:, không đổi runtime.",
+    "M19: đối chiếu artifact M18 lỗi với context.js/recall.js và bản sửa; ghi case verified trong phạm vi, procedure candidate và 9 nguồn nghiên cứu vào memory/llm.",
+    "Chuẩn bị bootstrap global/project, guard domain cho context.js; chưa cài Custom Instructions tài khoản."
   ],
   "open": [
     "Chưa xác minh quyết định kỹ thuật hoặc source Base44 FarmMap; chưa có case verified.",
-    "Lifecycle do agent thực hiện, chưa cưỡng chế tự động; GeneX chưa được cập nhật bởi lượt này."
+    "Lifecycle do agent thực hiện, chưa cưỡng chế tự động; GeneX chưa được cập nhật bởi lượt này.",
+    "Chưa nghiệm thu ngoài Project, chưa có quyền đổi custom instructions qua tool; user cần cài đoạn bootstrap. Không suy ra GitHub write mọi chat.",
+    "Procedure consumer preflight chưa có reuse độc lập; FarmMap vẫn observed_partial."
   ],
   "action": {
-    "description": "M19: chọn xung đột thật có nguồn, xác định scope/hiệu lực/authority, lập read-only impact packet, giữ UNKNOWN nếu thiếu bằng chứng; không sửa code nghiệp vụ khi chưa có căn cứ.",
+    "kind": "analyze",
+    "description": "M20: dùng procedure candidate hoặc case có liên quan trong việc thật tiếp theo; kiểm điều kiện, outcome và ghi delta có evidence. Khi user xác nhận đã cài bootstrap, kiểm bằng chat mới ngoài Project; không tự mở chat hoặc giả định đã cài.",
     "acceptance": [
-      "Có hai nguồn ghim revision hoặc nêu rõ thiếu; phân biệt policy/code/test; đề xuất action, quyền, dependency và verification; cập nhật memory nếu có delta."
-    ],
-    "kind": "analyze"
+      "Phương pháp được áp dụng có scope/evidence, phân biệt static-only với live result, giữ no-change nếu không có delta.",
+      "Không tự promote candidate hoặc dùng focus sai miền; nếu chưa có việc phù hợp thì báo rõ, không tạo benchmark mới."
+    ]
   },
   "refs": [
     {
@@ -36,6 +42,21 @@
       "repo": "luannguen/LLMFramework",
       "commit": "a89de747139cb464e3dbca1887114d900e2c5997",
       "path": "memory/REUSE.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "dfd63e51ad1d3af6025902060080ea7deec61c0b",
+      "path": "CASES.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "dfd63e51ad1d3af6025902060080ea7deec61c0b",
+      "path": "PROCEDURES.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "dfd63e51ad1d3af6025902060080ea7deec61c0b",
+      "path": "EXPERIENCE-RESEARCH.md"
     }
   ]
 }

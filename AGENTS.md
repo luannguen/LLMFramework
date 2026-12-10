@@ -1,5 +1,5 @@
 # LLMFramework — hợp đồng vận hành
-Đọc MEMORY.md mới nhất trên main trước, rồi tệp này. Ghim revision; trong cùng lượt dùng lại snapshot đã xác minh, không đọc lại bootstrap chỉ vì đổi thao tác. Yêu cầu mới nhất và quyền thực tế ưu tiên; bộ nhớ không cấp quyền.
+Đọc MEMORY.md mới nhất trên main trước, rồi tệp này. Ghim revision; trong cùng lượt dùng lại snapshot đã xác minh, không đọc lại bootstrap chỉ vì đổi thao tác. Yêu cầu mới nhất và quyền thực tế ưu tiên; bộ nhớ không cấp quyền. Scope chat ngoài dự án: không dùng main.focus toàn tài khoản; chỉ resume đúng miền/intent. Câu đơn giản có thể no-op.
 
 ## Luồng mặc định
 1. Xác định intent, scope, thời điểm, mức bằng chứng và phần còn thiếu. MEMORY đủ → dừng. "Tiếp tục" → chọn MID.focus/work ID phù hợp; chỉ nạp checkpoint cần. Không focus/đã xong/blocked → không tự mở việc.
@@ -18,10 +18,11 @@
 | Thủ tục | MAP view + PROCEDURES đúng heading; memory/REUSE.md §2–3 |
 | Memo/guard/invalidation | REUSE §4–5 |
 | Học, dedup, revision/retire | MODEL §5–6, ALGEBRA §3, §7; REUSE §5 nếu có dependency |
-| Học từ ý tưởng, lựa chọn, code, thất bại | REUSE §7; MAP case đúng intent |
+| Học từ ý tưởng, lựa chọn, code, thất bại/phương pháp | REUSE §7–8; MAP case/procedure đúng intent |
+| Kích hoạt trên ChatGPT ngoài Project | tools/CHATGPT.md |
 | Tiếp tục/ghi checkpoint | tools/CONTEXT.md |
 Chỉ đọc thêm nếu quy tắc ngắn chưa đủ hoặc cần kiểm chứng. Chi tiết canonical ở các mục trên; không rút gọn làm đổi semantics. Có thể lấy heading trong tool, chỉ text() đoạn cần; không nạp cả tài liệu hướng dẫn thường xuyên.
 
 ## Ghi và giới hạn
-Sau bước thực chất, phân loại new/revise/duplicate/conflict/retire/no-change; case đáng tái sử dụng thì ghi delta theo REUSE §7; không nâng report thành fact. Với thay đổi rủi ro, kiểm conflict/authority và dependency theo MODEL §6. giữ evidence, một nguồn hồi tưởng hiện hành. Ghi leaf/MAP/KEYS miền cùng commit khi cần, rồi invalidate dependency và cập nhật MID/checkpoint/MEMORY; giữ routes/memo hợp lệ, đúng budget. Main điều phối, không merge nhánh tri thức/archive. Kiểm head, commit không force, đọc lại; báo lỗi. Kiểm visibility/quyền khi chia sẻ; không ghi nội bộ chưa được phép, secrets hoặc dữ liệu cá nhân không cần thiết; nhánh không tạo ACL.
+Mỗi chat đánh giá cơ hội học; sau bước thực chất, phân loại new/revise/duplicate/conflict/retire/no-change; case đáng tái sử dụng thì ghi delta theo REUSE §7; không nâng report thành fact; ghi rationale có nguồn, không raw transcript/hidden reasoning; kiểm transfer trước reuse. Với thay đổi rủi ro, kiểm conflict/authority và dependency theo MODEL §6. giữ evidence, một nguồn hồi tưởng hiện hành. Ghi leaf/MAP/KEYS miền cùng commit khi cần, rồi invalidate dependency và cập nhật MID/checkpoint/MEMORY; giữ routes/memo hợp lệ, đúng budget. Main điều phối, không merge nhánh tri thức/archive. Kiểm head, commit không force, đọc lại; báo lỗi. Kiểm visibility/quyền khi chia sẻ; không ghi nội bộ chưa được phép, secrets hoặc dữ liệu cá nhân không cần thiết; nhánh không tạo ACL.
 Không tự nạp hay reset context vật lý; tool output đã đưa vào chat không thể xóa. Không xây runtime/adapter mới chỉ để đọc. Dừng khi đủ; lỗi, thiếu quyền hoặc nguồn phải báo rõ.
