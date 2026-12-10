@@ -28,17 +28,17 @@
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "c1c5c3a0b5b5de4dc8d38d8dcc2728f137e6bf65",
+      "commit": "455a5f10ce4b8f316ae5aee4c648b15a46d6dd51",
       "path": "MARKET.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "c1c5c3a0b5b5de4dc8d38d8dcc2728f137e6bf65",
+      "commit": "455a5f10ce4b8f316ae5aee4c648b15a46d6dd51",
       "path": "MAP.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "c1c5c3a0b5b5de4dc8d38d8dcc2728f137e6bf65",
+      "commit": "455a5f10ce4b8f316ae5aee4c648b15a46d6dd51",
       "path": "PRODUCT.md"
     }
   ]
