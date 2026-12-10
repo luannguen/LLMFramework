@@ -3,48 +3,37 @@
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Học và tái sử dụng nguyên lý sinh tri thức; ưu tiên năng lực native LLM, giảm suy luận lặp và overhead, áp dụng xuyên chat.",
+  "intent": "Học nguyên lý sinh tri thức và tự duy trì bộ nhớ native-first, áp dụng xuyên chat, không benchmark tổng thể.",
   "retained": [
-    "M18–M20: CASE/1, lifecycle, learning method và GEN/1 trên procedure/rule, không thêm engine. GeneX hiệu quả do chủ dự án báo.",
-    "USER_DECISION: để LLM tự trừu tượng hóa và suy luận; bộ nhớ giữ nguyên lý/điều kiện/bằng chứng có giá trị, không tái xây suy luận cấp thấp.",
-    "Custom Instructions đã cài theo user report; portable manual M19 đã đóng gói, chưa kiểm chat ngoài Project."
+    "CASE/1 + GEN/1: LLM tự khám phá, lưu nguyên lý/giả thuyết có căn cứ; kiểm scope/verification; không ép hướng dẫn cấp thấp.",
+    "Mỗi nâng cấp review quên/hợp nhất/hiệu chỉnh phần bị ảnh hưởng; giữ evidence và exception, không xóa context vật lý.",
+    "Custom Instructions đã cài theo user report; GeneX hiệu quả theo report, chưa audit."
   ],
   "done": [
-    "M20 portable instructions/template/starter, kiểm roundtrip và 8 legacy blobs; GEN/1 profile và bootstrap binding candidate.",
-    "M21 đối chiếu Anthropic skill guidance và 2 preprint 2026; thêm native-first vào REUSE §9.",
-    "Trừu tượng hóa PROC-CONSUMER-PREFLIGHT/2, hai consumer binding trên artifact Git lịch sử, 4/4 expected outcomes; lưu case v2, không benchmark hoặc promote candidate."
+    "M21: native-first, PROC-CONSUMER-PREFLIGHT/2 candidate; 4/4 expected trên hai consumer nội bộ (D-0012).",
+    "M22: nghiên cứu discovery/consolidation; bổ sung trigger vào MODEL/REUSE/AGENTS; thu gọn bootstrap và checkpoint, giữ lịch sử Git."
   ],
   "open": [
-    "Chưa nghiệm thu chat ngoài Project, người khác cài, transfer độc lập giữa dự án/model, nén tổng quát hoặc tự động enforcement.",
-    "FarmMap observed_partial; portable manual M19 chưa export GEN/1; GeneX/VENA runtime không đổi."
+    "Chưa nghiệm thu chat ngoài Project, transfer độc lập/nén tổng quát, auto-load/enforcement, concurrent writes.",
+    "FarmMap observed_partial; portable manual M19 và GeneX/VENA runtime chưa cập nhật."
   ],
   "action": {
     "kind": "analyze",
-    "description": "M22: khi có việc thật cần kết hợp nhiều nguyên lý, dùng LLM chọn các procedure có căn cứ, kiểm I/O/scope/guard và outcome; ghi delta composition hoặc no-change. Không tự tạo engine, task giả hoặc tái suy luận cấp thấp.",
+    "description": "Khi có công việc thật cần nhiều nguyên lý, LLM tự chọn và kết hợp, kiểm điều kiện và kết quả. Học delta có giá trị, review bộ nhớ bị ảnh hưởng sau nâng cấp. Không tự mở việc hoặc benchmark.",
     "acceptance": [
-      "Có nhu cầu thực, procedure refs và điều kiện tương thích; phân biệt candidate/verified, giữ negative case khi có.",
-      "Không thêm taxonomy/runtime nếu chỉ cần kết hợp bằng năng lực LLM; nếu không đủ nguồn hoặc quyền thì báo rõ."
+      "Có căn cứ và scope; giữ hypothesis/candidate khác verified, kiểm nguồn/consumer nếu cần.",
+      "Không ép tạo principle hoặc xóa memory; giữ no-change khi phù hợp."
     ]
   },
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "cbdc3b3bb774e1019248227fa20da5169670565d",
-      "path": "memory/decisions/D-0011.md"
+      "commit": "7f8b7f582e73a3e3fc78bafccb9f6367a44c438f",
+      "path": "memory/decisions/D-0012.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "9ee5c48629e2c92b4696324c07fd750df115e3bf",
-      "path": "CASES.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "9ee5c48629e2c92b4696324c07fd750df115e3bf",
-      "path": "PROCEDURES.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "9ee5c48629e2c92b4696324c07fd750df115e3bf",
+      "commit": "7d887c103caea17212f8b1c22be1dc01a0771c79",
       "path": "GENERATIVE-RESEARCH.md"
     }
   ]
