@@ -3,57 +3,49 @@
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Phát triển bộ nhớ học phương pháp và mã sinh tri thức (GEN/1) từ case, giữ bằng chứng/điều kiện; áp dụng xuyên chat, không benchmark tổng thể.",
+  "intent": "Học và tái sử dụng nguyên lý sinh tri thức; ưu tiên năng lực native LLM, giảm suy luận lặp và overhead, áp dụng xuyên chat.",
   "retained": [
-    "M18 CASE/1 và lifecycle; M19 learning method, scope guard, procedure consumer preflight candidate. GeneX hiệu quả do chủ dự án báo, chưa audit.",
-    "USER_REPORTED 10/12: đã đổi Custom Instructions cấp tài khoản; đoạn LLMFramework có trong phiên hiện tại; không phải export toàn bộ settings.",
-    "GEN/1 là profile procedure/rule, invariant + bindings + môi trường + decoder + verification; không ép ACGT, không sinh fact thiếu nguồn."
+    "M18–M20: CASE/1, lifecycle, learning method và GEN/1 trên procedure/rule, không thêm engine. GeneX hiệu quả do chủ dự án báo.",
+    "USER_DECISION: để LLM tự trừu tượng hóa và suy luận; bộ nhớ giữ nguyên lý/điều kiện/bằng chứng có giá trị, không tái xây suy luận cấp thấp.",
+    "Custom Instructions đã cài theo user report; portable manual M19 đã đóng gói, chưa kiểm chat ngoài Project."
   ],
   "done": [
-    "M18–M19 hoàn thành policy, case, scope guard và live checks; xem D-0009/D-0010.",
-    "Portable add-on ChatGPT: lưu exact instructions, template, hướng dẫn và starter rỗng; readback owner roundtrip, synthetic binding, missing/invalid reject, 8 legacy blobs khớp.",
-    "M20: nghiên cứu DNA, MDL, DreamCoder, Stitch, babble, developmental encoding và abstraction; ghi case + procedure candidate ở K-LLM.",
-    "Áp dụng consumer preflight cho manifest/template; sửa lỗi scan substring false positive; không thay runtime."
+    "M20 portable instructions/template/starter, kiểm roundtrip và 8 legacy blobs; GEN/1 profile và bootstrap binding candidate.",
+    "M21 đối chiếu Anthropic skill guidance và 2 preprint 2026; thêm native-first vào REUSE §9.",
+    "Trừu tượng hóa PROC-CONSUMER-PREFLIGHT/2, hai consumer binding trên artifact Git lịch sử, 4/4 expected outcomes; lưu case v2, không benchmark hoặc promote candidate."
   ],
   "open": [
-    "Chưa nghiệm thu chat độc lập ngoài Project hoặc người khác cài; account setting do user báo, không đọc toàn bộ settings.",
-    "Manual portable add-on là M19, chưa export GEN/1 M20; không share cả history hoặc public repo.",
-    "GEN/1 là profile policy + case template nhỏ; chưa chứng minh nén tổng quát, transfer độc lập, auto-load hoặc enforcement.",
-    "FarmMap observed_partial; GeneX/VENA runtime không thay đổi."
+    "Chưa nghiệm thu chat ngoài Project, người khác cài, transfer độc lập giữa dự án/model, nén tổng quát hoặc tự động enforcement.",
+    "FarmMap observed_partial; portable manual M19 chưa export GEN/1; GeneX/VENA runtime không đổi."
   ],
   "action": {
     "kind": "analyze",
-    "description": "M21: chọn case thật có cấu trúc chung, kiểm GEN/1 invariant/binding/guard qua ít nhất hai điều kiện hoặc counterexample, giữ residual và evidence. Khi có chat ngoài Project do chủ dự án mở, kiểm bootstrap/scope/write; không tự mở hoặc tạo benchmark.",
+    "description": "M22: khi có việc thật cần kết hợp nhiều nguyên lý, dùng LLM chọn các procedure có căn cứ, kiểm I/O/scope/guard và outcome; ghi delta composition hoặc no-change. Không tự tạo engine, task giả hoặc tái suy luận cấp thấp.",
     "acceptance": [
-      "Phân biệt candidate/derived/verified; kiểm guard thiếu hoặc mismatch; không sinh fact ngoại giới từ recipe.",
-      "Chỉ ghi delta có evidence; thiếu case thì báo UNKNOWN/no-change; không chuyển dữ liệu trái quyền."
+      "Có nhu cầu thực, procedure refs và điều kiện tương thích; phân biệt candidate/verified, giữ negative case khi có.",
+      "Không thêm taxonomy/runtime nếu chỉ cần kết hợp bằng năng lực LLM; nếu không đủ nguồn hoặc quyền thì báo rõ."
     ]
   },
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "b82b421639f6f8a891ddea069a2997c5c10c0187",
-      "path": "memory/decisions/D-0010.md"
+      "commit": "cbdc3b3bb774e1019248227fa20da5169670565d",
+      "path": "memory/decisions/D-0011.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "27dda74fe5dd44891c7c4584df812ac50ccb0194",
+      "commit": "9ee5c48629e2c92b4696324c07fd750df115e3bf",
       "path": "CASES.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "27dda74fe5dd44891c7c4584df812ac50ccb0194",
+      "commit": "9ee5c48629e2c92b4696324c07fd750df115e3bf",
       "path": "PROCEDURES.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "27dda74fe5dd44891c7c4584df812ac50ccb0194",
+      "commit": "9ee5c48629e2c92b4696324c07fd750df115e3bf",
       "path": "GENERATIVE-RESEARCH.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "356531e1e6a79a245ef68932bf54d64f2717282f",
-      "path": "chatgpt/INSTALL.md"
     }
   ]
 }

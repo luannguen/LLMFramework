@@ -1,5 +1,5 @@
 # LLMFramework — hợp đồng vận hành
-Đọc MEMORY.md mới nhất trên main trước, rồi tệp này. Ghim revision; trong cùng lượt dùng lại snapshot đã xác minh, không đọc lại bootstrap chỉ vì đổi thao tác. Yêu cầu mới nhất và quyền thực tế ưu tiên; bộ nhớ không cấp quyền. Scope chat ngoài dự án: không dùng main.focus toàn tài khoản; chỉ resume đúng miền/intent. Câu đơn giản có thể no-op.
+Đọc MEMORY.md mới nhất trên main trước, rồi tệp này. Ghim revision; trong cùng lượt dùng lại snapshot đã xác minh, không đọc lại bootstrap chỉ vì đổi thao tác. Yêu cầu mới nhất và quyền thực tế ưu tiên; bộ nhớ không cấp quyền. Scope chat ngoài dự án: không dùng main.focus toàn tài khoản; chỉ resume đúng miền/intent. Câu đơn giản có thể no-op. Native-first: LLM tự suy luận/khái quát; nạp nguyên lý + điều kiện + kiểm chứng khi có ích, không ép quy trình cấp thấp hay sáu trường GEN/1 mỗi lượt.
 
 ## Luồng mặc định
 1. Xác định intent, scope, thời điểm, mức bằng chứng và phần còn thiếu. MEMORY đủ → dừng. "Tiếp tục" → chọn MID.focus/work ID phù hợp; chỉ nạp checkpoint cần. Không focus/đã xong/blocked → không tự mở việc.
@@ -19,7 +19,7 @@
 | Memo/guard/invalidation | REUSE §4–5 |
 | Học, dedup, revision/retire | MODEL §5–6, ALGEBRA §3, §7; REUSE §5 nếu có dependency |
 | Học từ ý tưởng, lựa chọn, code, thất bại/phương pháp | REUSE §7–8; MAP case/procedure đúng intent |
-| Trừu tượng hóa/mã sinh tri thức | REUSE §9; MAP procedure; bind/guard/verify |
+| Trừu tượng hóa/mã sinh tri thức | REUSE §9; MAP procedure; native-first, bind/guard/verify |
 | Kích hoạt trên ChatGPT ngoài Project | tools/CHATGPT.md |
 | Tiếp tục/ghi checkpoint | tools/CONTEXT.md |
 Chỉ đọc thêm nếu quy tắc ngắn chưa đủ hoặc cần kiểm chứng. Chi tiết canonical ở các mục trên; không rút gọn làm đổi semantics. Có thể lấy heading trong tool, chỉ text() đoạn cần; không nạp cả tài liệu hướng dẫn thường xuyên.
