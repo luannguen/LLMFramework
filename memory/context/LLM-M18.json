@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "workId": "LLM-M18",
+  "updatedOn": "2026-12-10",
+  "state": "active",
+  "intent": "Phát triển bộ nhớ tự duy trì và ghi nhận kinh nghiệm từ ý tưởng tới kết quả, không benchmark lại theo yêu cầu chủ dự án.",
+  "retained": [
+    "GeneX: chủ dự án báo bộ nhớ phát hiện xung đột và tri thức lỗi thời, giảm sai sót lập trình; chưa audit độc lập.",
+    "CASE/1 liên kết problem, option, decision, implementation, outcome; chỉ chia sẻ procedure có bằng chứng, không coi case thiếu dữ kiện là recipe.",
+    "M18 bổ sung lifecycle trên ASM/ALG/MEMO hiện có; không tạo runtime hay taxonomy fact mới."
+  ],
+  "done": [
+    "Đọc bootstrap M17 và revision thực tế; ghi D-0009, chuẩn CASE/1 và C-FARMMAP observed_partial.",
+    "Đối chiếu visibility hiện tại private; sửa hiện trạng public lỗi thời trong bootstrap, giữ lịch sử và guard chia sẻ.",
+    "Tái tạo 3 bản chiếu VENA từ canonical snapshot mới; bỏ 2 route hint và 1 memo ghim revision cũ, không mất nguồn gốc."
+  ],
+  "open": [
+    "Chưa xác minh quyết định kỹ thuật hoặc source Base44 FarmMap; chưa có case verified.",
+    "Lifecycle do agent thực hiện, chưa cưỡng chế tự động; GeneX chưa được cập nhật bởi lượt này."
+  ],
+  "action": {
+    "description": "M19: chọn xung đột thật có nguồn, xác định scope/hiệu lực/authority, lập read-only impact packet, giữ UNKNOWN nếu thiếu bằng chứng; không sửa code nghiệp vụ khi chưa có căn cứ.",
+    "acceptance": "Có hai nguồn ghim revision hoặc nêu rõ thiếu; phân biệt policy/code/test; đề xuất action, quyền, dependency và verification; cập nhật memory nếu có delta."
+  },
+  "refs": [
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "870d11acb38e88aa627e4eeac9df9178460d7c71",
+      "path": "CASES.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "a89de747139cb464e3dbca1887114d900e2c5997",
+      "path": "memory/REUSE.md"
+    }
+  ]
+}

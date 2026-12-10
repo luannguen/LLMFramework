@@ -17,10 +17,11 @@
 | Inference/unknown/conflict | ALGEBRA §4–5; rule cụ thể |
 | Thủ tục | MAP view + PROCEDURES đúng heading; memory/REUSE.md §2–3 |
 | Memo/guard/invalidation | REUSE §4–5 |
-| Học, dedup, revision/retire | MODEL §5, ALGEBRA §3, §7; REUSE §5 nếu có dependency |
+| Học, dedup, revision/retire | MODEL §5–6, ALGEBRA §3, §7; REUSE §5 nếu có dependency |
+| Học từ ý tưởng, lựa chọn, code, thất bại | REUSE §7; MAP case đúng intent |
 | Tiếp tục/ghi checkpoint | tools/CONTEXT.md |
 Chỉ đọc thêm nếu quy tắc ngắn chưa đủ hoặc cần kiểm chứng. Chi tiết canonical ở các mục trên; không rút gọn làm đổi semantics. Có thể lấy heading trong tool, chỉ text() đoạn cần; không nạp cả tài liệu hướng dẫn thường xuyên.
 
 ## Ghi và giới hạn
-Phân loại new/revise/duplicate/conflict/retire; giữ evidence, một nguồn hồi tưởng hiện hành. Ghi leaf/MAP/KEYS miền cùng commit khi cần, rồi invalidate dependency và cập nhật MID/checkpoint/MEMORY; giữ routes/memo hợp lệ, đúng budget. Main điều phối, không merge nhánh tri thức/archive. Kiểm head, commit không force, đọc lại; báo lỗi. Repo public: không ghi nội bộ chưa được phép, secrets hoặc dữ liệu cá nhân không cần thiết; nhánh không tạo ACL.
+Sau bước thực chất, phân loại new/revise/duplicate/conflict/retire/no-change; case đáng tái sử dụng thì ghi delta theo REUSE §7; không nâng report thành fact. Với thay đổi rủi ro, kiểm conflict/authority và dependency theo MODEL §6. giữ evidence, một nguồn hồi tưởng hiện hành. Ghi leaf/MAP/KEYS miền cùng commit khi cần, rồi invalidate dependency và cập nhật MID/checkpoint/MEMORY; giữ routes/memo hợp lệ, đúng budget. Main điều phối, không merge nhánh tri thức/archive. Kiểm head, commit không force, đọc lại; báo lỗi. Kiểm visibility/quyền khi chia sẻ; không ghi nội bộ chưa được phép, secrets hoặc dữ liệu cá nhân không cần thiết; nhánh không tạo ACL.
 Không tự nạp hay reset context vật lý; tool output đã đưa vào chat không thể xóa. Không xây runtime/adapter mới chỉ để đọc. Dừng khi đủ; lỗi, thiếu quyền hoặc nguồn phải báo rõ.
