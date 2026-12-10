@@ -6,7 +6,7 @@ LF bổ trợ LLM bằng Context, Project và Learning Memory (MODEL §1); nativ
 
 ## Trạng thái
 - Main điều phối, không merge domain/archive; ASM/1, ALG/1, MEMO/1, CASE/1, GEN/1 giữ nguyên. D-0001..D-0015 theo scope; M24 hoàn thiện kiến trúc chức năng và hợp nhất bootstrap, chưa phải runtime tự động.
-- LLM-M18 done trong phạm vi trên; VENA-PRODUCT reported_pending. Chủ dự án yêu cầu chuyển sang chiến lược VENA. Chọn miền theo intent, không tự resume ngoài scope.
+- LLM-M18 done trong phạm vi trên; VENA-PRODUCT reported_pending. Focus VENA-MARKET (chuyển theo yêu cầu chủ dự án): chiến lược attention → trust → demand → repeat ở memory/vena:MARKET.md; pilot đề xuất, chưa duyệt, Base44 chưa audit. Không tự resume ngoài scope.
 - MID v1: 8 entries/4 active/4 routes/2 memo/6000 ký tự. Giữ source/revision và review; không nạp lại toàn kho.
 - Open: chưa nghiệm thu chat ngoài Project, transfer độc lập, token/latency, auto-load/reset vật lý, enforcement/ghi đồng thời. Portable manual M19; GitHub private theo CHECK 10/12, nhánh không phải ACL. GeneX benefit do chủ dự án báo; không chạy benchmark tổng thể.
 
