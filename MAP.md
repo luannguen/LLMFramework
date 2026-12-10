@@ -11,3 +11,10 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Nghiên cứu học phương pháp, tránh lặp lỗi, case-based reasoning, meta-learning | EXPERIENCE-RESEARCH.md · R-EXPERIENCE | external evidence; không là benchmark nội bộ |
 | Checkpoint/record không tương thích consumer, lỗi schema, bài học từ M18 | CASES.md · C-CONTRACT-CONSUMER | verified trong phạm vi artifact M18 |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | candidate; kiểm điều kiện đích; read-only |
+
+## Mã sinh và trừu tượng hóa
+| Intent | Record | Guard |
+|---|---|---|
+| Mã gene tri thức, indirect encoding, library learning, abstraction | GENERATIVE-RESEARCH.md · R-GENERATIVE-ABSTRACTION | nghiên cứu đối chiếu; không là benchmark |
+| Cài ChatGPT, tách cấu hình theo repo, học binding | CASES.md · C-BOOTSTRAP-BINDING | verified trong phạm vi text/manifest; chưa nghiệm thu account |
+| Tạo bootstrap theo repo, bind template | PROCEDURES.md · PROC-BOOTSTRAP-BIND | candidate; không cấp quyền, kiểm target |
