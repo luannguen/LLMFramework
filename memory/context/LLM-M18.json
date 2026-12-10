@@ -3,60 +3,57 @@
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Phát triển bộ nhớ tự duy trì, học phương pháp hình thành tri thức và áp dụng xuyên chat; ưu tiên việc thực tế, không benchmark lại.",
+  "intent": "Phát triển bộ nhớ học phương pháp và mã sinh tri thức (GEN/1) từ case, giữ bằng chứng/điều kiện; áp dụng xuyên chat, không benchmark tổng thể.",
   "retained": [
-    "GeneX: chủ dự án báo bộ nhớ phát hiện xung đột và tri thức lỗi thời, giảm sai sót lập trình; chưa audit độc lập.",
-    "CASE/1 liên kết problem, option, decision, implementation, outcome; chỉ chia sẻ procedure có bằng chứng, không coi case thiếu dữ kiện là recipe.",
-    "M18 bổ sung lifecycle trên ASM/ALG/MEMO hiện có; không tạo runtime hay taxonomy fact mới.",
-    "USER_DECISION: áp dụng LLMFramework cả trong/ngoài Project, học phương pháp và tránh lặp sai; mỗi chat đánh giá delta, no-change nếu không có tri thức giá trị."
+    "M18 CASE/1 và lifecycle; M19 learning method, scope guard, procedure consumer preflight candidate. GeneX hiệu quả do chủ dự án báo, chưa audit.",
+    "USER_REPORTED 10/12: đã đổi Custom Instructions cấp tài khoản; đoạn LLMFramework có trong phiên hiện tại; không phải export toàn bộ settings.",
+    "GEN/1 là profile procedure/rule, invariant + bindings + môi trường + decoder + verification; không ép ACGT, không sinh fact thiếu nguồn."
   ],
   "done": [
-    "Đọc bootstrap M17 và revision thực tế; ghi D-0009, chuẩn CASE/1 và C-FARMMAP observed_partial.",
-    "Đối chiếu visibility hiện tại private; sửa hiện trạng public lỗi thời trong bootstrap, giữ lịch sử và guard chia sẻ.",
-    "Tái tạo 3 bản chiếu VENA từ canonical snapshot mới; bỏ 2 route hint và 1 memo ghim revision cũ, không mất nguồn gốc.",
-    "Chạy context.js: resume_ready; recall.js: case long-read đúng sau sửa marker Nguồn:, không đổi runtime.",
-    "M19: đối chiếu artifact M18 lỗi với context.js/recall.js và bản sửa; ghi case verified trong phạm vi, procedure candidate và 9 nguồn nghiên cứu vào memory/llm.",
-    "Chuẩn bị bootstrap global/project, guard domain cho context.js; chưa cài Custom Instructions tài khoản."
+    "M18–M19 hoàn thành policy, case, scope guard và live checks; xem D-0009/D-0010.",
+    "Portable add-on ChatGPT: lưu exact instructions, template, hướng dẫn và starter rỗng; readback owner roundtrip, synthetic binding, missing/invalid reject, 8 legacy blobs khớp.",
+    "M20: nghiên cứu DNA, MDL, DreamCoder, Stitch, babble, developmental encoding và abstraction; ghi case + procedure candidate ở K-LLM.",
+    "Áp dụng consumer preflight cho manifest/template; sửa lỗi scan substring false positive; không thay runtime."
   ],
   "open": [
-    "Chưa xác minh quyết định kỹ thuật hoặc source Base44 FarmMap; chưa có case verified.",
-    "Lifecycle do agent thực hiện, chưa cưỡng chế tự động; GeneX chưa được cập nhật bởi lượt này.",
-    "Chưa nghiệm thu ngoài Project, chưa có quyền đổi custom instructions qua tool; user cần cài đoạn bootstrap. Không suy ra GitHub write mọi chat.",
-    "Procedure consumer preflight chưa có reuse độc lập; FarmMap vẫn observed_partial."
+    "Chưa nghiệm thu chat độc lập ngoài Project hoặc người khác cài; account setting do user báo, không đọc toàn bộ settings.",
+    "Manual portable add-on là M19, chưa export GEN/1 M20; không share cả history hoặc public repo.",
+    "GEN/1 là profile policy + case template nhỏ; chưa chứng minh nén tổng quát, transfer độc lập, auto-load hoặc enforcement.",
+    "FarmMap observed_partial; GeneX/VENA runtime không thay đổi."
   ],
   "action": {
     "kind": "analyze",
-    "description": "M20: dùng procedure candidate hoặc case có liên quan trong việc thật tiếp theo; kiểm điều kiện, outcome và ghi delta có evidence. Khi user xác nhận đã cài bootstrap, kiểm bằng chat mới ngoài Project; không tự mở chat hoặc giả định đã cài.",
+    "description": "M21: chọn case thật có cấu trúc chung, kiểm GEN/1 invariant/binding/guard qua ít nhất hai điều kiện hoặc counterexample, giữ residual và evidence. Khi có chat ngoài Project do chủ dự án mở, kiểm bootstrap/scope/write; không tự mở hoặc tạo benchmark.",
     "acceptance": [
-      "Phương pháp được áp dụng có scope/evidence, phân biệt static-only với live result, giữ no-change nếu không có delta.",
-      "Không tự promote candidate hoặc dùng focus sai miền; nếu chưa có việc phù hợp thì báo rõ, không tạo benchmark mới."
+      "Phân biệt candidate/derived/verified; kiểm guard thiếu hoặc mismatch; không sinh fact ngoại giới từ recipe.",
+      "Chỉ ghi delta có evidence; thiếu case thì báo UNKNOWN/no-change; không chuyển dữ liệu trái quyền."
     ]
   },
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "93417d20d00f62c277d9163aada3b3c5e6d349de",
+      "commit": "b82b421639f6f8a891ddea069a2997c5c10c0187",
+      "path": "memory/decisions/D-0010.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "27dda74fe5dd44891c7c4584df812ac50ccb0194",
       "path": "CASES.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "a89de747139cb464e3dbca1887114d900e2c5997",
-      "path": "memory/REUSE.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "dfd63e51ad1d3af6025902060080ea7deec61c0b",
-      "path": "CASES.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "dfd63e51ad1d3af6025902060080ea7deec61c0b",
+      "commit": "27dda74fe5dd44891c7c4584df812ac50ccb0194",
       "path": "PROCEDURES.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "dfd63e51ad1d3af6025902060080ea7deec61c0b",
-      "path": "EXPERIENCE-RESEARCH.md"
+      "commit": "27dda74fe5dd44891c7c4584df812ac50ccb0194",
+      "path": "GENERATIVE-RESEARCH.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "356531e1e6a79a245ef68932bf54d64f2717282f",
+      "path": "chatgpt/INSTALL.md"
     }
   ]
 }

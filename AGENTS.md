@@ -19,6 +19,7 @@
 | Memo/guard/invalidation | REUSE §4–5 |
 | Học, dedup, revision/retire | MODEL §5–6, ALGEBRA §3, §7; REUSE §5 nếu có dependency |
 | Học từ ý tưởng, lựa chọn, code, thất bại/phương pháp | REUSE §7–8; MAP case/procedure đúng intent |
+| Trừu tượng hóa/mã sinh tri thức | REUSE §9; MAP procedure; bind/guard/verify |
 | Kích hoạt trên ChatGPT ngoài Project | tools/CHATGPT.md |
 | Tiếp tục/ghi checkpoint | tools/CONTEXT.md |
 Chỉ đọc thêm nếu quy tắc ngắn chưa đủ hoặc cần kiểm chứng. Chi tiết canonical ở các mục trên; không rút gọn làm đổi semantics. Có thể lấy heading trong tool, chỉ text() đoạn cần; không nạp cả tài liệu hướng dẫn thường xuyên.
