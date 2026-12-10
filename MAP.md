@@ -21,3 +21,10 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 
 | LLM native reasoning, skill overhead, nguyên lý thay hướng dẫn chi li | GENERATIVE-RESEARCH.md · R-NATIVE-REASONING | nghiên cứu và quyết định; không là benchmark nội bộ |
 | Tò mò chức năng, giả thuyết, khái quát, consolidation và quên sau nâng cấp | GENERATIVE-RESEARCH.md · R-DISCOVERY-CONSOLIDATION | nguồn công khai và định hướng; không là benchmark nội bộ |
+| Repo map, capability discovery, native knowledge delta | GENERATIVE-RESEARCH.md · R-REPO-CAPABILITY-MEMORY | nguồn đối chiếu, không benchmark |
+
+## Locator năng lực code (chọn khi cần tìm phần đã có)
+| Intent | Record | Guard |
+|---|---|---|
+| Resume, tiếp tục, checkpoint, cập nhật context | CAPABILITIES.md · CAP-WORK-CONTEXT | source snapshot; không tự chạy action |
+| Recall, MID, record, section, memo, consolidation plan | CAPABILITIES.md · CAP-KNOWLEDGE-RECALL | source snapshot; không tự ghi |
