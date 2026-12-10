@@ -12,7 +12,8 @@
   "done": [
     "Đọc bootstrap M17 và revision thực tế; ghi D-0009, chuẩn CASE/1 và C-FARMMAP observed_partial.",
     "Đối chiếu visibility hiện tại private; sửa hiện trạng public lỗi thời trong bootstrap, giữ lịch sử và guard chia sẻ.",
-    "Tái tạo 3 bản chiếu VENA từ canonical snapshot mới; bỏ 2 route hint và 1 memo ghim revision cũ, không mất nguồn gốc."
+    "Tái tạo 3 bản chiếu VENA từ canonical snapshot mới; bỏ 2 route hint và 1 memo ghim revision cũ, không mất nguồn gốc.",
+    "Chạy context.js: resume_ready; recall.js: case long-read đúng sau sửa marker Nguồn:, không đổi runtime."
   ],
   "open": [
     "Chưa xác minh quyết định kỹ thuật hoặc source Base44 FarmMap; chưa có case verified.",
@@ -28,7 +29,7 @@
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "870d11acb38e88aa627e4eeac9df9178460d7c71",
+      "commit": "93417d20d00f62c277d9163aada3b3c5e6d349de",
       "path": "CASES.md"
     },
     {
