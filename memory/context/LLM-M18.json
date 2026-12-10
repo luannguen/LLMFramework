@@ -3,38 +3,43 @@
   "workId": "LLM-M18",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Học nguyên lý sinh tri thức và tự duy trì bộ nhớ native-first, áp dụng xuyên chat, không benchmark tổng thể.",
+  "intent": "LF là bộ nhớ bổ trợ LLM xuyên phiên và codebase; học nguyên lý/delta có ích và tự consolidation, tránh tái xây suy luận.",
   "retained": [
-    "CASE/1 + GEN/1: LLM tự khám phá, lưu nguyên lý/giả thuyết có căn cứ; kiểm scope/verification; không ép hướng dẫn cấp thấp.",
-    "Mỗi nâng cấp review quên/hợp nhất/hiệu chỉnh phần bị ảnh hưởng; giữ evidence và exception, không xóa context vật lý.",
-    "Custom Instructions đã cài theo user report; GeneX hiệu quả theo report, chưa audit."
+    "LLM tự quyết định cần nhớ/đọc gì, reuse/extend/new; LF giữ căn cứ, locator, điều kiện và kinh nghiệm không có trong native knowledge; không ép checklist.",
+    "CASE/1 + GEN/1 theo REUSE; quên/consolidation theo MODEL §6. Repo map chỉ định tuyến; code/DB/policy hiện hành là nguồn kiểm chứng.",
+    "VENA identity reuse là idea chưa kiểm Base44; FMS repo khác theo I-PLATFORM. Không migration hay gộp entity mặc định."
   ],
   "done": [
-    "M21: native-first, PROC-CONSUMER-PREFLIGHT/2 candidate; 4/4 expected trên hai consumer nội bộ (D-0012).",
-    "M22: nghiên cứu discovery/consolidation; bổ sung trigger vào MODEL/REUSE/AGENTS; thu gọn bootstrap và checkpoint, giữ lịch sử Git."
+    "M21–M22: native-first, nguyên lý consumer preflight v2 candidate, khám phá và consolidation; lịch sử D-0012/D-0013.",
+    "M23: CAP-WORK-CONTEXT và CAP-KNOWLEDGE-RECALL ghim source thật, C-IDENTITY-REUSE tại đúng miền, nghiên cứu Aider/RepoCoder/SWE-agent. Refresh 3 MID projections từ PRODUCT không đổi."
   ],
   "open": [
-    "Chưa nghiệm thu chat ngoài Project, transfer độc lập/nén tổng quát, auto-load/enforcement, concurrent writes.",
-    "FarmMap observed_partial; portable manual M19 và GeneX/VENA runtime chưa cập nhật."
+    "Chưa kiểm chat độc lập ngoài Project, transfer liên dự án/model, token/latency, auto-enforcement hoặc nén tổng quát.",
+    "Chưa có source/schema Base44 identity; FarmMap observed_partial. Portable M19 và GeneX/VENA runtime chưa nâng."
   ],
   "action": {
     "kind": "analyze",
-    "description": "Khi có công việc thật cần nhiều nguyên lý, LLM tự chọn và kết hợp, kiểm điều kiện và kết quả. Học delta có giá trị, review bộ nhớ bị ảnh hưởng sau nâng cấp. Không tự mở việc hoặc benchmark.",
+    "description": "Khi có task thật, dùng bộ nhớ năng lực hiện hữu và nguồn cần thiết trước khi chọn reuse/extend/new; LLM tự thực hiện; ghi delta có căn cứ và consolidate phần bị ảnh hưởng. Không tự mở việc.",
     "acceptance": [
-      "Có căn cứ và scope; giữ hypothesis/candidate khác verified, kiểm nguồn/consumer nếu cần.",
-      "Không ép tạo principle hoặc xóa memory; giữ no-change khi phù hợp."
+      "Phân biệt locator, decision, current source, runtime; không đoán path/schema khi thiếu.",
+      "Giữ quyền/scope, evidence, guard; no-change hợp lệ, không ép lưu kiến thức phổ thông."
     ]
   },
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "7f8b7f582e73a3e3fc78bafccb9f6367a44c438f",
-      "path": "memory/decisions/D-0012.md"
+      "commit": "e7cbffed69e128e90063e4e04068eb3583576bf1",
+      "path": "CAPABILITIES.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "7d887c103caea17212f8b1c22be1dc01a0771c79",
+      "commit": "e7cbffed69e128e90063e4e04068eb3583576bf1",
       "path": "GENERATIVE-RESEARCH.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "152c8963ae4d2ff98cebfd4fb55af4050f456e47",
+      "path": "CASES.md"
     }
   ]
 }
