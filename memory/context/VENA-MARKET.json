@@ -3,48 +3,43 @@
   "workId": "VENA-MARKET",
   "updatedOn": "2026-12-10",
   "state": "ready",
-  "intent": "Phân tích xu thế thị trường, kinh tế chú ý và chiến lược phát triển thị trường VENA; tạo lộ trình kiểm chứng bằng đơn thật và feedback.",
+  "intent": "Chiến lược VENA lấy Maps làm trọng điểm; QR, TMĐT/bán trước, one-touch/voice, tăng mạng lưới và giao dịch; farm có hồ sơ dòng tiền.",
   "retained": [
-    "M-THESIS: attention là đầu vào, demand/trust/contribution/repeat là đích; nguồn quốc gia/khu vực không là số liệu VENA.",
-    "Tận dụng QR/SKU (report), FarmMap (report/requirement), ProductStory/QuickBuy (decision), Field Sales/Campaign/điểm bán (proposed/DRAFT); không tạo module trùng.",
-    "Không đồng nhất FMS repo với Base44; không sửa seller/Connect/commission/plan đã có nếu chưa duyệt. Không giao dịch/review giả; attribution không tự cấp hoa hồng."
+    "CTO direction: miễn phí sử dụng cho user, hướng tới phí giao dịch, tăng thị phần/giá trị dự án/cổ phần; chưa duyệt BGĐ, cần đối chiếu gói thuê bao và seller model cũ.",
+    "CTO report nền tảng map/data/backend/admin/auth cơ bản; chưa audit Base44, không dùng FMS làm proof. Voice action theo quyền/confirm, không ghi DB trực tiếp.",
+    "Farm/BĐS dòng tiền là định hướng kinh tế, cần pháp lý/chứng từ/thu chi, không cấp quyền đất hay bảo đảm lợi tức. Tách farm đối tác và tài sản VENA."
   ],
   "done": [
-    "Nghiên cứu nguồn VGP/Temasek/VCCI/PwC/NIQ; ghi strategy M-THESIS/M-CAPABILITIES/M-PILOT tại memory/vena:MARKET.md.",
-    "M24 LF architecture đóng bounded work LLM-M18; chuyển scope VENA theo yêu cầu. 3 PRODUCT MID projections giữ nguyên evidence/blob/review."
+    "Nghiên cứu M-THESIS/M-CAPABILITIES/M-PILOT; bổ sung M-MAPS-FIRST, M-FREE-TRANSACTIONS, M-FARM-CASHFLOW trong MARKET.md.",
+    "Tạo hai tài liệu PDF trình BGĐ, bản công nghệ 12 trang tiếp nối bản chiến lược 2027; không gửi BGĐ trực tiếp. Minh họa phí 1/3/5% không phải giá/prediction."
   ],
   "open": [
-    "Pilot 90 ngày là đề xuất, chưa chọn địa bàn/SKU/điểm bán, chưa phê duyệt ngân sách, owner, ngưỡng hoặc baseline. Runtime/schema Base44 chưa audit.",
-    "Chưa có số liệu doanh thu, contribution, repeat hoặc hiệu quả kênh thật; không kết luận market fit."
+    "Chưa phê duyệt free policy, fee payer/rate, seller model, pháp lý, budget, owner, pilot và KPI; chưa số liệu GMV/dòng tiền/định giá hoặc audit Base44.",
+    "Cần xác minh quyền dữ liệu, hợp đồng bán trước, khả dụng nguồn cung, hồ sơ farm và trách nhiệm các bên."
   ],
   "action": {
     "kind": "review",
-    "description": "Chốt với lãnh đạo VENA mục tiêu, pilot scope/owner/budget; nếu có nguồn Base44, kiểm capability hiện hữu theo MARKET.md M-PILOT, phân loại có/missing/unknown và đề xuất phần thiếu P0. Không sửa code hoặc chi tiền khi chưa có căn cứ/quyền.",
+    "description": "Trình và chốt với BGĐ chiến lược Maps-first, mô hình miễn phí/thu phí giao dịch, giới hạn pháp lý và phạm vi pilot. Khi có nguồn Base44, kiểm capability/contract thật trước phát triển Map→QR→đơn/đặt trước→đối soát; ưu tiên reuse, không tự thay giá hoặc mở sàn.",
     "acceptance": [
-      "Có nguồn và scope Base44 thật hoặc báo thiếu; kiểm reuse trước build, không dùng FMS làm runtime evidence.",
-      "Có kế hoạch đo đơn hoàn tất/hoàn/chi phí và repeat; tách đề xuất khỏi approval, không tạo transaction/engagement giả."
+      "Có quyết định chủ trương, owner/budget/địa bàn hoặc báo còn mở; tách proposal/report khỏi approved/verified.",
+      "Đo dữ liệu, đơn thật/hoàn, contribution, voice đúng quyền; không cam kết lợi suất, không coi QR là proof lô."
     ]
   },
   "refs": [
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "bc522b130e7728dd2f8ea47a08d67d7a69913ec4",
+      "commit": "c1c5c3a0b5b5de4dc8d38d8dcc2728f137e6bf65",
       "path": "MARKET.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "bc522b130e7728dd2f8ea47a08d67d7a69913ec4",
+      "commit": "c1c5c3a0b5b5de4dc8d38d8dcc2728f137e6bf65",
       "path": "MAP.md"
     },
     {
       "repo": "luannguen/LLMFramework",
-      "commit": "bc522b130e7728dd2f8ea47a08d67d7a69913ec4",
+      "commit": "c1c5c3a0b5b5de4dc8d38d8dcc2728f137e6bf65",
       "path": "PRODUCT.md"
-    },
-    {
-      "repo": "luannguen/LLMFramework",
-      "commit": "02f6e94834773215698a62a0fe6df7b8eaaae8d1",
-      "path": "memory/decisions/D-0015.md"
     }
   ]
 }
