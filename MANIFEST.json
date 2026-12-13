@@ -1,18 +1,26 @@
 {
   "package": "LLMFramework Memory Portable",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "sourceMilestone": "M25",
   "sourceRepo": "luannguen/LLMFramework",
-  "sourceCommit": "a89de747139cb464e3dbca1887114d900e2c5997",
+  "sourceCommit": "3ae5403c6cae2d7db04d289ec6d3dfc9f8475cf0",
+  "previousExportCommit": "356531e1e6a79a245ef68932bf54d64f2717282f",
   "semantics": [
     "ASM/1",
     "ALG/1",
-    "MEMO/1"
+    "MEMO/1",
+    "CASE/1",
+    "GEN/1"
   ],
   "profile": "P/1",
   "sourceBlobs": [
     {
+      "path": "reference/AGENTS.md",
+      "sha": "0559f03fb269c5b28f17af721c8cb82cbddb8ee5"
+    },
+    {
       "path": "reference/memory/MODEL.md",
-      "sha": "12e38f05660238991cc59d9299688938252ad9ce"
+      "sha": "9bce0d830769b5c36918544de000815e30b604ea"
     },
     {
       "path": "reference/memory/ALGEBRA.md",
@@ -20,7 +28,7 @@
     },
     {
       "path": "reference/memory/REUSE.md",
-      "sha": "de3e751670279b17fc4cc2c96873531f1ffa240e"
+      "sha": "a0438f036c501941cd95f63b5307f2fa9b7f131a"
     },
     {
       "path": "reference/memory/decisions/D-0008.md",
@@ -28,36 +36,58 @@
     },
     {
       "path": "reference/tools/CONTEXT.md",
-      "sha": "5d3ab816aaf619085835490c336b7cc05efbb521"
+      "sha": "91d3f1b8f6e4d1ad1b07b576aabc391914fe07bb"
     },
     {
       "path": "reference/tools/RECALL.md",
-      "sha": "dec746f48078aeccc5b58803582a3538ebfbe1c8"
+      "sha": "160e4e6bb9fe19d21c1bb9ab11af3b37256eff78"
     },
     {
       "path": "reference/tools/context.js",
-      "sha": "16300a0de8077c47ca16be93b9f3099a8b4ed44d"
+      "sha": "7f652236332b9874fc73550298281ebe31c0ae30"
     },
     {
       "path": "reference/tools/recall.js",
-      "sha": "46136eeba9f206665c72da18939fd9aada9110bb"
+      "sha": "e089df288deb0b199007702f48392d77952b760c"
+    },
+    {
+      "path": "reference/tools/recall-local.mjs",
+      "sha": "b28a6a59ccd9b004f5fbdda00ea42e97932217b2"
+    },
+    {
+      "path": "reference/tools/recall-regression.mjs",
+      "sha": "cbe07e7b9166da5501e7d4dc47e8b6854899d8d9"
+    },
+    {
+      "path": "reference/tools/package.json",
+      "sha": "089153bcb5adf57dc25f206a9dad3114c9cff80d"
     }
   ],
   "seedData": "none",
   "status": "reference_contract_not_deployed",
   "addons": {
     "chatgpt": {
-      "version": "1.0.0",
-      "sourceCommit": "b82b421639f6f8a891ddea069a2997c5c10c0187",
+      "version": "1.1.0",
+      "sourceCommit": "3ae5403c6cae2d7db04d289ec6d3dfc9f8475cf0",
       "profile": "manual-starter",
       "path": "chatgpt",
       "seedData": "none",
       "status": "prepared_not_independently_installed",
       "derivedFiles": [
+        "AGENTS.md",
         "memory/MODEL.md",
         "memory/ALGEBRA.md",
         "memory/REUSE.md"
       ]
+    }
+  },
+  "verification": {
+    "upstreamCoreSyntheticRegression": {
+      "passed": 20,
+      "total": 20,
+      "environment": "JavaScript Code Mode with identical core body, module import/export and entry wrapper adapted",
+      "nodeLocalE2E": "NOT_RUN",
+      "base44Host": "NOT_RUN"
     }
   }
 }

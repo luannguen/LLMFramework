@@ -28,13 +28,22 @@ function keyOf(t){
 function checkDate(d){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!Number.isFinite(Date.parse(d))||new Date(d).toISOString().slice(0,10)!==d)throw Error("Use valid ISO date");
 }
+function extractRecord(content,record){
+ const lines=content.split("\n");
+ const starts=lines.flatMap((line,i)=>line.trim()==="## "+record?[i]:[]);
+ if(starts.length!==1)throw Error("Missing or ambiguous record");
+ const end=lines.findIndex((line,i)=>i>starts[0]&&/^#{1,2} /.test(line));
+ const evidence=lines.slice(starts[0],end<0?lines.length:end).join("\n").trim();
+ if(!/(?:^|\n)[ \t]*(?:-[ \t]+)?Nguồn:[ \t]*\S[^\n]*/.test(evidence))throw Error("Record missing source");
+ return evidence;
+}
 async function longRead(io,base,target,domainRef){
  const key=keyOf(target);
  const index=(await io.read(base.ref,"memory/INDEX.md")).content;
  if(!index.includes("`"+target.branch+"`"))throw Error("Branch not registered");
  const ref=domainRef||await io.head(target.branch);
  const map=(await io.read(ref,"MAP.md")).content;
- if(!map.includes(target.record?target.leaf+" · "+target.record:target.leaf))throw Error("Target not registered in MAP");
+ if(target.record?![...map.matchAll(/([A-Z][A-Z0-9_-]*\.md) · ([A-Z][A-Z0-9_-]*)/g)].some(m=>m[1]===target.leaf&&m[2]===target.record):!map.includes(target.leaf))throw Error("Target not registered in MAP");
  let leaf,rangeUsed=false,rangeFallback=null;
  // A range is optional and must be bound to the expected blob, heading and next heading.
  // Last record / missing or stale locator falls back to full fetch; never trust an unbounded slice.
@@ -47,14 +56,7 @@ async function longRead(io,base,target,domainRef){
  }
  if(!leaf)leaf=await io.read(ref,target.leaf);
  let evidence=leaf.content;
- if(target.record){
-  const lines=leaf.content.split("\n");
-  const starts=lines.flatMap((line,i)=>line.trim()==="## "+target.record?[i]:[]);
-  if(starts.length!==1)throw Error("Missing or ambiguous record");
-  const end=lines.findIndex((line,i)=>i>starts[0]&&/^#{1,2} /.test(line));
-  evidence=lines.slice(starts[0],end<0?lines.length:end).join("\n").trim();
-  if(!evidence.includes("Nguồn:"))throw Error("Record missing source");
- }
+ if(target.record)evidence=extractRecord(leaf.content,target.record);
  return {key,source:{repo:"luannguen/LLMFramework",branch:target.branch,commit:ref,path:target.leaf,record:target.record||null,blob:leaf.sha},evidence,readMode:rangeUsed?"range":"full",...(rangeFallback?{rangeFallback}:{})};
 }
 function checkedEntry(mid,key){
@@ -150,6 +152,93 @@ async function memoRecall(io,r){
  for(const x of p.inputs){if(!x.path||!x.record||!x.claim||!x.evidence||!isSha(x.blob)||x.repo||x.domain||x.revision||!x.claim.startsWith(x.record+".")||seen.has(x.claim)||blob(x.path)!==x.blob)return miss("dependency_mismatch");seen.add(x.claim);}
  return budget({status:"HIT",reason:"exact_signature_fresh_revision_and_blob_metadata",source:{repo,commit:ref,main:base.ref,id:m.id},fn:m.fn,context:m.context,result:m.result,proof:p,limits:m.limits,admission:m.admission},r.maxChars);
 }
+
+// Same-turn read reuse; never cache failure or mutable heads across turns.
+function turnIo(io){
+ const reads=new Map(),heads=new Map(),trees=new Map();
+ const cached=async(m,k,fn)=>{if(!m.has(k))m.set(k,await fn());return m.get(k);};
+ return {read:(ref,path,range)=>cached(reads,JSON.stringify([ref,path,range||null]),()=>io.read(ref,path,range)),head:b=>cached(heads,b,()=>io.head(b)),tree:r=>cached(trees,r,()=>io.tree(r))};
+}
+async function recallMany(io,r){
+ if(!Array.isArray(r.targets)||!r.targets.length||r.targets.length>16||typeof r.task!=="string")throw Error("Invalid batch targets");
+ budget({},r.maxChars);checkDate(r.asOf);
+ const cached=turnIo(io),seen=new Set(),packets=[];
+ for(const t of r.targets){
+  if(!t.record)throw Error("Batch requires exact record IDs");
+  const key=keyOf(t);if(seen.has(key))continue;seen.add(key);
+  const result=await recall(cached,{task:r.task,asOf:r.asOf,maxChars:r.maxChars,bootstrap:r.bootstrap,bypassMid:r.bypassMid,requireSource:r.requireSource,branch:t.branch,leaf:t.leaf,record:t.record,locator:t.locator});
+  packets.push(result.packet);
+ }
+ return budget({packets,duplicates:r.targets.length-seen.size,rule:"Exact records only. Split batch by intent if over budget; no silent truncation. Sources remain pinned per domain."},r.maxChars);
+}
+// Candidate overlay checked with actual longRead consumer. Read-only; no semantic approval.
+async function preflight(io,r){
+ if(!/^memory\/[a-z0-9-]+$/.test(r.branch)||!r.drafts||Array.isArray(r.drafts)||typeof r.drafts!=="object")throw Error("Invalid preflight request");
+ const paths=Object.keys(r.drafts);
+ if(!paths.length||paths.length>12||paths.some(p=>!(/^[A-Z][A-Z0-9_-]*\.md$/.test(p))||typeof r.drafts[p]!=="string"||!r.drafts[p].trim()))throw Error("Invalid draft file");
+ if(r.targets!=null&&(!Array.isArray(r.targets)||r.targets.length>100))throw Error("Invalid preflight targets");
+ budget({},r.maxChars);
+ const cached=turnIo(io),base=await baseState(cached,false,r.bootstrap),ref=await cached.head(r.branch);
+ if(r.expectedDomainRef!==ref)throw Error("Domain head changed or missing expectedDomainRef");
+ const targets=new Map(),covered=[],uncovered=[];
+ const add=(leaf,record)=>{if(!record)throw Error("Record ID required");const t={branch:r.branch,leaf,record};targets.set(keyOf(t),t);};
+ const candidateMap=Object.hasOwn(r.drafts,"MAP.md")?r.drafts["MAP.md"]:(await cached.read(ref,"MAP.md")).content;
+ const locators=x=>new Set([...x.matchAll(/([A-Z][A-Z0-9_-]*\.md) · ([A-Z][A-Z0-9_-]*)/g)].map(m=>m[1]+"|"+m[2]));
+ for(const p of paths){
+  if(p==="MAP.md")continue;
+  const headings=r.drafts[p].split("\n").filter(x=>/^## /.test(x)).map(x=>x.slice(3).trim());
+  const machine=p==="CASES.md"||p==="PROCEDURES.md";
+  if(machine&&(!headings.length||headings.some(x=>!(/^[A-Z][A-Z0-9_-]*$/.test(x)))))throw Error("Invalid CASE/procedure heading: "+p);
+  const ids=headings.filter(x=>/^[A-Z][A-Z0-9_-]*$/.test(x));
+  if(new Set(ids).size!==ids.length)throw Error("Duplicate record heading: "+p);
+  for(const id of ids)add(p,id);
+  if(ids.length)covered.push(p);else uncovered.push(p);
+  if(machine)for(const k of locators(candidateMap)){const [leaf,record]=k.split("|");if(leaf===p)add(leaf,record);}
+ }
+ for(const t of r.targets||[]){if(!Object.hasOwn(r.drafts,t.leaf)&&!Object.hasOwn(r.drafts,"MAP.md"))throw Error("Target not in draft scope");add(t.leaf,t.record);}
+ if(Object.hasOwn(r.drafts,"MAP.md")){
+  const previous=locators((await cached.read(ref,"MAP.md")).content);
+  for(const k of locators(candidateMap))if(!previous.has(k)){const [leaf,record]=k.split("|");add(leaf,record);}
+ }
+ if(!targets.size)throw Error("No machine records selected; use appropriate consumer or review");
+ const overlay={...cached,read:async(commit,path,range)=>{
+  if(commit===ref&&Object.hasOwn(r.drafts,path))return {content:r.drafts[path],sha:null};
+  return cached.read(commit,path,range);
+ }};
+ const checks=[];for(const t of targets.values()){
+  try{await longRead(overlay,base,t,ref);checks.push({leaf:t.leaf,record:t.record,status:"PASS"});}
+  catch(e){checks.push({leaf:t.leaf,record:t.record,status:"FAIL",error:String(e.message||e)});}
+ }
+ return budget({status:checks.some(x=>x.status==="FAIL")?"FAIL":uncovered.length?"PARTIAL":"PASS",mainRef:base.ref,domainRef:ref,checks,covered,uncovered,rule:"Contract-only, not semantic/authority validation. Check uncovered files with their own consumer. Recheck heads and candidate bytes before publishing; read back."},r.maxChars);
+}
+// Refresh exact raw MID projections after a domain commit. Never extend freshness or silently evict.
+async function refreshMid(io,r){
+ if(!/^memory\/[a-z0-9-]+$/.test(r.branch))throw Error("Invalid refresh domain");
+ budget({},r.maxChars);checkDate(r.asOf);
+ const cached=turnIo(io),base=await baseState(cached,true,r.bootstrap),ref=await cached.head(r.branch);
+ if(ref!==r.expectedDomainRef)throw Error("Domain head changed or missing expectedDomainRef");
+ const mid=JSON.parse(JSON.stringify(base.mid)),checks=[],blocked=[];
+ for(const entry of mid.entries){
+  if(entry.source?.branch!==r.branch)continue;
+  const e=checkedEntry(mid,entry.key);
+  if(r.asOf<e.savedOn||r.asOf>=e.reviewAfter){blocked.push({key:e.key,reason:"review_due"});continue;}
+  if(e.source.commit===ref){checks.push({key:e.key,status:"UNCHANGED"});continue;}
+  if(!e.source.record){blocked.push({key:e.key,reason:"not_exact_record_projection"});continue;}
+  try{
+   const d=await longRead(cached,base,{branch:r.branch,leaf:e.source.path,record:e.source.record},ref);
+   if(d.evidence!==e.evidence){blocked.push({key:e.key,reason:"record_changed"});continue;}
+   entry.source=d.source;checks.push({key:e.key,status:"REBIND_EXACT_PROJECTION"});
+  }catch(err){blocked.push({key:e.key,reason:"source_or_route_unavailable",error:String(err.message||err)});}
+ }
+ for(const x of mid.routes||[])if(x.domain===r.branch&&x.revision!==ref)blocked.push({key:x.from+"→"+x.to,reason:"route_dependency_review"});
+ for(const x of mid.memo||[])if(x.domain===r.branch&&x.revision!==ref)blocked.push({key:x.id,reason:"memo_dependency_review"});
+ if(blocked.length)return budget({status:"REVIEW_REQUIRED",baseRef:base.ref,domainRef:ref,checks,blocked,rule:"No proposal issued. Review changed records/derived dependencies; do not extend freshness or silently drop entries."},r.maxChars);
+ if(!checks.some(x=>x.status==="REBIND_EXACT_PROJECTION"))return budget({status:"NO_CHANGE",baseRef:base.ref,domainRef:ref,checks},r.maxChars);
+ mid.updatedOn=r.asOf;
+ const content=JSON.stringify(mid)+"\n";if(content.length>6000)throw Error("MID over budget");
+ return budget({status:"PROPOSAL",baseRef:base.ref,domainRef:ref,checks,content,rule:"Only exact raw projections rebound; not current-world truth or semantic conflict check. Review dependencies and checkpoint refs separately. Compare heads, commit main with lease, read back."},r.maxChars);
+}
+
 async function run(io,mode,request){
  const m=measuredIo(io);let result;
  if(mode==="planMid")result=await planMid(m,request);
@@ -157,7 +246,12 @@ async function run(io,mode,request){
  else if(mode==="section")result=await section(m,request);
  else if(mode==="memo")result=await memoRecall(m,request);
  else if(mode==="recall")result=await recall(m,request);
+ else if(mode==="recallMany")result=await recallMany(m,request);
+ else if(mode==="preflight")result=await preflight(m,request);
+ else if(mode==="refreshMid")result=await refreshMid(m,request);
  else throw Error("Unknown mode");
  return {result,metrics:{...m.stats,output_json_bytes:utf8Bytes(JSON.stringify(result))}};
 }
-text(await run(io,mode,request));
+// Portable adapter imports the same core; Code Mode retains its normal entry point.
+if(typeof tools!=="undefined"&&typeof text==="function")text(await run(io,mode,request));
+export {run};

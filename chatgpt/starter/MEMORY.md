@@ -1,2 +1,2 @@
-# MEMORY — ChatGPT manual starter
-Kho mới, không có active work hoặc dữ liệu. Đọc AGENTS.md, sau đó MID → INDEX → MAP đúng miền → record khi cần. Không tự mở việc, không giả định quyền ghi, không auto-load hoặc reset context vật lý.
+# MEMORY — ChatGPT manual starter M25
+Kho mới: không có active work, focus, dữ liệu miền hoặc quyền ghi mặc định. Đọc AGENTS.md, khi cần MID → INDEX → MAP đúng miền → record. Không tự mở việc hoặc reset context vật lý. Context / Project / Learning Memory, native-first, file-first. M25 gate: không publish record/MAP máy đọc nếu chưa preflight consumer thật. Không có runner thì trả delta để kiểm, không giả lập PASS.

@@ -28,10 +28,16 @@ async function snapshot(io){
 }
 async function resume(io,r){
  const b=await snapshot(io);
- const w=r.workId||b.mid.focus;
- if(!w)return {status:"choose_work",choices:b.mid.active.map(a=>({id:a.id,goal:a.goal})),rule:"No active focus; do not guess."};
- const a=b.mid.active.find(x=>x.id===id(w));
- if(!a)throw Error("Focus not in active work");
+ if(r.domain!=null&&(typeof r.domain!=="string"||!(/^(main|memory\/[a-z0-9-]+)$/).test(r.domain)))throw Error("Invalid resume domain");
+ const eligible=r.domain?b.mid.active.filter(a=>a.domain===r.domain):b.mid.active;
+ const explicit=r.workId!=null;
+ const w=explicit?id(r.workId):b.mid.focus;
+ const a=w?eligible.find(x=>x.id===id(w)):null;
+ if(explicit&&!a)throw Error("Work ID not in requested scope");
+ if(!a){
+  if(w&&!r.domain)throw Error("Focus not in active work");
+  return {status:"choose_work",choices:eligible.map(a=>({id:a.id,goal:a.goal})),rule:"No matching active focus; do not guess or resume another domain."};
+ }
  let c;
  try{c=JSON.parse((await io.read(b.ref,pathFor(w))).content);}
  catch(e){throw Error("Checkpoint unreadable; use MID work state and verify, do not invent: "+String(e));}
