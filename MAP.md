@@ -77,6 +77,8 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 
 | No UI, Agent-native/Intent-driven UX, Generative UI, dynamic workflow, capability planning, A2UI/AG-UI/MCP Apps | CASES.md · C-INTENT-NOUI | idea; nghiên cứu tương lai, không triển khai/đổi roadmap; kiểm proof, policy và license trước pilot |
 
+| QR arrival, cinematic map zoom, QR login resume, contextual menu/table, scan-to-order | CASES.md · C-QR-ARRIVAL | idea; reuse QR/Maps/auth; no guest/payment release inferred |
+
 ## Chiến lược thị trường (đề xuất, không phải runtime)
 | Intent | Record | Guard |
 |---|---|---|
