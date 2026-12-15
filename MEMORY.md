@@ -10,7 +10,7 @@ LF bổ trợ LLM bằng Context, Project và Learning Memory (MODEL §1); nativ
 - MID v1: 8 entries/4 active/4 routes/2 memo/6000 ký tự. Giữ source/revision và review; không nạp lại toàn kho.
 - Open: gate bắt buộc theo hợp đồng Agent, chưa cưỡng chế mọi Git write; local adapter cần nghiệm thu trên Antigravity. Chưa nghiệm thu chat ngoài Project, transfer độc lập, token/latency, auto-load/reset vật lý, enforcement/ghi đồng thời. Portable manual M19; GitHub private theo CHECK 10/12, nhánh không phải ACL. GeneX benefit do chủ dự án báo; không chạy benchmark tổng thể.
 
-- VENA/Base44: 6 CASE mới về Maps-first, Assistant, Commerce Eligibility, Product Projection, LO và nghiên cứu Intent-driven No UI (chưa triển khai) tại memory/vena:CASES.md (15/12); source ZeroResidue/multishop, các gate còn mở. Đọc MAP theo intent; không tự resume focus khác.
+- VENA/Base44: 7 CASE mới về Maps-first, Assistant, Commerce Eligibility, Product Projection, LO, nghiên cứu Intent-driven No UI và QR-as-Intent (định hướng CTO đồng ý; chưa nghiệm thu; spec QR-INTENT-01 ở VENA, draft PR #7) tại memory/vena:CASES.md (15/12); source ZeroResidue/multishop, các gate còn mở. Đọc MAP theo intent; không tự resume focus khác.
 
 ## Điều hướng
 Đọc [AGENTS](AGENTS.md), rồi khi cần [MID](memory/MID.json) → [INDEX](memory/INDEX.md) → MAP/record. [RECALL](tools/RECALL.md), [CONTEXT](tools/CONTEXT.md), [ChatGPT](tools/CHATGPT.md). [D-0016](memory/decisions/D-0016.md) là delta M25; lịch sử ở INDEX/Git.
