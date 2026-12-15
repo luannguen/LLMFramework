@@ -1,5 +1,5 @@
 # K-VENA — định tuyến ASM/1
-Cập nhật 2026-12-10. Leaf/record là nguồn hồi tưởng hiện hành, không phải runtime. Chỉ đọc nhóm/claim cần thiết. Schema main:memory/MODEL.md. Canonical/evidence giữ trong nhóm record; Git blob xác thực phiên bản. KEYS.md chỉ dành cho chống trùng chính xác sau chuẩn hóa, không mở khi đọc.
+Cập nhật 2026-12-15. Leaf/record là nguồn hồi tưởng hiện hành, không phải runtime. Chỉ đọc nhóm/claim cần thiết. Schema main:memory/MODEL.md. Canonical/evidence giữ trong nhóm record; Git blob xác thực phiên bản. KEYS.md chỉ dành cho chống trùng chính xác sau chuẩn hóa, không mở khi đọc.
 
 ## Khái niệm (ID có nghĩa; alias định tuyến, không khẳng định đồng nhất ngoài miền)
 | Concept | Alias/từ gợi nhớ | Địa chỉ |
@@ -68,6 +68,12 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 | Quản lý user, nhân viên, khách hàng, chuyên gia, HTX, xã viên, identity/account/role/membership reuse | CASES.md · C-IDENTITY-REUSE | idea; capability/schema Base44 chưa xác minh; mở G-CONTROL và I-PLATFORM theo nhu cầu |
 | API economy, API hóa năng lực, unified API, kết nối đối tác, API product | CASES.md · C-API-ECONOMY | idea; chưa audit, không cấp quyền dữ liệu hoặc thay chính sách; mở M-MAPS-FIRST/M-FREE-TRANSACTIONS khi cần |
 | AgStack, OpenAgri, farmOS, EPCIS, nguồn mở nông nghiệp, license, reuse | CASES.md · C-AGTECH-REUSE | source-screened candidate; ghim revision, kiểm lại license/phạm vi VN/auth và Base44 trước tích hợp |
+
+| Unified Maps, FarmMap cutover, contextual layers, universal search, immersive mobile, Map-first commerce | CASES.md · C-MAPS-ONE-TOUCH | observed_partial; kiểm source/runtime mới; C-FARMMAP là lịch sử |
+| Voice draft, Assistant Session, AI Map Controller, typed capability, acknowledgement | CASES.md · C-ASSISTANT-ACTIONS | observed_partial; thiết bị/UI/hybrid intent còn gate |
+| Global Cart, fulfillment, dine-in, GPS/QR, service zone, GUEST_L0, request/payment eligibility | CASES.md · C-COMMERCE-ELIGIBILITY | CTO chấp thuận hướng, đang gửi Base44; chưa release |
+| Product Projection, public detail, RLS, catalog, SKU, ME/Offer/location | CASES.md · C-PRODUCT-PROJECTION | observed_partial; owner publish và security migration còn mở |
+| LiveOnline, LO, presence actor, consent, block/report, place-first | CASES.md · C-LO-PRESENCE | observed_partial; pilot kín, không public discovery |
 
 ## Chiến lược thị trường (đề xuất, không phải runtime)
 | Intent | Record | Guard |
