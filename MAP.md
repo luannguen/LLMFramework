@@ -75,6 +75,8 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 | Product Projection, public detail, RLS, catalog, SKU, ME/Offer/location | CASES.md · C-PRODUCT-PROJECTION | observed_partial; owner publish và security migration còn mở |
 | LiveOnline, LO, presence actor, consent, block/report, place-first | CASES.md · C-LO-PRESENCE | observed_partial; pilot kín, không public discovery |
 
+| No UI, Agent-native/Intent-driven UX, Generative UI, dynamic workflow, capability planning, A2UI/AG-UI/MCP Apps | CASES.md · C-INTENT-NOUI | idea; nghiên cứu tương lai, không triển khai/đổi roadmap; kiểm proof, policy và license trước pilot |
+
 ## Chiến lược thị trường (đề xuất, không phải runtime)
 | Intent | Record | Guard |
 |---|---|---|
