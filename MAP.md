@@ -77,7 +77,7 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 
 | No UI, Agent-native/Intent-driven UX, Generative UI, dynamic workflow, capability planning, A2UI/AG-UI/MCP Apps | CASES.md · C-INTENT-NOUI | idea; nghiên cứu tương lai, không triển khai/đổi roadmap; kiểm proof, policy và license trước pilot |
 
-| QR as real-world intent trigger, physical-to-digital entry, QR arrival, map zoom, auth resume, contextual commerce | CASES.md · C-QR-ARRIVAL | direction CTO accepted; project spec QR-INTENT-01 (draft PR #7); implementation not verified |
+| QR as real-world intent trigger, physical-to-digital entry, QR arrival, map zoom, auth resume, contextual commerce | CASES.md · C-QR-ARRIVAL | CTO accepted direction and login/flight UAT; all-project login required, supersedes guest fallback; auth enforcement pending |
 
 ## Chiến lược thị trường (đề xuất, không phải runtime)
 | Intent | Record | Guard |
