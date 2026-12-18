@@ -1,5 +1,5 @@
 # K-VENA — định tuyến ASM/1
-Cập nhật 2026-12-15. Leaf/record là nguồn hồi tưởng hiện hành, không phải runtime. Chỉ đọc nhóm/claim cần thiết. Schema main:memory/MODEL.md. Canonical/evidence giữ trong nhóm record; Git blob xác thực phiên bản. KEYS.md chỉ dành cho chống trùng chính xác sau chuẩn hóa, không mở khi đọc.
+Cập nhật 2026-12-18. Leaf/record là nguồn hồi tưởng hiện hành, không phải runtime. Chỉ đọc nhóm/claim cần thiết. Schema main:memory/MODEL.md. Canonical/evidence giữ trong nhóm record; Git blob xác thực phiên bản. KEYS.md chỉ dành cho chống trùng chính xác sau chuẩn hóa, không mở khi đọc.
 
 ## Khái niệm (ID có nghĩa; alias định tuyến, không khẳng định đồng nhất ngoài miền)
 | Concept | Alias/từ gợi nhớ | Địa chỉ |
@@ -83,6 +83,7 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 | Intent | Record | Guard |
 |---|---|---|
 | Xu thế thị trường, kinh tế chú ý, thị trường hàng địa phương | MARKET.md · M-THESIS | nguồn ngoài có thời điểm; hypothesis VENA |
+| Kinh tế chú ý/ phản chú ý, trao đổi giá trị, giảm ma sát, giá trị nhân văn, cơ hội công nghệ | MARKET.md · M-EXCHANGE-HUMAN | nguyên lý tổng quát được chủ LF tán thành; hypothesis/phương pháp chưa kiểm chứng, không tự mở dự án hoặc đổi roadmap |
 | Năng lực thị trường, nội dung, niềm tin, Field Sales, nhu cầu và mua lại | MARKET.md · M-CAPABILITIES | đề xuất; tái sử dụng P-STORY/P-QR/P-FARM, S-FLOW/S-ATTR, B-MODEL, G-CONNECT/G-CONTROL |
 | Roadmap, pilot, BA/PO, Base44, metric, vai trò | MARKET.md · M-PILOT | đề xuất; cần inventory Base44 thật, approval/baseline; không tự mở rộng |
 
