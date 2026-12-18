@@ -84,6 +84,7 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 |---|---|---|
 | Xu thế thị trường, kinh tế chú ý, thị trường hàng địa phương | MARKET.md · M-THESIS | nguồn ngoài có thời điểm; hypothesis VENA |
 | Kinh tế chú ý/ phản chú ý, trao đổi giá trị, giảm ma sát, giá trị nhân văn, cơ hội công nghệ | MARKET.md · M-EXCHANGE-HUMAN | nguyên lý tổng quát được chủ LF tán thành; hypothesis/phương pháp chưa kiểm chứng, không tự mở dự án hoặc đổi roadmap |
+| Bản đồ năng lực kinh tế, khu công nghiệp, nhà máy, B2B, chú ý và giá trị tài sản | MARKET.md · M-CAPABILITY-MAP | CTO idea, hypothesis có điều kiện, chưa phê duyệt hay kiểm chứng; không thay roadmap nông nghiệp |
 | Năng lực thị trường, nội dung, niềm tin, Field Sales, nhu cầu và mua lại | MARKET.md · M-CAPABILITIES | đề xuất; tái sử dụng P-STORY/P-QR/P-FARM, S-FLOW/S-ATTR, B-MODEL, G-CONNECT/G-CONTROL |
 | Roadmap, pilot, BA/PO, Base44, metric, vai trò | MARKET.md · M-PILOT | đề xuất; cần inventory Base44 thật, approval/baseline; không tự mở rộng |
 
