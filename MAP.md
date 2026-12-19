@@ -15,6 +15,7 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Học hành vi từ chuỗi ví dụ, trạng thái phiên, mất dữ kiện khi thay mô hình | CASES.md · C-LEARNED-STATE | kiểm hữu hạn trên mẫu tổng hợp, chưa đánh giá ngoài miền |
 | Tái sử dụng mô hình bằng cách ghép các lần chạy, trường hợp ngoài danh mục | CASES.md · C-CONTROLLER-COMPOSITION | kiểm tra tổng hợp hữu hạn, chưa đo lợi ích triển khai |
 | Xếp hạng, đối chứng khi đổi kiểu nhiễu, đánh đổi giữa gợi ý sai và từ chối | CASES.md · C-RANKING-SHIFT | thí nghiệm tổng hợp, không suy ra chi phí thực |
+| Dự báo theo ca, tránh rò rỉ thời gian, đo nhắc đúng và bỏ sót theo ngưỡng | CASES.md · C-SHIFT-FORECAST | một nguồn công khai, chưa đo thiếu hàng |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | GEN/1 v2 candidate; principle-first; kiểm điều kiện đích; read-only |
 
 ## Mã sinh và trừu tượng hóa
