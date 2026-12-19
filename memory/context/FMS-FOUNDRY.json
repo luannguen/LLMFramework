@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "workId": "FMS-FOUNDRY",
+  "updatedOn": "2026-12-19",
+  "state": "ready",
+  "intent": "Tiếp tục nghiên cứu FMS Model Foundry khi yêu cầu chỉ đúng dự án. Ghi nhận ngày 19/12/2026 là mốc “Có thể”. Phân biệt nghiên cứu AI Native với hoạt động vận hành VENA.",
+  "retained": [
+    "Đọc FOUNDRY.md mục FMF-VISION, FMF-DESIGN và FMF-NEXT. Xem FMF-EVIDENCE để tìm gói E01–E09 và các CASE/1 theo câu hỏi. Tách ví dụ mô phỏng, số liệu công khai, giả định kinh tế và kết quả thật.",
+    "Một phần hành vi được học. Tham số thường đổi, dữ kiện giao dịch và bằng chứng nằm ngoài model. Dùng lại cần kiểm đơn vị, ý nghĩa dữ liệu, phiên bản, quyền và bộ thực thi."
+  ],
+  "done": [
+    "Hồ sơ gốc gồm 9 gói. Chạy lại 20 tệp đầu ra đã chọn trùng từng byte trong cùng môi trường. Chưa kiểm định độc lập.",
+    "Đã thử điều khiển theo sự kiện, ghép mô hình, đối soát, dự báo theo ca, chuyển trạng thái kho, phân bổ và chuyển môi trường. Kết quả và phản ví dụ ở FMF-STATE, FMF-ERP, FMF-STOCK, FMF-TRANSFER."
+  ],
+  "open": [
+    "AI tổng quát tự đặt bài toán và nhận ra thiếu bằng chứng đến đâu khi chưa biết mẫu chuẩn?",
+    "Chưa biết lợi ích so với bảng quy tắc và thời gian triển khai lại ở đơn vị khác. Không dùng kết quả thử để duyệt vận hành."
+  ],
+  "refs": [
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "1d710b334d55e4b63dbdde754e1850f524627cf2",
+      "path": "FOUNDRY.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "1d710b334d55e4b63dbdde754e1850f524627cf2",
+      "path": "MAP.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "1c4a9dea292bac18a51ea0e52e00a691c61bc0b9",
+      "path": "CASES.md"
+    }
+  ],
+  "action": {
+    "kind": "analyze",
+    "description": "Khi được yêu cầu tiếp tục, chọn một yêu cầu nghiệp vụ nhỏ chưa dùng trong thiết kế. Đề xuất cách kiểm AI tự quyết định phần cần học, cần lưu và cần hỏi. Chưa có yêu cầu triển khai.",
+    "acceptance": [
+      "Có tình huống kiểm độc lập, tiêu chí không được đổi và phương án đối chứng cùng phạm vi.",
+      "Phân biệt tỷ lệ lỗi, ca cần hỏi, công chuyên gia và chi phí tích hợp. Ghi giới hạn và điều kiện dừng."
+    ]
+  }
+}
