@@ -17,6 +17,7 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Xếp hạng, đối chứng khi đổi kiểu nhiễu, đánh đổi giữa gợi ý sai và từ chối | CASES.md · C-RANKING-SHIFT | thí nghiệm tổng hợp, không suy ra chi phí thực |
 | Dự báo theo ca, tránh rò rỉ thời gian, đo nhắc đúng và bỏ sót theo ngưỡng | CASES.md · C-SHIFT-FORECAST | một nguồn công khai, chưa đo thiếu hàng |
 | Học thay hàm chuyển trạng thái, đổi chính sách qua nhãn, kiểm phạm vi thay đổi và tác động đồng thời | CASES.md · C-LEARNED-TRANSITION | thử tổng hợp hữu hạn, chưa cho phép ghi vận hành |
+| Học cách phân bổ, sai theo vai trò, gộp định danh làm mất dấu lỗi | CASES.md · C-LEARNED-ALLOCATION | kiểm hữu hạn trên mẫu tổng hợp, chưa áp dụng vận hành |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | GEN/1 v2 candidate; principle-first; kiểm điều kiện đích; read-only |
 
 ## Mã sinh và trừu tượng hóa
