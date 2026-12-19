@@ -12,6 +12,7 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Checkpoint/record không tương thích consumer, lỗi schema, bài học từ M18 | CASES.md · C-CONTRACT-CONSUMER | verified trong phạm vi artifact M18–M20 |
 | Blind Test, chuyển giao bộ nhớ xuyên client, chất lượng vs context, cache revision | CASES.md · C-CROSS-CLIENT-BLIND-01 | observed_partial; nguồn report + kiểm Git/consumer, không phải benchmark độc lập |
 | General AI tự đặt bài toán, model factory, phân biệt thiếu đặc tả, dữ liệu và năng lực cần học | CASES.md · C-TASK-DISCOVERY | thử nghiệm tổng hợp hữu hạn, chưa kiểm chứng tự chủ |
+| Học hành vi từ chuỗi ví dụ, trạng thái phiên, mất dữ kiện khi thay mô hình | CASES.md · C-LEARNED-STATE | kiểm hữu hạn trên mẫu tổng hợp, chưa đánh giá ngoài miền |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | GEN/1 v2 candidate; principle-first; kiểm điều kiện đích; read-only |
 
 ## Mã sinh và trừu tượng hóa
