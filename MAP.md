@@ -13,6 +13,7 @@ Chỉ đọc khi nghiên cứu cách làm việc của LLM.
 | Blind Test, chuyển giao bộ nhớ xuyên client, chất lượng vs context, cache revision | CASES.md · C-CROSS-CLIENT-BLIND-01 | observed_partial; nguồn report + kiểm Git/consumer, không phải benchmark độc lập |
 | General AI tự đặt bài toán, model factory, phân biệt thiếu đặc tả, dữ liệu và năng lực cần học | CASES.md · C-TASK-DISCOVERY | thử nghiệm tổng hợp hữu hạn, chưa kiểm chứng tự chủ |
 | Học hành vi từ chuỗi ví dụ, trạng thái phiên, mất dữ kiện khi thay mô hình | CASES.md · C-LEARNED-STATE | kiểm hữu hạn trên mẫu tổng hợp, chưa đánh giá ngoài miền |
+| Tái sử dụng mô hình bằng cách ghép các lần chạy, trường hợp ngoài danh mục | CASES.md · C-CONTROLLER-COMPOSITION | kiểm tra tổng hợp hữu hạn, chưa đo lợi ích triển khai |
 | Tạo artifact có parser/validator, kiểm contract trước ghi | PROCEDURES.md · PROC-CONSUMER-PREFLIGHT | GEN/1 v2 candidate; principle-first; kiểm điều kiện đích; read-only |
 
 ## Mã sinh và trừu tượng hóa
