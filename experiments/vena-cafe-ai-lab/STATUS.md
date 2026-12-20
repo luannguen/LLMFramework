@@ -2,7 +2,7 @@
 
 Updated: 2026-12-20  
 Branch: experiment/vena-cafe-mini-model  
-Evidence maturity: DESIGNED / implementation authored; execution not yet verified.
+Evidence maturity: SYNTHETIC / first clean-checkout CI run verified; post-run benchmark-parity correction pending CI rerun.
 
 ## Present in repository
 
@@ -14,16 +14,20 @@ Evidence maturity: DESIGNED / implementation authored; execution not yet verifie
 - Unit tests covering hard guards, malformed features, holdout learning and comparison with the legacy rule.
 - Local browser demo and CLI demo.
 - GitHub Actions workflow definition intended to run tests and produce synthetic evidence artefacts.
+- First clean-checkout CI execution verified at revision `e9312571aff0e670bbcb8a246899ee31bb4a7a1e`: 7 tests passed, CLI training/evaluation completed, and 5 artefacts uploaded. See [CI evidence](evidence/ci-run-2026-12-20.md).
 
-## Not yet evidenced
+## First synthetic result
 
-- No verified clean-checkout execution of the committed code.
-- No observed GitHub Actions run or CI job logs.
-- No committed model artefact or generated evaluation report.
-- No independently adjudicated human labels.
-- No real VENA CAFE operational data, shadow run or production integration.
+On the frozen 1,500-row synthetic holdout, the mini decision tree achieved 92.93% accuracy / 92.64% macro-F1, compared with 84.00% / 82.31% for the simple IF/ELSE baseline. This only measures agreement with the synthetic operations oracle. It is not a result from real VENA CAFE operations.
+
+## Open verification
+
+- The first run's latency comparison is invalid because the two timed paths did not use the same guarded runtime.
+- The benchmark parity correction and an added guard-parity test are committed after the verified revision; no CI run for that newer revision has been observed yet.
+- No human-adjudicated labels, real VENA CAFE operational data, shadow run or production integration.
 - No measured development-cost or operational-cost reduction.
+- The model card is a template; no independent human review has approved a model release.
 
 ## Next gate
 
-Run the documented test and demo commands from a clean checkout. Fix all failures, save the exact command output and commit SHA, then promote the evidence maturity to RUNNABLE. Do not publish synthetic metrics as production results.
+Obtain a successful clean-checkout CI run on the latest branch head. Verify test logs, report source revision, dataset/model hashes, and that both latency arms pass through the same guarded `recommend()` contract. Keep latency explicitly environment-specific. Then review failure cases and decide whether to move to human-labelled or consented historical examples. Do not promote synthetic metrics to production claims.
