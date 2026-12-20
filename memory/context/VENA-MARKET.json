@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "workId": "VENA-MARKET",
+  "updatedOn": "2026-12-10",
+  "state": "ready",
+  "intent": "Chiến lược VENA lấy Maps làm trọng điểm; QR, TMĐT/bán trước, one-touch/voice, tăng mạng lưới và giao dịch; farm có hồ sơ dòng tiền.",
+  "retained": [
+    "CTO direction: miễn phí sử dụng cho user, hướng tới phí giao dịch, tăng thị phần/giá trị dự án/cổ phần; chưa duyệt BGĐ, cần đối chiếu gói thuê bao và seller model cũ.",
+    "CTO report nền tảng map/data/backend/admin/auth cơ bản; chưa audit Base44, không dùng FMS làm proof. Voice action theo quyền/confirm, không ghi DB trực tiếp.",
+    "Farm/BĐS dòng tiền là định hướng kinh tế, cần pháp lý/chứng từ/thu chi, không cấp quyền đất hay bảo đảm lợi tức. Tách farm đối tác và tài sản VENA."
+  ],
+  "done": [
+    "Nghiên cứu M-THESIS/M-CAPABILITIES/M-PILOT; bổ sung M-MAPS-FIRST, M-FREE-TRANSACTIONS, M-FARM-CASHFLOW trong MARKET.md.",
+    "Tạo hai tài liệu PDF trình BGĐ, bản công nghệ 12 trang tiếp nối bản chiến lược 2027; không gửi BGĐ trực tiếp. Minh họa phí 1/3/5% không phải giá/prediction."
+  ],
+  "open": [
+    "Chưa phê duyệt free policy, fee payer/rate, seller model, pháp lý, budget, owner, pilot và KPI; chưa số liệu GMV/dòng tiền/định giá hoặc audit Base44.",
+    "Cần xác minh quyền dữ liệu, hợp đồng bán trước, khả dụng nguồn cung, hồ sơ farm và trách nhiệm các bên."
+  ],
+  "action": {
+    "kind": "review",
+    "description": "Trình và chốt với BGĐ chiến lược Maps-first, mô hình miễn phí/thu phí giao dịch, giới hạn pháp lý và phạm vi pilot. Khi có nguồn Base44, kiểm capability/contract thật trước phát triển Map→QR→đơn/đặt trước→đối soát; ưu tiên reuse, không tự thay giá hoặc mở sàn.",
+    "acceptance": [
+      "Có quyết định chủ trương, owner/budget/địa bàn hoặc báo còn mở; tách proposal/report khỏi approved/verified.",
+      "Đo dữ liệu, đơn thật/hoàn, contribution, voice đúng quyền; không cam kết lợi suất, không coi QR là proof lô."
+    ]
+  },
+  "refs": [
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "455a5f10ce4b8f316ae5aee4c648b15a46d6dd51",
+      "path": "MARKET.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "455a5f10ce4b8f316ae5aee4c648b15a46d6dd51",
+      "path": "MAP.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "455a5f10ce4b8f316ae5aee4c648b15a46d6dd51",
+      "path": "PRODUCT.md"
+    }
+  ]
+}
