@@ -9,6 +9,8 @@ import csv
 import hashlib
 import json
 import math
+import os
+import platform
 import random
 import statistics
 import time
@@ -90,13 +92,16 @@ def hard_guard(x: dict) -> str | None:
     return None
 
 
-def baseline_predict(x: dict) -> str:
-    """Deliberately simple legacy IF/ELSE baseline; not the label generator."""
-    guard = hard_guard(x)
-    if guard:
-        return guard
+def baseline_policy_predict(x: dict) -> str:
+    """Legacy IF/ELSE policy body; caller must apply the shared runtime guard."""
     return ("PREPARE_NOW" if x["order_age_minutes"] >= 22
             or x["promised_in_minutes"] <= 0 else "KEEP_QUEUED")
+
+
+def baseline_predict(x: dict) -> str:
+    """Guarded traditional baseline, retained for tests and standalone use."""
+    guard = hard_guard(x)
+    return guard if guard else baseline_policy_predict(x)
 
 
 def vector(x: dict) -> list[float]:
@@ -247,15 +252,20 @@ def train(args) -> dict:
     baseline = []
     learned = []
     for row in test_rows:
+        # Benchmark both complete recommendation paths through the same guard.
         started = time.perf_counter_ns()
-        baseline.append(baseline_predict(row))
+        baseline_result = recommend(row, None)["recommendation"]
         baseline_times.append(time.perf_counter_ns() - started)
         started = time.perf_counter_ns()
-        learned.append(tree_predict(tree, row))
+        model_result = recommend(row, {"tree": tree, "version": "benchmark-v1"})["recommendation"]
         model_times.append(time.perf_counter_ns() - started)
+        baseline.append(baseline_result)
+        learned.append(model_result)
     report = {
         "experiment_id": "FMF-VCAFE-01",
         "evidence_class": "SYNTHETIC",
+        "source_revision": os.environ.get("GITHUB_SHA", "local-unpinned"),
+        "runtime": {"python": platform.python_version(), "platform": platform.platform()},
         "schema_version": SCHEMA_VERSION,
         "policy_version": POLICY_VERSION,
         "feature_order": FEATURES,
@@ -282,7 +292,7 @@ def train(args) -> dict:
         "latency": {
             "baseline": latency_summary(baseline_times),
             "mini_model": latency_summary(model_times),
-            "measurement": "per-row local perf_counter_ns; environment-specific, not a production benchmark",
+            "measurement": "per-row perf_counter_ns over the complete guarded recommend() path for both arms; environment-specific, not a production benchmark",
         },
         "agreement_with_baseline": sum(a == b for a, b in zip(baseline, learned)) / len(test_rows),
         "model": {"family": "shallow-cart-decision-tree", "max_depth": args.max_depth,
@@ -308,7 +318,7 @@ def recommend(x: dict, model: dict | None) -> dict:
         return {"recommendation": guard, "source": "deterministic-guard",
                 "model_version": "not-invoked"}
     if model is None:
-        return {"recommendation": baseline_predict(x), "source": "traditional-baseline",
+        return {"recommendation": baseline_policy_predict(x), "source": "traditional-baseline",
                 "model_version": "baseline-v1"}
     return {"recommendation": tree_predict(model["tree"], x), "source": "mini-model",
             "model_version": model.get("version", "model-v1")}
