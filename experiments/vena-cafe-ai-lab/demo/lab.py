@@ -283,6 +283,7 @@ def train(args) -> dict:
     model_path = ARTIFACTS / "model-v1.json"
     model_path.write_text(json.dumps(report["model"], indent=2), encoding="utf-8")
     report["model"]["sha256"] = sha256(model_path)
+    report["model"]["artifact_bytes"] = model_path.stat().st_size
     report_path = ARTIFACTS / "evaluation-v1.json"
     report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
     return report
