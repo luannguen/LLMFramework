@@ -154,8 +154,7 @@ def tree_predict(tree: dict, x: dict) -> str:
     return node["prediction"]
 
 
-def generate_rows(count: int, seed_start: int, peak: bool = False,
-                  threshold: float = 12.0) -> list[dict]:
+def generate_rows(count: int, seed_start: int, peak: bool = False) -> list[dict]:
     rows = []
     for i in range(count):
         seed = seed_start + i
