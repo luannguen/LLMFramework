@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "workId": "LLM-MID",
+  "updatedOn": "2026-12-10",
+  "state": "done",
+  "intent": "Kiểm chứng khả năng dùng bộ nhớ ngoài để tiếp tục công việc qua hội thoại mới mà không cần người dùng nhắc lại trạng thái hoặc chủ động đọc lịch sử.",
+  "retained": [
+    "Khôi phục logic qua hội thoại mới theo bootstrap đã đạt; không chứng minh đầu vào sạch hoặc tự nạp.",
+    "P-FARM MID hit; Sales/CTV long fallback; canonical DRAFT đã đối chiếu; không audit runtime hoặc sửa VENA."
+  ],
+  "done": [
+    "Đọc MEMORY trước AGENTS, chọn MID.focus và checkpoint đúng work ID; hoàn thành hai truy vấn mới.",
+    "Hợp nhất bằng chứng M11 tại memory/llm/LESSONS.md; dùng Code Mode thủ công, không đo token hoặc benchmark script."
+  ],
+  "open": [
+    "Auto-load không chỉ dẫn, context vật lý, token nội bộ, độc lập hoàn toàn, ghi đồng thời chưa xác minh."
+  ],
+  "action": null,
+  "refs": [
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "78664862682780760d2296b05300c9c28809659b",
+      "path": "LESSONS.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "e2a2711a29e4e51bdc7768fdb23d12bf6b0f475b",
+      "path": "memory/context/LLM-MID.json"
+    }
+  ]
+}
