@@ -208,6 +208,15 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def latency_summary(samples_ns: list[int]) -> dict:
+    ordered = sorted(samples_ns)
+    p95_index = min(len(ordered) - 1, math.ceil(0.95 * len(ordered)) - 1)
+    return {
+        "p50_microseconds": statistics.median(ordered) / 1000,
+        "p95_microseconds": ordered[p95_index] / 1000,
+    }
+
+
 def save_csv(path: Path, rows: list[dict]) -> None:
     fields = list(rows[0].keys())
     with path.open("w", newline="", encoding="utf-8") as f:
@@ -227,8 +236,17 @@ def train(args) -> dict:
     tree = build_tree([(vector(r), r["label"]) for r in train_rows],
                       max_depth=args.max_depth, min_leaf=args.min_leaf)
     actual = [r["label"] for r in test_rows]
-    baseline = [baseline_predict(r) for r in test_rows]
-    learned = [tree_predict(tree, r) for r in test_rows]
+    baseline_times = []
+    model_times = []
+    baseline = []
+    learned = []
+    for row in test_rows:
+        started = time.perf_counter_ns()
+        baseline.append(baseline_predict(row))
+        baseline_times.append(time.perf_counter_ns() - started)
+        started = time.perf_counter_ns()
+        learned.append(tree_predict(tree, row))
+        model_times.append(time.perf_counter_ns() - started)
     report = {
         "experiment_id": "FMF-VCAFE-01",
         "evidence_class": "SYNTHETIC",
@@ -238,8 +256,21 @@ def train(args) -> dict:
         "label_order": LABELS,
         "train_count": len(train_rows),
         "test_count": len(test_rows),
+        "dataset_manifest": {
+            "train_csv_sha256": sha256(ARTIFACTS / "train.csv"),
+            "test_csv_sha256": sha256(ARTIFACTS / "test.csv"),
+            "train_seed_ranges": [[1000, 1000 + args.train_count - 1],
+                                  [50000, 50000 + args.peak_count - 1]],
+            "test_seed_ranges": [[100000, 100000 + args.test_count - 1],
+                                 [200000, 200000 + args.peak_test_count - 1]],
+        },
         "baseline": metrics(actual, baseline),
         "mini_model": metrics(actual, learned),
+        "latency": {
+            "baseline": latency_summary(baseline_times),
+            "mini_model": latency_summary(model_times),
+            "measurement": "per-row local perf_counter_ns; environment-specific, not a production benchmark",
+        },
         "agreement_with_baseline": sum(a == b for a, b in zip(baseline, learned)) / len(test_rows),
         "model": {"family": "shallow-cart-decision-tree", "max_depth": args.max_depth,
                   "min_samples_leaf": args.min_leaf, "tree": tree},
