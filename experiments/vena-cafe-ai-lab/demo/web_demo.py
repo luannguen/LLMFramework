@@ -130,7 +130,8 @@ def main():
     artifact = lab.ARTIFACTS / "model-v1.json"
     if not artifact.exists():
         import argparse
-        args = argparse.Namespace(train_count=4000, peak_count=1000, test_count=1000,
+        args = argparse.Namespace(train_count=4000, peak_count=1000, validation_count=500,
+                                   peak_validation_count=250, test_count=1000,
                                    peak_test_count=500, max_depth=5, min_leaf=12)
         lab.train(args)
     Handler.model = lab.load_model()
