@@ -44,7 +44,7 @@ Do not include customer names, phone numbers, payment credentials or other unnec
 
 ### Learned decision boundary
 
-Within the eligible set only, the compact model recommends whether to prepare now or retain the order in queue, using operational context. The initial three-class demo includes NEEDS_REVIEW to make abstention visible, but deterministic guards remain authoritative.
+Within the eligible set only, the compact model recommends whether to prepare now or retain the order in queue, using operational context. The learned tree initially predicts two eligible queue classes: PREPARE_NOW and KEEP_QUEUED. The runtime can return NEEDS_REVIEW or INELIGIBLE from deterministic guards before model invocation; those outcomes are not learned labels.
 
 ### State machine boundary
 
