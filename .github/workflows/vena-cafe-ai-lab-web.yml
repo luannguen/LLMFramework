@@ -1,0 +1,33 @@
+name: VENA CAFE AI Lab Web
+
+on:
+  push:
+    branches:
+      - experiment/vena-cafe-web
+    paths:
+      - "experiments/vena-cafe-ai-lab/web/**"
+      - ".github/workflows/vena-cafe-ai-lab-web.yml"
+  pull_request:
+    paths:
+      - "experiments/vena-cafe-ai-lab/web/**"
+      - ".github/workflows/vena-cafe-ai-lab-web.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: experiments/vena-cafe-ai-lab/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: experiments/vena-cafe-ai-lab/web/package.json
+      - name: Install dependencies
+        run: npm install
+      - name: Type-check
+        run: npm run lint
+      - name: Build Next.js application
+        run: npm run build
