@@ -6,8 +6,8 @@ For the bounded task of recommending order dispatch priority, a compact decision
 
 ## Arms
 
-A. Traditional baseline: explicit deterministic scoring/rules, with all hard guards.  
-B. Mini model: compact supervised model trained on the training split only, wrapped by the same hard guards.  
+A. Traditional baseline: a deliberately simple legacy IF/ELSE priority rule, with all hard guards.  
+B. Mini model: compact supervised model trained on labels from a separate synthetic operations oracle, using the training split only and wrapped by the same hard guards.  
 C. Human/shift-lead reference: optional adjudication on a blinded sample before any real-data claim.
 
 A and B must receive the same feature snapshot and be evaluated on the same frozen test set.
