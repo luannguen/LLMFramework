@@ -56,10 +56,16 @@ class CafeMiniModelTests(unittest.TestCase):
 
     def test_baseline_and_model_share_same_input_contract(self):
         case = lab.make_case(__import__("random").Random(4), "x")
-        self.assertIn(lab.baseline_predict(case), lab.LABELS)
+        self.assertIn(lab.recommend(case, None)["recommendation"], lab.LABELS)
         rows = lab.generate_rows(500, 90000)
         tree = lab.build_tree([(lab.vector(r), r["label"]) for r in rows])
-        self.assertIn(lab.tree_predict(tree, case), lab.LABELS)
+        self.assertIn(lab.recommend(case, {"tree": tree})["recommendation"], lab.LABELS)
+
+    def test_both_arms_apply_the_same_guard_before_decision(self):
+        case = lab.make_case(__import__("random").Random(6), "x")
+        case["stock_ready"] = False
+        self.assertEqual(lab.recommend(case, None)["recommendation"], "NEEDS_REVIEW")
+        self.assertEqual(lab.recommend(case, {"tree": {}})["recommendation"], "NEEDS_REVIEW")
 
 
 if __name__ == "__main__":
