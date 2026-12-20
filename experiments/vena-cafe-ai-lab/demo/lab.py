@@ -72,8 +72,20 @@ def hard_guard(x: dict) -> str | None:
         return "INELIGIBLE"
     if not x.get("stock_ready", False) or x.get("needs_human_review", False):
         return "NEEDS_REVIEW"
-    missing = [f for f in FEATURES if f not in x or not isinstance(x[f], (int, float))]
-    if missing:
+    for feature in FEATURES:
+        value = x.get(feature)
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            return "NEEDS_REVIEW"
+        if not math.isfinite(float(value)):
+            return "NEEDS_REVIEW"
+    nonnegative = ("order_age_minutes", "beverage_item_count", "food_item_count",
+                   "customisation_count", "bar_queue_load", "kitchen_queue_load")
+    if any(float(x[k]) < 0 for k in nonnegative):
+        return "NEEDS_REVIEW"
+    if any(float(x[k]).is_integer() is False for k in
+           ("beverage_item_count", "food_item_count", "customisation_count", "channel_code")):
+        return "NEEDS_REVIEW"
+    if x["channel_code"] not in (0, 1, 2):
         return "NEEDS_REVIEW"
     return None
 
