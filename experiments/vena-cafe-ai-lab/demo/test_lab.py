@@ -32,6 +32,20 @@ class CafeMiniModelTests(unittest.TestCase):
         actual = [r["label"] for r in holdout]
         self.assertGreater(lab.metrics(actual, predicted)["accuracy"], 0.75)
 
+
+    def test_model_beats_legacy_rule_on_frozen_synthetic_holdout(self):
+        train = lab.generate_rows(4000, 1000)
+        train += lab.generate_rows(1000, 50000, peak=True)
+        tree = lab.build_tree([(lab.vector(r), r["label"]) for r in train],
+                              max_depth=5, min_leaf=12)
+        holdout = lab.generate_rows(1000, 100000)
+        holdout += lab.generate_rows(500, 200000, peak=True)
+        actual = [r["label"] for r in holdout]
+        legacy = [lab.baseline_predict(r) for r in holdout]
+        learned = [lab.tree_predict(tree, r) for r in holdout]
+        self.assertGreater(lab.metrics(actual, learned)["accuracy"],
+                           lab.metrics(actual, legacy)["accuracy"] + 0.03)
+
     def test_baseline_and_model_share_same_input_contract(self):
         case = lab.make_case(__import__("random").Random(4), "x")
         self.assertIn(lab.baseline_predict(case), lab.LABELS)
