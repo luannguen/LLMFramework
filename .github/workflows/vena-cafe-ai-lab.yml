@@ -1,0 +1,32 @@
+name: VENA CAFE AI Lab
+
+on:
+  push:
+    branches:
+      - experiment/vena-cafe-mini-model
+  pull_request:
+    paths:
+      - "experiments/vena-cafe-ai-lab/**"
+      - ".github/workflows/vena-cafe-ai-lab.yml"
+
+jobs:
+  synthetic-demo:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: experiments/vena-cafe-ai-lab/demo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python -m unittest -v test_lab.py
+      - name: Run reproducible demo
+        run: python lab.py
+      - name: Upload synthetic experiment artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: vena-cafe-ai-lab-synthetic-evidence
+          path: experiments/vena-cafe-ai-lab/demo/artifacts/
+          if-no-files-found: error

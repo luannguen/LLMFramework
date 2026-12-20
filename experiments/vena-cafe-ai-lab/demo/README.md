@@ -1,12 +1,12 @@
 # Demo
 
-This folder will contain a local, synthetic-data-only demonstration of:
+The local demo is implemented in lab.py and uses Python standard library only.
 
-1. Generate reproducible cafe order-queue scenarios.
-2. Run the traditional baseline.
-3. Train a compact mini model on the training split.
-4. Evaluate both approaches on the same frozen test split.
-5. Run hard-guard and failure tests.
-6. Inspect a sample decision with reason codes and model version.
+From this directory:
 
-The demo is not runnable yet. The implementation and reproducibility tests are the next delivery increment. Do not describe the demo as complete until a clean-environment run and test log are committed.
+- Run tests: python -m unittest -v test_lab.py
+- Run full synthetic experiment: python lab.py
+
+The run generates train/test CSV files, a compact JSON decision-tree artefact and an evaluation report under artifacts/. The generated labels come from a synthetic teacher policy. Results are evidence of mechanics and learnability against that teacher only—not real cafe performance, cost savings or production readiness.
+
+A GitHub Actions workflow runs the same tests and demo on pushes to the experiment branch and stores generated artefacts as a workflow artifact.
