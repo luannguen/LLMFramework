@@ -1,7 +1,7 @@
 # VENA CAFE AI LAB
 
 **Work ID:** FMF-VCAFE-01  
-**Status:** Implementation authored; execution verification pending  
+**Status:** Runnable; clean-checkout synthetic CI verified at `3a2944a`  
 **Branch:** experiment/vena-cafe-mini-model
 
 A standalone research project inside LLMFramework. It uses a simulated VENA CAFE business to test whether bounded operational decisions can be learned by a compact model and run in place of selected handwritten decision logic.
