@@ -229,12 +229,18 @@ def train(args) -> dict:
     ARTIFACTS.mkdir(parents=True, exist_ok=True)
     train_rows = generate_rows(args.train_count, 1000, peak=False)
     train_rows += generate_rows(args.peak_count, 50000, peak=True)
+    validation_rows = generate_rows(args.validation_count, 75000, peak=False)
+    validation_rows += generate_rows(args.peak_validation_count, 175000, peak=True)
     test_rows = generate_rows(args.test_count, 100000, peak=False)
     test_rows += generate_rows(args.peak_test_count, 200000, peak=True)
     save_csv(ARTIFACTS / "train.csv", train_rows)
+    save_csv(ARTIFACTS / "validation.csv", validation_rows)
     save_csv(ARTIFACTS / "test.csv", test_rows)
     tree = build_tree([(vector(r), r["label"]) for r in train_rows],
                       max_depth=args.max_depth, min_leaf=args.min_leaf)
+    validation_actual = [r["label"] for r in validation_rows]
+    validation_baseline = [baseline_predict(r) for r in validation_rows]
+    validation_learned = [tree_predict(tree, r) for r in validation_rows]
     actual = [r["label"] for r in test_rows]
     baseline_times = []
     model_times = []
@@ -258,11 +264,18 @@ def train(args) -> dict:
         "test_count": len(test_rows),
         "dataset_manifest": {
             "train_csv_sha256": sha256(ARTIFACTS / "train.csv"),
+            "validation_csv_sha256": sha256(ARTIFACTS / "validation.csv"),
             "test_csv_sha256": sha256(ARTIFACTS / "test.csv"),
             "train_seed_ranges": [[1000, 1000 + args.train_count - 1],
                                   [50000, 50000 + args.peak_count - 1]],
+            "validation_seed_ranges": [[75000, 75000 + args.validation_count - 1],
+                                       [175000, 175000 + args.peak_validation_count - 1]],
             "test_seed_ranges": [[100000, 100000 + args.test_count - 1],
                                  [200000, 200000 + args.peak_test_count - 1]],
+        },
+        "validation": {
+            "baseline": metrics(validation_actual, validation_baseline),
+            "mini_model": metrics(validation_actual, validation_learned),
         },
         "baseline": metrics(actual, baseline),
         "mini_model": metrics(actual, learned),
@@ -330,6 +343,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--train-count", type=int, default=4000)
     parser.add_argument("--peak-count", type=int, default=1000)
+    parser.add_argument("--validation-count", type=int, default=500)
+    parser.add_argument("--peak-validation-count", type=int, default=250)
     parser.add_argument("--test-count", type=int, default=1000)
     parser.add_argument("--peak-test-count", type=int, default=500)
     parser.add_argument("--max-depth", type=int, default=5)
