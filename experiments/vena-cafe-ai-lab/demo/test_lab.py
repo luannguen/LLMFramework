@@ -23,6 +23,14 @@ class CafeMiniModelTests(unittest.TestCase):
         del case["bar_queue_load"]
         self.assertEqual(lab.recommend(case, None)["recommendation"], "NEEDS_REVIEW")
 
+
+    def test_non_finite_and_boolean_features_fail_closed(self):
+        case = lab.make_case(__import__("random").Random(5), "x")
+        case["bar_queue_load"] = float("nan")
+        self.assertEqual(lab.recommend(case, None)["recommendation"], "NEEDS_REVIEW")
+        case["bar_queue_load"] = True
+        self.assertEqual(lab.recommend(case, None)["recommendation"], "NEEDS_REVIEW")
+
     def test_tree_learns_separable_policy(self):
         rows = lab.generate_rows(1200, 1000)
         tree = lab.build_tree([(lab.vector(r), r["label"]) for r in rows],
