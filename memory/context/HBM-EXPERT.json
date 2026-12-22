@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "workId": "HBM-EXPERT",
+  "updatedOn": "2026-12-22",
+  "state": "ready",
+  "intent": "Tiếp tục phân tích trải nghiệm chuyên gia trong phạm vi HBM khi có yêu cầu.",
+  "retained": [
+    "Dùng nguồn riêng được phép để kiểm chứng hiện trạng. LF công khai chỉ định tuyến và lưu phương pháp."
+  ],
+  "done": [
+    "Đã tách miền HBM và lập phương pháp rà soát theo hành trình."
+  ],
+  "open": [
+    "Xác minh lại yêu cầu, checkpoint và bằng chứng hiện hành trong môi trường có quyền."
+  ],
+  "refs": [
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "71f2acc40f1258a74b561445eda1e84039e00ce7",
+      "path": "AGENTS.md"
+    },
+    {
+      "repo": "luannguen/LLMFramework",
+      "commit": "349136f3b04f1d2e06df6a1475527f37c97ed5db",
+      "path": "MAP.md"
+    }
+  ],
+  "action": {
+    "kind": "review",
+    "description": "Khi có yêu cầu tiếp tục, ghim HEAD miền và đọc MAP.md → HBM-START, kiểm lại nguồn riêng và thay đổi kể từ lần rà soát gần nhất.",
+    "acceptance": [
+      "Đúng miền và revision, không kế thừa focus khác.",
+      "Phân biệt quan sát, mô phỏng và phần chưa kiểm. Không tự triển khai."
+    ]
+  }
+}
