@@ -15,13 +15,15 @@ Chỉ truy xuất theo intent học kinh nghiệm hoặc giải quyết bài to�
 Nguồn: E-FARM tại PRODUCT.md; yêu cầu trực tiếp của chủ dự án 10/12/2026 về học từ toàn bộ quá trình ý tưởng → quyết định → code → kết quả. Không sao chép transcript hoặc dữ liệu Farm cá nhân.
 
 ## C-IDENTITY-REUSE
-- version: 1; maturity: idea; scope: VENA/Base44; recordedOn: 2026-12-10.
+- version: 2; maturity: idea; scope: VENA/Base44; recordedOn: 2026-12-10; updatedOn: 2026-12-25.
 - problem: khi bổ sung quản lý nhân viên, khách hàng, chuyên gia, HTX, xã viên, LLM cần nhận diện khả năng chung đã có (user/identity, quyền, vai trò) để tránh tái tạo hệ thống và entity không cần thiết.
 - intent: chủ dự án mô tả các nhóm trên và đặt giả thuyết dùng chung identity/role thay vì phát triển trùng. Đây là yêu cầu/giả thuyết kiến trúc, chưa phải schema thực tế hoặc quyết định migration. Liên hệ G-CONTROL.2 (DRAFT: kế thừa module hiện có, không tạo entity trùng), G-CONTROL.1 (DRAFT: quyền theo scope), S-ROLE.3 (DRAFT: FieldSales không đồng nhất CTV). Đọc I-PLATFORM trước khi kiểm nguồn: repo FMS không mặc nhiên là codebase Base44.
 - invariant candidate: tìm và tái sử dụng identity/account/authorization capability nếu semantics, scope và contract tương thích; không đồng nhất mọi domain entity. Người có thể có nhiều vai trò; HTX là tổ chức, có thể cần membership; nhân viên có lifecycle nghiệp vụ riêng; khách hàng có thể không có account. Không gán role để thay thế mọi quan hệ nghiệp vụ.
-- environment/implementation: UNKNOWN — chưa đọc source/schema Base44 thật, chưa xác minh module user, role, permission, tenant/membership, endpoints hoặc test. Không tự tạo path, DB table, capability active, hoặc kết luận cần một bảng User duy nhất.
+- environment/implementation: UNKNOWN trong hồ sơ công khai. Không tự tạo path, DB table, capability active, hoặc kết luận cần một bảng User duy nhất.
 - next evidence khi có task VENA liên quan: truy xuất các nguồn trên, lấy locator từ source thật cho identity/account và role/membership/permission, kiểm identity semantics, tenant/scope, vòng đời và tác động dữ liệu; LLM chọn reuse/extend/separate khi đủ căn cứ, không mặc định refactor hay merge entity. Ghi lại locator và lý do thực tế nếu có giá trị. Không thực hiện migration/code trong case này.
-Nguồn: chủ dự án 10/12/2026 (USER_REPORTED về nhóm đối tượng, PROPOSAL về cấu trúc chung); REF(G-CONTROL.1/.2), REF(S-ROLE.3), REF(I-PLATFORM.1/.2) tại revision 93417d20d00f62c277d9163aada3b3c5e6d349de. Chưa verified runtime.
+- Phép kiểm dùng lại khi đổi nguồn dữ liệu (đề xuất chung). Đối chiếu cùng một tập định danh kỳ vọng qua nơi liệt kê và nơi xử lý từng mục, với cùng điều kiện lọc và đủ trang. Trên dữ liệu giả, thử cả lúc hai nguồn cùng có dữ liệu và lúc chỉ nguồn mới có dữ liệu. Khi hai nguồn giống nhau, đếm đủ và đọc ra đúng vẫn chưa phân biệt được chương trình đang dùng nguồn nào. Chỉ so sánh các thao tác có cùng nghĩa và phạm vi.
+- Ví dụ độc lập, có thể lặp lại. Cho hai tập cũ và mới cùng bằng {A, B}. Hàm chỉ đọc tập cũ và hàm chỉ đọc tập mới đều trả hai mục. Giữ nguyên tập mới và đặt tập cũ rỗng trong mô hình thử, hai hàm lần lượt trả 0 và 2 mục. Phản ví dụ cho việc chỉ đếm bản ghi, không kết luận về ứng dụng cụ thể.
+Nguồn: ví dụ tập hợp giả lập ngày 25/12/2026 (đề xuất phương pháp, không có dữ liệu ứng dụng). Ý tưởng ban đầu từ chủ dự án 10/12/2026 (USER_REPORTED về nhóm đối tượng, PROPOSAL về cấu trúc chung); REF(G-CONTROL.1/.2), REF(S-ROLE.3), REF(I-PLATFORM.1/.2) tại revision 93417d20d00f62c277d9163aada3b3c5e6d349de. Chưa verified runtime.
 
 ## C-API-ECONOMY
 - version: 1; maturity: idea; scope: VENA/API productization and integration; recordedOn: 2026-12-10.
