@@ -72,6 +72,7 @@ Các view ALG/1 là procedural expressions; leaf ASM/1 là base assertions. Kế
 | Unified Maps, FarmMap cutover, contextual layers, universal search, immersive mobile, Map-first commerce | CASES.md · C-MAPS-ONE-TOUCH | observed_partial; kiểm source/runtime mới; C-FARMMAP là lịch sử |
 | Voice draft, Assistant Session, AI Map Controller, typed capability, acknowledgement | CASES.md · C-ASSISTANT-ACTIONS | observed_partial; thiết bị/UI/hybrid intent còn gate |
 | Global Cart, fulfillment, dine-in, GPS/QR, service zone, GUEST_L0, request/payment eligibility | CASES.md · C-COMMERCE-ELIGIBILITY | CTO chấp thuận hướng, đang gửi Base44; chưa release |
+| Ghi đồng thời, nhận việc một lần, updateMany, entity automation, đếm tác động | CASES.md · C-CONCURRENT-WRITES | Mô hình giả và tài liệu Base44. Kiểm SDK, sự kiện và khả năng phục hồi trên môi trường đích. |
 | Product Projection, public detail, RLS, catalog, SKU, ME/Offer/location | CASES.md · C-PRODUCT-PROJECTION | observed_partial; owner publish và security migration còn mở |
 | LiveOnline, LO, presence actor, consent, block/report, place-first | CASES.md · C-LO-PRESENCE | observed_partial; pilot kín, không public discovery |
 
